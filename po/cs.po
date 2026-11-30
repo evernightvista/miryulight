@@ -1,0 +1,1016 @@
+# Czech translation for linuxmint
+# Copyright (c) 2026 Rosetta Contributors and Canonical Ltd 2026
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: miryulight@example.com\n"
+"POT-Creation-Date: 2026-11-29 12:04+0800\n"
+"PO-Revision-Date: 2026-10-17 10:42+0000\n"
+"Last-Translator: Marek Hladík <mhladik@seznam.cz>\n"
+"Language-Team: Czech <cs@li.org>\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
+"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+
+#: src/proc.cpp:390 src/proc.cpp:410 src/nvml.cpp:285
+msgid "Unknown GPU"
+msgstr "Neznámá GPU"
+
+#: src/chunk.cpp:51
+msgid "Cache"
+msgstr "Mezipaměť"
+
+#: src/chunk.cpp:69
+msgid "Clear Cache…"
+msgstr "Vymazat mezipaměť…"
+
+#: src/chunk.cpp:70
+msgid "Clear the cache?"
+msgstr "Vymazat mezipaměť?"
+
+#: src/chunk.cpp:72
+msgid "%1 of temporary files will be deleted. Programs can be slower the first time they start afterwards."
+msgstr "%1 dočasných souborů bude smazáno. Programy mohou být při příštím spuštění nejprve pomalejší."
+
+#: src/chunk.cpp:75
+msgid "Clear Cache"
+msgstr "Vymazat mezipaměť"
+
+#: src/chunk.cpp:84
+msgid "Temp files"
+msgstr "Dočasné soubory"
+
+#: src/chunk.cpp:104
+msgid "System cache"
+msgstr "Systémová mezipaměť"
+
+#: src/chunk.cpp:119
+msgid "Log files"
+msgstr "Protokolové soubory"
+
+#: src/chunk.cpp:158
+msgid "Other"
+msgstr "Ostatní"
+
+#: src/chunk.cpp:177
+msgid "Hidden files"
+msgstr "Skryté soubory"
+
+#: src/chunk.cpp:199
+msgid "Personal files"
+msgstr "Osobní soubory"
+
+#: src/chunk.cpp:245
+msgid "System Snapshots"
+msgstr "Systémové snapshoty"
+
+#: src/chunk.cpp:266 src/graphs.cpp:103 src/pages/resourcespage.cpp:303
+#: src/pages/resourcespage.cpp:307 src/pages/resourcespage.cpp:311
+#: src/pages/appspage.cpp:66 src/pages/processespage.cpp:72
+msgid "Swap"
+msgstr "Odkládací prostor"
+
+#: src/chunk.cpp:308
+msgid "Trash"
+msgstr "Koš"
+
+#: src/chunk.cpp:350
+msgctxt "trash"
+msgid "Empty"
+msgstr "Prázdné"
+
+#: src/chunk.cpp:359
+msgid "Empty Trash…"
+msgstr "Vysypat koš…"
+
+#: src/chunk.cpp:360
+msgid "Empty the trash?"
+msgstr "Vysypat koš?"
+
+#: src/chunk.cpp:361
+msgid "%1 will be deleted for good."
+msgstr "%1 bude trvale smazáno."
+
+#: src/chunk.cpp:362
+msgid "Empty Trash"
+msgstr "Vysypat koš"
+
+#: src/chunk.cpp:387 src/pages/flatpakview.cpp:79
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: src/chunk.cpp:403
+msgid "Steam"
+msgstr "Steam"
+
+#: src/mainwindow.cpp:25 src/platform.h:25 src/platform_qt.cpp:19
+#: src/platform_kf6.cpp:22
+msgid "System Monitor"
+msgstr "Sledování systému"
+
+#: src/mainwindow.cpp:55
+msgid "Resources"
+msgstr "Prostředky"
+
+#: src/mainwindow.cpp:66
+msgid "Apps"
+msgstr "Aplikace"
+
+#: src/mainwindow.cpp:71 src/pages/appspage.cpp:61
+msgid "Processes"
+msgstr "Procesy"
+
+#: src/mainwindow.cpp:76 src/mainwindow.cpp:187 src/pages/batterypage.cpp:79
+#: src/pages/batterypage.cpp:192
+msgid "Battery"
+msgstr "Akumulátor"
+
+#: src/mainwindow.cpp:81
+msgid "Storage"
+msgstr "Úložiště"
+
+#: src/format.cpp:22
+msgid "%1 byte"
+msgid_plural "%1 bytes"
+msgstr[0] "%1 bajt"
+msgstr[1] "%1 bajty"
+msgstr[2] "%1 bajtů"
+
+#: src/format.cpp:65 src/graphs.cpp:125
+msgid "%1/s"
+msgstr "%1/s"
+
+#: src/format.cpp:77
+msgid "Very High"
+msgstr "Velmi vysoká"
+
+#: src/format.cpp:80
+msgid "High"
+msgstr "Vysoká"
+
+#: src/format.cpp:83
+msgid "Normal"
+msgstr "Normální"
+
+#: src/format.cpp:86
+msgid "Low"
+msgstr "Nízká"
+
+#: src/format.cpp:88
+msgid "Very Low"
+msgstr "Velmi nízká"
+
+#: src/format.cpp:109
+msgid "Today, %1"
+msgstr "Dnes, %1"
+
+#: src/format.cpp:112
+msgid "Yesterday, %1"
+msgstr "Včera, %1"
+
+#: src/format.cpp:120
+msgid "Running"
+msgstr "Běží"
+
+#: src/format.cpp:123
+msgid "Sleeping"
+msgstr "Spí"
+
+#: src/format.cpp:126
+msgid "Disk Sleep"
+msgstr "Čekání na disk"
+
+#: src/format.cpp:129
+msgid "Stopped"
+msgstr "Zastaveno"
+
+#: src/format.cpp:132
+msgid "Tracing Stop"
+msgstr "Zastavení trasování"
+
+#: src/format.cpp:135
+msgid "Zombie"
+msgstr "Zombie"
+
+#: src/format.cpp:138
+msgid "Dead"
+msgstr "Mrtvý"
+
+#: src/format.cpp:141
+msgctxt "process state"
+msgid "Idle"
+msgstr "Nečinný"
+
+#: src/graphs.cpp:72 src/graphs.cpp:100 src/pages/resourcespage.cpp:275
+#: src/pages/resourcespage.cpp:276 src/pages/appspage.cpp:63
+#: src/pages/processespage.cpp:66
+msgid "CPU"
+msgstr "CPU"
+
+#: src/graphs.cpp:75 src/graphs.cpp:101 src/nvml.cpp:352 src/nvml.cpp:356
+#: src/pages/resourcespage.cpp:282 src/pages/resourcespage.cpp:283
+#: src/pages/resourcespage.cpp:286 src/pages/appspage.cpp:71
+#: src/pages/processespage.cpp:77
+msgid "GPU"
+msgstr "GPU"
+
+#: src/graphs.cpp:77 src/pages/resourcespage.cpp:155
+msgid "Disk"
+msgstr "Disk"
+
+#: src/graphs.cpp:102 src/pages/resourcespage.cpp:294
+#: src/pages/resourcespage.cpp:298 src/pages/appspage.cpp:65
+#: src/pages/processespage.cpp:68
+msgid "Memory"
+msgstr "Paměť"
+
+#: src/graphs.cpp:108
+msgid "Received"
+msgstr "Přijato"
+
+#: src/graphs.cpp:109
+msgid "Sent"
+msgstr "Odesláno"
+
+#: src/graphs.cpp:114
+msgid "Read"
+msgstr "Čteno"
+
+#: src/graphs.cpp:115
+msgid "Written"
+msgstr "Zapsáno"
+
+#: src/graphs.cpp:121
+msgid "< 1 kB/s"
+msgstr "< 1 kB/s"
+
+#: src/graphs.cpp:259
+msgid "1 min"
+msgstr "1 min"
+
+#: src/graphs.cpp:261
+msgid "%1 secs"
+msgstr "%1 s"
+
+#: src/graphs.cpp:713
+msgid "%1 °C"
+msgstr "%1 °C"
+
+#: src/graphs.cpp:735
+msgid "Fan %1"
+msgstr "Ventilátor %1"
+
+#: src/graphs.cpp:805
+msgid "%1 RPM"
+msgstr "%1 ot/min"
+
+#: src/main.cpp:21 src/platform.h:26 src/platform_kf6.cpp:24
+msgid "Monitor system resources and processes"
+msgstr "Sleduje systémové prostředky a procesy."
+
+#: src/main.cpp:25
+msgid "Open this page on startup."
+msgstr "Otevřít tuto stránku při spuštění."
+
+#: src/platform.h:27
+msgid "Version %1"
+msgstr "Verze %1"
+
+#: src/platform.h:28
+msgid "Licensed under the GNU General Public License, version 3 or later."
+msgstr "Licencováno pod GNU General Public License, verze 3 nebo novější."
+
+#: src/platform_qt.cpp:124 src/platform_kf6.cpp:120
+msgid "About System Monitor"
+msgstr "Sledování systému"
+
+#: src/pages/storagepage.cpp:161 src/pages/flatpakview.cpp:92
+#: src/pages/steamview.cpp:118 src/pages/folderview.cpp:125
+msgid "Measure again"
+msgstr "Měřit znovu"
+
+#: src/pages/storagepage.cpp:509
+msgid "used of %1"
+msgstr "použito z %1"
+
+#: src/pages/storagepage.cpp:510
+msgid "%1 free"
+msgstr "%1 volné"
+
+#: src/pages/storagepage.cpp:513
+msgid "%1 are kept by the file system for the system and can't be used."
+msgstr "%1 si souborový systém ponechává pro systém a nelze je použít."
+
+#: src/pages/storagepage.cpp:634
+msgid "Measuring…"
+msgstr "Měření…"
+
+#: src/pages/storagepage.cpp:636
+msgid "There is nothing on this drive."
+msgstr "Na tomto disku nic není."
+
+#: src/pages/storagepage.cpp:695 src/pages/folderview.cpp:492
+#: src/pages/folderview.cpp:511 src/pages/appspage.cpp:886
+#: src/pages/processespage.cpp:817
+msgid "Cancel"
+msgstr "Zrušit"
+
+#: src/pages/storagepage.cpp:717
+msgid "Some files could not be deleted"
+msgstr "Některé soubory se nepodařilo smazat"
+
+#: src/pages/storagepage.cpp:718
+msgid "Cleanup"
+msgstr "Vyčištění"
+
+#: src/pages/storagepage.cpp:735
+msgid "Explore Home Folder…"
+msgstr "Otevřít domovskou složku…"
+
+#: src/pages/storagepage.cpp:738
+msgid "Explore File System…"
+msgstr "Otevřít souborový systém…"
+
+#: src/pages/storagepage.cpp:739
+msgid "Explore Folders…"
+msgstr "Otevřít složky…"
+
+#: src/pages/batterypage.cpp:80
+msgid "Uninterruptible Power Supply"
+msgstr "Nepřerušitelný zdroj napájení"
+
+#: src/pages/batterypage.cpp:81
+msgid "Mouse"
+msgstr "Myš"
+
+#: src/pages/batterypage.cpp:82
+msgid "Keyboard"
+msgstr "Klávesnice"
+
+#: src/pages/batterypage.cpp:83
+msgid "Game Controller"
+msgstr "Herní ovladač"
+
+#: src/pages/batterypage.cpp:84
+msgid "Phone"
+msgstr "Telefon"
+
+#: src/pages/batterypage.cpp:85
+msgid "Tablet"
+msgstr "Tablet"
+
+#: src/pages/batterypage.cpp:86
+msgid "Pen"
+msgstr "Pero"
+
+#: src/pages/batterypage.cpp:87
+msgid "Touchpad"
+msgstr "Touchpad"
+
+#: src/pages/batterypage.cpp:88
+msgid "Headset"
+msgstr "Headset"
+
+#: src/pages/batterypage.cpp:89
+msgid "Headphones"
+msgstr "Sluchátka"
+
+#: src/pages/batterypage.cpp:90
+msgid "Speakers"
+msgstr "Reproduktory"
+
+#: src/pages/batterypage.cpp:91
+msgid "Media Player"
+msgstr "Přehrávač médií"
+
+#: src/pages/batterypage.cpp:92
+msgid "Personal Digital Assistant"
+msgstr "Kapesní počítač"
+
+#: src/pages/batterypage.cpp:93
+msgid "Computer"
+msgstr "Počítač"
+
+#: src/pages/batterypage.cpp:94
+msgid "Remote Control"
+msgstr "Dálkový ovladač"
+
+#: src/pages/batterypage.cpp:102 src/pages/batterypage.cpp:208
+#: src/pages/batterypage.cpp:420
+msgid "Charging"
+msgstr "Nabíjí se"
+
+#: src/pages/batterypage.cpp:104 src/pages/batterypage.cpp:207
+#: src/pages/batterypage.cpp:419
+msgid "Discharging"
+msgstr "Vybití"
+
+#: src/pages/batterypage.cpp:106
+msgctxt "battery state"
+msgid "Empty"
+msgstr "Prázdné"
+
+#: src/pages/batterypage.cpp:108
+msgid "Fully charged"
+msgstr "Plně nabito"
+
+#: src/pages/batterypage.cpp:110
+msgid "Waiting to charge"
+msgstr "Čeká na nabíjení"
+
+#: src/pages/batterypage.cpp:112
+msgid "Waiting to discharge"
+msgstr "Čeká na vybití"
+
+#: src/pages/batterypage.cpp:122
+msgid "Lithium Ion"
+msgstr "Lithium-iontový"
+
+#: src/pages/batterypage.cpp:124
+msgid "Lithium Polymer"
+msgstr "Lithium-polymerový"
+
+#: src/pages/batterypage.cpp:126
+msgid "Lithium Iron Phosphate"
+msgstr "Lithium-železo-fosfátový"
+
+#: src/pages/batterypage.cpp:128
+msgid "Lead acid"
+msgstr "Olověný"
+
+#: src/pages/batterypage.cpp:130
+msgid "Nickel Cadmium"
+msgstr "Nikl-kadmiový"
+
+#: src/pages/batterypage.cpp:132
+msgid "Nickel metal hydride"
+msgstr "Nikl-metalhydridový"
+
+#: src/pages/batterypage.cpp:145
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 hodina"
+msgstr[1] "%1 hodiny"
+msgstr[2] "%1 hodin"
+
+#: src/pages/batterypage.cpp:148
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "1 min"
+msgstr[1] "1 min"
+msgstr[2] "1 min"
+
+#: src/pages/batterypage.cpp:163
+msgid "30 minutes"
+msgstr "30 minut"
+
+#: src/pages/batterypage.cpp:164
+msgid "3 hours"
+msgstr "3 hodiny"
+
+#: src/pages/batterypage.cpp:165
+msgid "8 hours"
+msgstr "8 hodin"
+
+#: src/pages/batterypage.cpp:166
+msgid "1 day"
+msgstr "1 den"
+
+#: src/pages/batterypage.cpp:167
+msgid "1 week"
+msgstr "1 týden"
+
+#: src/pages/batterypage.cpp:209 src/pages/batterypage.cpp:421
+msgctxt "battery history"
+msgid "Idle"
+msgstr "Nečinný"
+
+#: src/pages/batterypage.cpp:239
+msgid "%1 d"
+msgstr "%1 d"
+
+#: src/pages/batterypage.cpp:244
+msgid "%1 h"
+msgstr "%1 h"
+
+#: src/pages/batterypage.cpp:246
+msgid "%1 min"
+msgstr "1 min"
+
+#: src/pages/batterypage.cpp:366
+msgid "Details"
+msgstr "Podrobnosti"
+
+#: src/pages/batterypage.cpp:375
+msgid "Vendor"
+msgstr "Výrobce"
+
+#: src/pages/batterypage.cpp:376
+msgid "Model"
+msgstr "Model"
+
+#: src/pages/batterypage.cpp:377
+msgid "Technology"
+msgstr "Technologie"
+
+#: src/pages/batterypage.cpp:378
+msgid "Energy"
+msgstr "Energie"
+
+#: src/pages/batterypage.cpp:379
+msgid "Energy when full"
+msgstr "Energie při plném nabití"
+
+#: src/pages/batterypage.cpp:380
+msgid "Health"
+msgstr "Stav"
+
+#: src/pages/batterypage.cpp:381 src/pages/batterypage.cpp:441
+msgid "Power"
+msgstr "Výkon"
+
+#: src/pages/batterypage.cpp:382
+msgid "Voltage"
+msgstr "Napětí"
+
+#: src/pages/batterypage.cpp:383
+msgid "Charge cycles"
+msgstr "Nabíjecí cykly"
+
+#: src/pages/batterypage.cpp:384 src/pages/resourcespage.cpp:164
+msgid "Temperature"
+msgstr "Teplota"
+
+#: src/pages/batterypage.cpp:425
+msgid "No history is available for this device yet"
+msgstr "Pro toto zařízení zatím není dostupná historie"
+
+#: src/pages/batterypage.cpp:440
+msgid "Charge"
+msgstr "Nabití"
+
+#: src/pages/batterypage.cpp:619
+msgid "%1, %2 remaining"
+msgstr "%1, zbývá %2"
+
+#: src/pages/batterypage.cpp:621
+msgid "%1, %2 until full"
+msgstr "%1, %2 do plného nabití"
+
+#: src/pages/flatpakview.cpp:76 src/pages/folderview.cpp:99
+msgid "Back to the overview"
+msgstr "Zpět na přehled"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132 src/pages/appspage.cpp:60
+#: src/pages/processespage.cpp:58
+msgid "Name"
+msgstr "Název"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Type"
+msgstr "Typ"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Installation"
+msgstr "Instalace"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132
+msgid "Size"
+msgstr "Velikost"
+
+#: src/pages/flatpakview.cpp:267
+msgid "App"
+msgstr "Aplikace"
+
+#: src/pages/flatpakview.cpp:267
+msgid "Runtime"
+msgstr "Doba běhu"
+
+#: src/pages/flatpakview.cpp:270 src/pages/processespage.cpp:60
+msgid "User"
+msgstr "Uživatel"
+
+#: src/pages/flatpakview.cpp:270
+msgid "System"
+msgstr "Systém"
+
+#: src/pages/flatpakview.cpp:341 src/pages/steamview.cpp:449
+#: src/pages/folderview.cpp:465
+msgid "%1 selected, %2"
+msgid_plural "%1 selected, %2"
+msgstr[0] "%1 vybrán, %2"
+msgstr[1] "%1 vybrány, %2"
+msgstr[2] "%1 vybráno, %2"
+
+#: src/pages/flatpakview.cpp:355
+msgid "%1 app, %2"
+msgid_plural "%1 apps, %2"
+msgstr[0] "%1 aplikace, %2"
+msgstr[1] "%1 aplikace, %2"
+msgstr[2] "%1 aplikací, %2"
+
+#: src/pages/resourcespage.cpp:127 src/pages/resourcespage.cpp:161
+#: src/pages/resourcespage.cpp:171
+msgid "Collecting data…"
+msgstr "Shromažďování dat…"
+
+#: src/pages/resourcespage.cpp:130
+msgid "Overall usage"
+msgstr "Celkové vytížení"
+
+#: src/pages/resourcespage.cpp:139
+msgid "CPU cores"
+msgstr "Jádra CPU"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Receiving"
+msgstr "Příjem"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Total Received"
+msgstr "Celkem přijato"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Sending"
+msgstr "Odesílání"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Total Sent"
+msgstr "Celkem odesláno"
+
+#: src/pages/resourcespage.cpp:147
+msgid "Network"
+msgstr "Síť"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Reading"
+msgstr "Čtení"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Total Read"
+msgstr "Celkem přečteno"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Writing"
+msgstr "Zápis"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Total Written"
+msgstr "Celkem zapsáno"
+
+#: src/pages/resourcespage.cpp:174
+msgid "Fan Speed"
+msgstr "Rychlost ventilátoru"
+
+#: src/pages/resourcespage.cpp:269
+msgid "Offline"
+msgstr "Offline"
+
+#: src/pages/resourcespage.cpp:287
+msgid "Usage unavailable from driver"
+msgstr "Vytížení není dostupné z ovladače"
+
+#: src/pages/resourcespage.cpp:311
+msgid "Not configured"
+msgstr "Nenastaveno"
+
+#: src/pages/resourcespage.cpp:322 src/pages/resourcespage.cpp:341
+msgid "Unavailable"
+msgstr "Nedostupné"
+
+#: src/pages/steamview.cpp:102
+msgid "Back"
+msgstr "Zpět"
+
+#: src/pages/steamview.cpp:105
+msgid "Steam games"
+msgstr "Hry na Steamu"
+
+#: src/pages/steamview.cpp:125
+msgid "Drive"
+msgstr "Disk"
+
+#: src/pages/steamview.cpp:125
+msgid "Last played"
+msgstr "Naposledy hráno"
+
+#: src/pages/steamview.cpp:315
+msgid "Left over from removed games"
+msgstr "Zbytky po odstraněných hrách"
+
+#: src/pages/steamview.cpp:355
+msgid "Never"
+msgstr "Nikdy"
+
+#: src/pages/steamview.cpp:463
+msgid "%1 game, %2"
+msgid_plural "%1 games, %2"
+msgstr[0] "%1 hra, %2"
+msgstr[1] "%1 hry, %2"
+msgstr[2] "%1 her, %2"
+
+#: src/pages/folderview.cpp:132
+msgid "Share"
+msgstr "Podíl"
+
+#: src/pages/folderview.cpp:132
+msgid "Modified"
+msgstr "Změněno"
+
+#: src/pages/folderview.cpp:173
+msgid "Show in File Manager"
+msgstr "Zobrazit ve správci souborů"
+
+#: src/pages/folderview.cpp:176 src/pages/folderview.cpp:491
+#: src/pages/folderview.cpp:492 src/pages/folderview.cpp:574
+msgid "Move to Trash"
+msgstr "Přesunout do koše"
+
+#: src/pages/folderview.cpp:262
+msgid "Home"
+msgstr "Domovská složka"
+
+#: src/pages/folderview.cpp:270
+msgid "File System"
+msgstr "Souborový systém"
+
+#: src/pages/folderview.cpp:367
+msgid "Can't be read"
+msgstr "Nelze přečíst"
+
+#: src/pages/folderview.cpp:414
+msgid "There is nothing in this folder."
+msgstr "V této složce nic není."
+
+#: src/pages/folderview.cpp:417
+msgid "Folders you can't read are left out of the sizes."
+msgstr "Složky, které nemůžete přečíst, se do velikostí nezapočítávají."
+
+#: src/pages/folderview.cpp:471
+msgid "%1 item, %2"
+msgid_plural "%1 items, %2"
+msgstr[0] "%1 položka, %2"
+msgstr[1] "%1 položky, %2"
+msgstr[2] "%1 položek, %2"
+
+#: src/pages/folderview.cpp:486
+msgid "Move \"%1\" to the trash?"
+msgstr "Přesunout „%1“ do koše?"
+
+#: src/pages/folderview.cpp:487
+msgid "Move %1 item to the trash?"
+msgid_plural "Move %1 items to the trash?"
+msgstr[0] "Přesunout %1 položku do koše?"
+msgstr[1] "Přesunout %1 položky do koše?"
+msgstr[2] "Přesunout %1 položek do koše?"
+
+#: src/pages/folderview.cpp:489
+msgid "%1 will be freed when the trash is emptied."
+msgstr "%1 se uvolní po vysypání koše."
+
+#: src/pages/folderview.cpp:494 src/disk.cpp:415
+msgid "Could not move it to the trash"
+msgstr "Nepodařilo se přesunout do koše"
+
+#: src/pages/folderview.cpp:505
+msgid "Permanently delete \"%1\"?"
+msgstr "Trvale smazat „%1“?"
+
+#: src/pages/folderview.cpp:506
+msgid "Permanently delete %1 item?"
+msgid_plural "Permanently delete %1 items?"
+msgstr[0] "Trvale smazat %1 položku?"
+msgstr[1] "Trvale smazat %1 položky?"
+msgstr[2] "Trvale smazat %1 položek?"
+
+#: src/pages/folderview.cpp:509
+msgid "%1 will be freed. This can't be undone."
+msgstr "%1 se uvolní. Tuto akci nelze vrátit."
+
+#: src/pages/folderview.cpp:510 src/pages/folderview.cpp:511
+#: src/pages/folderview.cpp:575
+msgid "Delete"
+msgstr "Smazat"
+
+#: src/pages/folderview.cpp:513 src/disk.cpp:404
+msgid "Could not delete it"
+msgstr "Nepodařilo se smazat"
+
+#: src/pages/appspage.cpp:62 src/pages/processespage.cpp:63
+msgid "Started"
+msgstr "Spuštěno"
+
+#: src/pages/appspage.cpp:64 src/pages/processespage.cpp:67
+msgid "CPU Time"
+msgstr "Čas CPU"
+
+#: src/pages/appspage.cpp:67 src/pages/processespage.cpp:73
+msgid "Disk Read"
+msgstr "Čtení z disku"
+
+#: src/pages/appspage.cpp:68 src/pages/processespage.cpp:74
+msgid "Disk Write"
+msgstr "Zápis na disk"
+
+#: src/pages/appspage.cpp:69 src/pages/processespage.cpp:75
+msgid "Disk Read Total"
+msgstr "Celkem přečteno z disku"
+
+#: src/pages/appspage.cpp:70 src/pages/processespage.cpp:76
+msgid "Disk Write Total"
+msgstr "Celkem zapsáno na disk"
+
+#: src/pages/appspage.cpp:72 src/pages/processespage.cpp:78
+msgid "Video Memory"
+msgstr "Video paměť"
+
+#: src/pages/appspage.cpp:73 src/pages/processespage.cpp:79
+msgid "Video Encoder"
+msgstr "Video kodér"
+
+#: src/pages/appspage.cpp:74 src/pages/processespage.cpp:80
+msgid "Video Decoder"
+msgstr "Video dekodér"
+
+#: src/pages/appspage.cpp:145 src/pages/appspage.cpp:147
+#: src/pages/appspage.cpp:470
+msgid "End Application"
+msgstr "Ukončit aplikaci"
+
+#: src/pages/appspage.cpp:145 src/pages/processespage.cpp:205
+msgid "End \"%1\"?"
+msgstr "Ukončit „%1“?"
+
+#: src/pages/appspage.cpp:146
+msgid "All its processes will be asked to quit. They may lose unsaved work."
+msgstr "Všechny jeho procesy budou požádány o ukončení. Může dojít ke ztrátě neuložené práce."
+
+#: src/pages/appspage.cpp:147
+msgid "Could not end the application"
+msgstr "Nepodařilo se ukončit aplikaci"
+
+#: src/pages/appspage.cpp:149 src/pages/appspage.cpp:151
+msgid "Kill Application"
+msgstr "Násilně ukončit aplikaci"
+
+#: src/pages/appspage.cpp:149 src/pages/processespage.cpp:209
+msgid "Kill \"%1\"?"
+msgstr "Násilně ukončit „%1“?"
+
+#: src/pages/appspage.cpp:150
+msgid "All its processes will stop immediately. Unsaved work may be lost."
+msgstr "Všechny jeho procesy se okamžitě zastaví. Může dojít ke ztrátě neuložené práce."
+
+#: src/pages/appspage.cpp:151
+msgid "Could not kill the application"
+msgstr "Nepodařilo se násilně ukončit aplikaci"
+
+#: src/pages/appspage.cpp:153
+msgid "Stop Application"
+msgstr "Zastavit aplikaci"
+
+#: src/pages/appspage.cpp:154
+msgid "Could not stop the application"
+msgstr "Nepodařilo se zastavit aplikaci"
+
+#: src/pages/appspage.cpp:156
+msgid "Continue Application"
+msgstr "Pokračovat v aplikaci"
+
+#: src/pages/appspage.cpp:157
+msgid "Could not continue the application"
+msgstr "Nepodařilo se pokračovat v aplikaci"
+
+#: src/pages/appspage.cpp:464 src/pages/processespage.cpp:337
+msgid "Search"
+msgstr "Hledat"
+
+#: src/pages/appspage.cpp:482
+msgid "Pauses the application"
+msgstr "Pozastaví aplikaci"
+
+#: src/pages/appspage.cpp:608 src/pages/processespage.cpp:527
+msgid "Use Default"
+msgstr "Použít výchozí"
+
+#: src/pages/processespage.cpp:59
+msgid "PID"
+msgstr "PID"
+
+#: src/pages/processespage.cpp:61
+msgid "State"
+msgstr "Stav"
+
+#: src/pages/processespage.cpp:62
+msgid "Priority"
+msgstr "Priorita"
+
+#: src/pages/processespage.cpp:64
+msgid "Systemd Unit"
+msgstr "Jednotka systemd"
+
+#: src/pages/processespage.cpp:65
+msgid "Command Line"
+msgstr "Příkazový řádek"
+
+#: src/pages/processespage.cpp:69
+msgid "Virtual Memory"
+msgstr "Virtuální paměť"
+
+#: src/pages/processespage.cpp:70
+msgid "Resident Memory"
+msgstr "Rezidentní paměť"
+
+#: src/pages/processespage.cpp:71
+msgid "Shared Memory"
+msgstr "Sdílená paměť"
+
+#: src/pages/processespage.cpp:205 src/pages/processespage.cpp:207
+#: src/pages/processespage.cpp:357
+msgid "End Process"
+msgstr "Ukončit proces"
+
+#: src/pages/processespage.cpp:206
+msgid "The process will be asked to quit. It may lose unsaved work."
+msgstr "Proces bude požádán o ukončení. Může dojít ke ztrátě neuložené práce."
+
+#: src/pages/processespage.cpp:207
+msgid "Could not end the process"
+msgstr "Nepodařilo se ukončit proces"
+
+#: src/pages/processespage.cpp:209 src/pages/processespage.cpp:211
+msgid "Kill Process"
+msgstr "Násilně ukončit proces"
+
+#: src/pages/processespage.cpp:210
+msgid "The process will stop immediately. Unsaved work may be lost."
+msgstr "Proces se okamžitě zastaví. Může dojít ke ztrátě neuložené práce."
+
+#: src/pages/processespage.cpp:211
+msgid "Could not kill the process"
+msgstr "Nepodařilo se násilně ukončit proces"
+
+#: src/pages/processespage.cpp:213
+msgid "Stop Process"
+msgstr "Zastavit proces"
+
+#: src/pages/processespage.cpp:214
+msgid "Could not stop the process"
+msgstr "Nepodařilo se zastavit proces"
+
+#: src/pages/processespage.cpp:216
+msgid "Continue Process"
+msgstr "Pokračovat v procesu"
+
+#: src/pages/processespage.cpp:217
+msgid "Could not continue the process"
+msgstr "Nepodařilo se pokračovat v procesu"
+
+#: src/pages/processespage.cpp:343
+msgid "All Processes"
+msgstr "Všechny procesy"
+
+#: src/pages/processespage.cpp:344
+msgid "My Processes"
+msgstr "Moje procesy"
+
+#: src/pages/processespage.cpp:345
+msgid "Active Processes"
+msgstr "Aktivní procesy"
+
+#: src/pages/processespage.cpp:350
+msgid "Process tree"
+msgstr "Strom procesů"
+
+#: src/pages/processespage.cpp:351
+msgid "Show each process under the one that started it"
+msgstr "Zobrazovat každý proces pod tím, který jej spustil"
+
+#: src/pages/processespage.cpp:370
+msgid "Pauses the process"
+msgstr "Pozastaví proces"
+
+#: src/pages/processespage.cpp:833
+msgid "The selected process has already exited."
+msgstr "Vybraný proces již skončil."
+
+#: src/disk.cpp:117 src/disk.cpp:141
+msgid "System drive"
+msgstr "Systémový disk"
+
+#: src/pages/processespage.cpp:963
+msgid "You do not have permission to end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Nemáte oprávnění ukončit procesy jiných uživatelů. Znovu se ověřte pomocí polkit a zkuste to znovu."
+
+#: src/pages/processespage.cpp:961
+msgid "You do not have permission to forcibly end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Nemáte oprávnění vynuceně ukončit procesy jiných uživatelů. Znovu se ověřte pomocí polkit a zkuste to znovu."

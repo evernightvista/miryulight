@@ -1,0 +1,1007 @@
+# Turkish translation for linuxmint
+# Copyright (c) 2026 Rosetta Contributors and Canonical Ltd 2026
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: miryulight@example.com\n"
+"POT-Creation-Date: 2026-11-29 12:04+0800\n"
+"PO-Revision-Date: 2026-10-26 15:14+0000\n"
+"Last-Translator: Butterfly <Unknown>\n"
+"Language-Team: Turkish <tr@li.org>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
+"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+
+#: src/proc.cpp:390 src/proc.cpp:410 src/nvml.cpp:285
+msgid "Unknown GPU"
+msgstr "Bilinmeyen GPU"
+
+#: src/chunk.cpp:51
+msgid "Cache"
+msgstr "Önbellek"
+
+#: src/chunk.cpp:69
+msgid "Clear Cache…"
+msgstr "Önbelleği Temizle…"
+
+#: src/chunk.cpp:70
+msgid "Clear the cache?"
+msgstr "Önbellek temizlensin mi?"
+
+#: src/chunk.cpp:72
+msgid "%1 of temporary files will be deleted. Programs can be slower the first time they start afterwards."
+msgstr "%1 geçici dosyalar silinecektir. Sonrasında uygulamalar ilk çalıştırılmalarında daha yavaş başlayabilir."
+
+#: src/chunk.cpp:75
+msgid "Clear Cache"
+msgstr "Önbelleği Temizle"
+
+#: src/chunk.cpp:84
+msgid "Temp files"
+msgstr "Geçici dosyalar"
+
+#: src/chunk.cpp:104
+msgid "System cache"
+msgstr "Steam önbelleği"
+
+#: src/chunk.cpp:119
+msgid "Log files"
+msgstr "Günlük dosyaları"
+
+#: src/chunk.cpp:158
+msgid "Other"
+msgstr "Diğer"
+
+#: src/chunk.cpp:177
+msgid "Hidden files"
+msgstr "Gizli dosyalar"
+
+#: src/chunk.cpp:199
+msgid "Personal files"
+msgstr "Bireysel dosyalar"
+
+#: src/chunk.cpp:245
+msgid "System Snapshots"
+msgstr "Sistem Anlık Görüntüleri"
+
+#: src/chunk.cpp:266 src/graphs.cpp:103 src/pages/resourcespage.cpp:303
+#: src/pages/resourcespage.cpp:307 src/pages/resourcespage.cpp:311
+#: src/pages/appspage.cpp:66 src/pages/processespage.cpp:72
+msgid "Swap"
+msgstr "Takas"
+
+#: src/chunk.cpp:308
+msgid "Trash"
+msgstr "Çöp"
+
+#: src/chunk.cpp:350
+msgctxt "trash"
+msgid "Empty"
+msgstr "Boş"
+
+#: src/chunk.cpp:359
+msgid "Empty Trash…"
+msgstr "Çöpü Boşalt…"
+
+#: src/chunk.cpp:360
+msgid "Empty the trash?"
+msgstr "Çöp boşaltılsın mı?"
+
+#: src/chunk.cpp:361
+msgid "%1 will be deleted for good."
+msgstr "%1 kalıcı olarak silinecektir."
+
+#: src/chunk.cpp:362
+msgid "Empty Trash"
+msgstr "Çöpü Boşalt"
+
+#: src/chunk.cpp:387 src/pages/flatpakview.cpp:79
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: src/chunk.cpp:403
+msgid "Steam"
+msgstr "Steam"
+
+#: src/mainwindow.cpp:25 src/platform.h:25 src/platform_qt.cpp:19
+#: src/platform_kf6.cpp:22
+msgid "System Monitor"
+msgstr "Sistem Gözlemcisi"
+
+#: src/mainwindow.cpp:55
+msgid "Resources"
+msgstr "Kaynaklar"
+
+#: src/mainwindow.cpp:66
+msgid "Apps"
+msgstr "Uygulamalar"
+
+#: src/mainwindow.cpp:71 src/pages/appspage.cpp:61
+msgid "Processes"
+msgstr "Süreçler"
+
+#: src/mainwindow.cpp:76 src/mainwindow.cpp:187 src/pages/batterypage.cpp:79
+#: src/pages/batterypage.cpp:192
+msgid "Battery"
+msgstr "Pil"
+
+#: src/mainwindow.cpp:81
+msgid "Storage"
+msgstr "Depolama"
+
+#: src/format.cpp:22
+msgid "%1 byte"
+msgid_plural "%1 bytes"
+msgstr[0] "%1 bayt"
+msgstr[1] "%1 bayt"
+
+#: src/format.cpp:65 src/graphs.cpp:125
+msgid "%1/s"
+msgstr "%1/sn"
+
+#: src/format.cpp:77
+msgid "Very High"
+msgstr "Çok Yüksek"
+
+#: src/format.cpp:80
+msgid "High"
+msgstr "Yüksek"
+
+#: src/format.cpp:83
+msgid "Normal"
+msgstr "Normal"
+
+#: src/format.cpp:86
+msgid "Low"
+msgstr "Düşük"
+
+#: src/format.cpp:88
+msgid "Very Low"
+msgstr "Çok Düşük"
+
+#: src/format.cpp:109
+msgid "Today, %1"
+msgstr "Bugün, %1"
+
+#: src/format.cpp:112
+msgid "Yesterday, %1"
+msgstr "Dün, %1"
+
+#: src/format.cpp:120
+msgid "Running"
+msgstr "Çalışıyor"
+
+#: src/format.cpp:123
+msgid "Sleeping"
+msgstr "Uyuyor"
+
+#: src/format.cpp:126
+msgid "Disk Sleep"
+msgstr "Disk Uyku Kipi"
+
+#: src/format.cpp:129
+msgid "Stopped"
+msgstr "Durdurulan"
+
+#: src/format.cpp:132
+msgid "Tracing Stop"
+msgstr "İzlemeyi Durdur"
+
+#: src/format.cpp:135
+msgid "Zombie"
+msgstr "Zombi"
+
+#: src/format.cpp:138
+msgid "Dead"
+msgstr "Ölü"
+
+#: src/format.cpp:141
+msgctxt "process state"
+msgid "Idle"
+msgstr "Boşta"
+
+#: src/graphs.cpp:72 src/graphs.cpp:100 src/pages/resourcespage.cpp:275
+#: src/pages/resourcespage.cpp:276 src/pages/appspage.cpp:63
+#: src/pages/processespage.cpp:66
+msgid "CPU"
+msgstr "CPU"
+
+#: src/graphs.cpp:75 src/graphs.cpp:101 src/nvml.cpp:352 src/nvml.cpp:356
+#: src/pages/resourcespage.cpp:282 src/pages/resourcespage.cpp:283
+#: src/pages/resourcespage.cpp:286 src/pages/appspage.cpp:71
+#: src/pages/processespage.cpp:77
+msgid "GPU"
+msgstr "GPU"
+
+#: src/graphs.cpp:77 src/pages/resourcespage.cpp:155
+msgid "Disk"
+msgstr "Disk"
+
+#: src/graphs.cpp:102 src/pages/resourcespage.cpp:294
+#: src/pages/resourcespage.cpp:298 src/pages/appspage.cpp:65
+#: src/pages/processespage.cpp:68
+msgid "Memory"
+msgstr "Bellek"
+
+#: src/graphs.cpp:108
+msgid "Received"
+msgstr "Toplam Alınan"
+
+#: src/graphs.cpp:109
+msgid "Sent"
+msgstr "Gönderildi"
+
+#: src/graphs.cpp:114
+msgid "Read"
+msgstr "Okunuyor"
+
+#: src/graphs.cpp:115
+msgid "Written"
+msgstr "Yazılıyor"
+
+#: src/graphs.cpp:121
+msgid "< 1 kB/s"
+msgstr "< 1 kB/s"
+
+#: src/graphs.cpp:259
+msgid "1 min"
+msgstr "1 dk"
+
+#: src/graphs.cpp:261
+msgid "%1 secs"
+msgstr "%1 sn"
+
+#: src/graphs.cpp:713
+msgid "%1 °C"
+msgstr "%1 °C"
+
+#: src/graphs.cpp:735
+msgid "Fan %1"
+msgstr "Fan %1"
+
+#: src/graphs.cpp:805
+msgid "%1 RPM"
+msgstr "%1 RPM"
+
+#: src/main.cpp:21 src/platform.h:26 src/platform_kf6.cpp:24
+msgid "Monitor system resources and processes"
+msgstr "Sistem kaynaklarını ve süreçlerini izleyin"
+
+#: src/main.cpp:25
+msgid "Open this page on startup."
+msgstr "Bu sayfayı başlangıçta aç."
+
+#: src/platform.h:27
+msgid "Version %1"
+msgstr "Sürüm %1"
+
+#: src/platform.h:28
+msgid "Licensed under the GNU General Public License, version 3 or later."
+msgstr "GNU GPL sürüm 3 veya sonrası ile lisanslanmıştır."
+
+#: src/platform_qt.cpp:124 src/platform_kf6.cpp:120
+msgid "About System Monitor"
+msgstr "Sistem Gözlemcisi"
+
+#: src/pages/storagepage.cpp:161 src/pages/flatpakview.cpp:92
+#: src/pages/steamview.cpp:118 src/pages/folderview.cpp:125
+msgid "Measure again"
+msgstr "Tekrar hesaplayın"
+
+#: src/pages/storagepage.cpp:509
+msgid "used of %1"
+msgstr "%1 kullanımı"
+
+#: src/pages/storagepage.cpp:510
+msgid "%1 free"
+msgstr "%1 boş"
+
+#: src/pages/storagepage.cpp:513
+msgid "%1 are kept by the file system for the system and can't be used."
+msgstr "%1 dosya sistemi tarafından sistem için tutulur ve kullanılamaz."
+
+#: src/pages/storagepage.cpp:634
+msgid "Measuring…"
+msgstr "Hesaplanıyor…"
+
+#: src/pages/storagepage.cpp:636
+msgid "There is nothing on this drive."
+msgstr "Bu sürücüde hiçbir şey yok."
+
+#: src/pages/storagepage.cpp:695 src/pages/folderview.cpp:492
+#: src/pages/folderview.cpp:511 src/pages/appspage.cpp:886
+#: src/pages/processespage.cpp:817
+msgid "Cancel"
+msgstr "İptal"
+
+#: src/pages/storagepage.cpp:717
+msgid "Some files could not be deleted"
+msgstr "Bazı dosyalar silinemedi"
+
+#: src/pages/storagepage.cpp:718
+msgid "Cleanup"
+msgstr "Temizlik"
+
+#: src/pages/storagepage.cpp:735
+msgid "Explore Home Folder…"
+msgstr "Ev Dizinine Gözatın…"
+
+#: src/pages/storagepage.cpp:738
+msgid "Explore File System…"
+msgstr "Dosya Sistemine Gözatın…"
+
+#: src/pages/storagepage.cpp:739
+msgid "Explore Folders…"
+msgstr "Dizinlere Gözatın…"
+
+#: src/pages/batterypage.cpp:80
+msgid "Uninterruptible Power Supply"
+msgstr "Kesintisiz Güç Kaynağı"
+
+#: src/pages/batterypage.cpp:81
+msgid "Mouse"
+msgstr "Fare"
+
+#: src/pages/batterypage.cpp:82
+msgid "Keyboard"
+msgstr "Klavye"
+
+#: src/pages/batterypage.cpp:83
+msgid "Game Controller"
+msgstr "Oyun Kolu"
+
+#: src/pages/batterypage.cpp:84
+msgid "Phone"
+msgstr "Telefon"
+
+#: src/pages/batterypage.cpp:85
+msgid "Tablet"
+msgstr "Tablet"
+
+#: src/pages/batterypage.cpp:86
+msgid "Pen"
+msgstr "Kalem"
+
+#: src/pages/batterypage.cpp:87
+msgid "Touchpad"
+msgstr "Dokunmatik Yüzey"
+
+#: src/pages/batterypage.cpp:88
+msgid "Headset"
+msgstr "Kulaklık Seti"
+
+#: src/pages/batterypage.cpp:89
+msgid "Headphones"
+msgstr "Kulaklıklar"
+
+#: src/pages/batterypage.cpp:90
+msgid "Speakers"
+msgstr "Hoparlörler"
+
+#: src/pages/batterypage.cpp:91
+msgid "Media Player"
+msgstr "Ortam Oynatıcısı"
+
+#: src/pages/batterypage.cpp:92
+msgid "Personal Digital Assistant"
+msgstr "Kişisel Dijital Asistanı (PDA)"
+
+#: src/pages/batterypage.cpp:93
+msgid "Computer"
+msgstr "Bilgisayar"
+
+#: src/pages/batterypage.cpp:94
+msgid "Remote Control"
+msgstr "Uzaktan Kumanda"
+
+#: src/pages/batterypage.cpp:102 src/pages/batterypage.cpp:208
+#: src/pages/batterypage.cpp:420
+msgid "Charging"
+msgstr "Doluyor"
+
+#: src/pages/batterypage.cpp:104 src/pages/batterypage.cpp:207
+#: src/pages/batterypage.cpp:419
+msgid "Discharging"
+msgstr "Boşalıyor"
+
+#: src/pages/batterypage.cpp:106
+msgctxt "battery state"
+msgid "Empty"
+msgstr "Boş"
+
+#: src/pages/batterypage.cpp:108
+msgid "Fully charged"
+msgstr "Tam dolu"
+
+#: src/pages/batterypage.cpp:110
+msgid "Waiting to charge"
+msgstr "Dolması bekleniyor"
+
+#: src/pages/batterypage.cpp:112
+msgid "Waiting to discharge"
+msgstr "Boşalması bekleniyor"
+
+#: src/pages/batterypage.cpp:122
+msgid "Lithium Ion"
+msgstr "Lityum İyon"
+
+#: src/pages/batterypage.cpp:124
+msgid "Lithium Polymer"
+msgstr "Lityum Polimer"
+
+#: src/pages/batterypage.cpp:126
+msgid "Lithium Iron Phosphate"
+msgstr "Lityum Demir Fosfat"
+
+#: src/pages/batterypage.cpp:128
+msgid "Lead acid"
+msgstr "Kurşun Asit"
+
+#: src/pages/batterypage.cpp:130
+msgid "Nickel Cadmium"
+msgstr "Nikel Kadmiyum"
+
+#: src/pages/batterypage.cpp:132
+msgid "Nickel metal hydride"
+msgstr "Nikel Metal Hidrit"
+
+#: src/pages/batterypage.cpp:145
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 saat"
+msgstr[1] "%1 saat"
+
+#: src/pages/batterypage.cpp:148
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 dakika"
+msgstr[1] "%1 dakika"
+
+#: src/pages/batterypage.cpp:163
+msgid "30 minutes"
+msgstr "30 dakika"
+
+#: src/pages/batterypage.cpp:164
+msgid "3 hours"
+msgstr "3 saat"
+
+#: src/pages/batterypage.cpp:165
+msgid "8 hours"
+msgstr "8 saat"
+
+#: src/pages/batterypage.cpp:166
+msgid "1 day"
+msgstr "1 gün"
+
+#: src/pages/batterypage.cpp:167
+msgid "1 week"
+msgstr "1 hafta"
+
+#: src/pages/batterypage.cpp:209 src/pages/batterypage.cpp:421
+msgctxt "battery history"
+msgid "Idle"
+msgstr "Boşta"
+
+#: src/pages/batterypage.cpp:239
+msgid "%1 d"
+msgstr "%1 g"
+
+#: src/pages/batterypage.cpp:244
+msgid "%1 h"
+msgstr "%1 sa"
+
+#: src/pages/batterypage.cpp:246
+msgid "%1 min"
+msgstr "1 dk"
+
+#: src/pages/batterypage.cpp:366
+msgid "Details"
+msgstr "Ayrıntılar"
+
+#: src/pages/batterypage.cpp:375
+msgid "Vendor"
+msgstr "Üretici"
+
+#: src/pages/batterypage.cpp:376
+msgid "Model"
+msgstr "Model"
+
+#: src/pages/batterypage.cpp:377
+msgid "Technology"
+msgstr "Teknoloji"
+
+#: src/pages/batterypage.cpp:378
+msgid "Energy"
+msgstr "Enerji"
+
+#: src/pages/batterypage.cpp:379
+msgid "Energy when full"
+msgstr "Enerji doluyken"
+
+#: src/pages/batterypage.cpp:380
+msgid "Health"
+msgstr "Sağlık"
+
+#: src/pages/batterypage.cpp:381 src/pages/batterypage.cpp:441
+msgid "Power"
+msgstr "Güç"
+
+#: src/pages/batterypage.cpp:382
+msgid "Voltage"
+msgstr "Gerilim"
+
+#: src/pages/batterypage.cpp:383
+msgid "Charge cycles"
+msgstr "Şarj döngüleri"
+
+#: src/pages/batterypage.cpp:384 src/pages/resourcespage.cpp:164
+msgid "Temperature"
+msgstr "Isı"
+
+#: src/pages/batterypage.cpp:425
+msgid "No history is available for this device yet"
+msgstr "Bu cihaz için henüz bir geçmiş bilgisi yok"
+
+#: src/pages/batterypage.cpp:440
+msgid "Charge"
+msgstr "Şarj"
+
+#: src/pages/batterypage.cpp:619
+msgid "%1, %2 remaining"
+msgstr "%1, %2 kaldı"
+
+#: src/pages/batterypage.cpp:621
+msgid "%1, %2 until full"
+msgstr "%1, tam doluma %2 kaldı"
+
+#: src/pages/flatpakview.cpp:76 src/pages/folderview.cpp:99
+msgid "Back to the overview"
+msgstr "Genel görünüme dön"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132 src/pages/appspage.cpp:60
+#: src/pages/processespage.cpp:58
+msgid "Name"
+msgstr "İsim"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Type"
+msgstr "Tür"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Installation"
+msgstr "Kurulum"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132
+msgid "Size"
+msgstr "Boyut"
+
+#: src/pages/flatpakview.cpp:267
+msgid "App"
+msgstr "Uygulama"
+
+#: src/pages/flatpakview.cpp:267
+msgid "Runtime"
+msgstr "Çalıştırma ortamı"
+
+#: src/pages/flatpakview.cpp:270 src/pages/processespage.cpp:60
+msgid "User"
+msgstr "Kullanıcı"
+
+#: src/pages/flatpakview.cpp:270
+msgid "System"
+msgstr "Sistem"
+
+#: src/pages/flatpakview.cpp:341 src/pages/steamview.cpp:449
+#: src/pages/folderview.cpp:465
+msgid "%1 selected, %2"
+msgid_plural "%1 selected, %2"
+msgstr[0] "%1 seçili, %2"
+msgstr[1] "%1 seçili, %2"
+
+#: src/pages/flatpakview.cpp:355
+msgid "%1 app, %2"
+msgid_plural "%1 apps, %2"
+msgstr[0] "%1 uygulama, %2"
+msgstr[1] "%1 uygulama, %2"
+
+#: src/pages/resourcespage.cpp:127 src/pages/resourcespage.cpp:161
+#: src/pages/resourcespage.cpp:171
+msgid "Collecting data…"
+msgstr "Veri toplanıyor…"
+
+#: src/pages/resourcespage.cpp:130
+msgid "Overall usage"
+msgstr "Genel kullanım"
+
+#: src/pages/resourcespage.cpp:139
+msgid "CPU cores"
+msgstr "CPU çekirdekleri"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Receiving"
+msgstr "Alınıyor"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Total Received"
+msgstr "Toplam Alınan"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Sending"
+msgstr "Gönderiliyor"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Total Sent"
+msgstr "Toplam Gönderilen"
+
+#: src/pages/resourcespage.cpp:147
+msgid "Network"
+msgstr "Ağ"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Reading"
+msgstr "Okunuyor"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Total Read"
+msgstr "Toplam Okuma"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Writing"
+msgstr "Yazılıyor"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Total Written"
+msgstr "Toplam Yazma"
+
+#: src/pages/resourcespage.cpp:174
+msgid "Fan Speed"
+msgstr "Fan Hızı"
+
+#: src/pages/resourcespage.cpp:269
+msgid "Offline"
+msgstr "Çevrimdışı"
+
+#: src/pages/resourcespage.cpp:287
+msgid "Usage unavailable from driver"
+msgstr "Sürücüden kullanıma erişilemiyor"
+
+#: src/pages/resourcespage.cpp:311
+msgid "Not configured"
+msgstr "Yapılandırılmamış"
+
+#: src/pages/resourcespage.cpp:322 src/pages/resourcespage.cpp:341
+msgid "Unavailable"
+msgstr "Erişilemiyor"
+
+#: src/pages/steamview.cpp:102
+msgid "Back"
+msgstr "Geri"
+
+#: src/pages/steamview.cpp:105
+msgid "Steam games"
+msgstr "Steam oyunları"
+
+#: src/pages/steamview.cpp:125
+msgid "Drive"
+msgstr "Sürücü"
+
+#: src/pages/steamview.cpp:125
+msgid "Last played"
+msgstr "Son oynatılan"
+
+#: src/pages/steamview.cpp:315
+msgid "Left over from removed games"
+msgstr "Kaldırılan oyunlardan geriye kalanlar"
+
+#: src/pages/steamview.cpp:355
+msgid "Never"
+msgstr "Asla"
+
+#: src/pages/steamview.cpp:463
+msgid "%1 game, %2"
+msgid_plural "%1 games, %2"
+msgstr[0] "%1 oyun, %2"
+msgstr[1] "%1 oyun, %2"
+
+#: src/pages/folderview.cpp:132
+msgid "Share"
+msgstr "Pay"
+
+#: src/pages/folderview.cpp:132
+msgid "Modified"
+msgstr "Değiştirilme"
+
+#: src/pages/folderview.cpp:173
+msgid "Show in File Manager"
+msgstr "Dosya Yöneticisinde Göster"
+
+#: src/pages/folderview.cpp:176 src/pages/folderview.cpp:491
+#: src/pages/folderview.cpp:492 src/pages/folderview.cpp:574
+msgid "Move to Trash"
+msgstr "Çöpe Taşı"
+
+#: src/pages/folderview.cpp:262
+msgid "Home"
+msgstr "Ev Dizini"
+
+#: src/pages/folderview.cpp:270
+msgid "File System"
+msgstr "Dosya Sistemi"
+
+#: src/pages/folderview.cpp:367
+msgid "Can't be read"
+msgstr "Okunamıyor"
+
+#: src/pages/folderview.cpp:414
+msgid "There is nothing in this folder."
+msgstr "Bu dizinde hiçbir şey yok."
+
+#: src/pages/folderview.cpp:417
+msgid "Folders you can't read are left out of the sizes."
+msgstr "Okuyamadığınız dizinler boyutlandırma işlemine dahil edilmez."
+
+#: src/pages/folderview.cpp:471
+msgid "%1 item, %2"
+msgid_plural "%1 items, %2"
+msgstr[0] "%1 öğe, %2"
+msgstr[1] "%1 öğe, %2"
+
+#: src/pages/folderview.cpp:486
+msgid "Move \"%1\" to the trash?"
+msgstr "\"%1\" çöpe taşınsın mı?"
+
+#: src/pages/folderview.cpp:487
+msgid "Move %1 item to the trash?"
+msgid_plural "Move %1 items to the trash?"
+msgstr[0] "%1 öge çöpe taşınsın mı?"
+msgstr[1] "%1 öge çöpe taşınsın mı?"
+
+#: src/pages/folderview.cpp:489
+msgid "%1 will be freed when the trash is emptied."
+msgstr "Çöp boşaltıldığında %1 alan serbest kalacak."
+
+#: src/pages/folderview.cpp:494 src/disk.cpp:415
+msgid "Could not move it to the trash"
+msgstr "Çöp kutusuna taşınamadı"
+
+#: src/pages/folderview.cpp:505
+msgid "Permanently delete \"%1\"?"
+msgstr "\"%1\" kalıcı olarak silinsin mi?"
+
+#: src/pages/folderview.cpp:506
+msgid "Permanently delete %1 item?"
+msgid_plural "Permanently delete %1 items?"
+msgstr[0] "%1 öge kalıcı olarak silinsin mi?"
+msgstr[1] "%1 öge kalıcı olarak silinsin mi?"
+
+#: src/pages/folderview.cpp:509
+msgid "%1 will be freed. This can't be undone."
+msgstr "%1 alan boşaltılacak. Bu işlem geri alınamaz."
+
+#: src/pages/folderview.cpp:510 src/pages/folderview.cpp:511
+#: src/pages/folderview.cpp:575
+msgid "Delete"
+msgstr "Sil"
+
+#: src/pages/folderview.cpp:513 src/disk.cpp:404
+msgid "Could not delete it"
+msgstr "Silinemedi"
+
+#: src/pages/appspage.cpp:62 src/pages/processespage.cpp:63
+msgid "Started"
+msgstr "Başlatma"
+
+#: src/pages/appspage.cpp:64 src/pages/processespage.cpp:67
+msgid "CPU Time"
+msgstr "CPU Zamanı"
+
+#: src/pages/appspage.cpp:67 src/pages/processespage.cpp:73
+msgid "Disk Read"
+msgstr "Diskten Okuma"
+
+#: src/pages/appspage.cpp:68 src/pages/processespage.cpp:74
+msgid "Disk Write"
+msgstr "Diske Yazma"
+
+#: src/pages/appspage.cpp:69 src/pages/processespage.cpp:75
+msgid "Disk Read Total"
+msgstr "Toplam Diskten Okuma"
+
+#: src/pages/appspage.cpp:70 src/pages/processespage.cpp:76
+msgid "Disk Write Total"
+msgstr "Toplam Diske Yazma"
+
+#: src/pages/appspage.cpp:72 src/pages/processespage.cpp:78
+msgid "Video Memory"
+msgstr "Video Belleği"
+
+#: src/pages/appspage.cpp:73 src/pages/processespage.cpp:79
+msgid "Video Encoder"
+msgstr "Video Kodlayıcı"
+
+#: src/pages/appspage.cpp:74 src/pages/processespage.cpp:80
+msgid "Video Decoder"
+msgstr "Video Çözücü"
+
+#: src/pages/appspage.cpp:145 src/pages/appspage.cpp:147
+#: src/pages/appspage.cpp:470
+msgid "End Application"
+msgstr "Uygulamayı Sonlandır"
+
+#: src/pages/appspage.cpp:145 src/pages/processespage.cpp:205
+msgid "End \"%1\"?"
+msgstr "\"%1\" sonlandırısın mı?"
+
+#: src/pages/appspage.cpp:146
+msgid "All its processes will be asked to quit. They may lose unsaved work."
+msgstr "Tüm süreçlerinin sonlandırılması istenecektir. Kaydedilmemiş çalışmalar kaybolabilir."
+
+#: src/pages/appspage.cpp:147
+msgid "Could not end the application"
+msgstr "Uygulama sonlandırılamadı"
+
+#: src/pages/appspage.cpp:149 src/pages/appspage.cpp:151
+msgid "Kill Application"
+msgstr "Uygulamayı Öldür"
+
+#: src/pages/appspage.cpp:149 src/pages/processespage.cpp:209
+msgid "Kill \"%1\"?"
+msgstr "\"%1\" öldürülsün mü?"
+
+#: src/pages/appspage.cpp:150
+msgid "All its processes will stop immediately. Unsaved work may be lost."
+msgstr "Tüm işlemler hemen durdurulacaktır. Kaydedilmemiş çalışmalar kaybolabilir."
+
+#: src/pages/appspage.cpp:151
+msgid "Could not kill the application"
+msgstr "Uygulama öldürülemedi"
+
+#: src/pages/appspage.cpp:153
+msgid "Stop Application"
+msgstr "Uygulamayı Durdur"
+
+#: src/pages/appspage.cpp:154
+msgid "Could not stop the application"
+msgstr "Uygulama durdurulamadı"
+
+#: src/pages/appspage.cpp:156
+msgid "Continue Application"
+msgstr "Uygulamayı Sürdür"
+
+#: src/pages/appspage.cpp:157
+msgid "Could not continue the application"
+msgstr "Uygulamaya devam edilemedi"
+
+#: src/pages/appspage.cpp:464 src/pages/processespage.cpp:337
+msgid "Search"
+msgstr "Ara"
+
+#: src/pages/appspage.cpp:482
+msgid "Pauses the application"
+msgstr "Uygulamarı durdurur"
+
+#: src/pages/appspage.cpp:608 src/pages/processespage.cpp:527
+msgid "Use Default"
+msgstr "Varsayılanı Kullan"
+
+#: src/pages/processespage.cpp:59
+msgid "PID"
+msgstr "PID"
+
+#: src/pages/processespage.cpp:61
+msgid "State"
+msgstr "Durum"
+
+#: src/pages/processespage.cpp:62
+msgid "Priority"
+msgstr "Öncelik"
+
+#: src/pages/processespage.cpp:64
+msgid "Systemd Unit"
+msgstr "Systemd Birimi"
+
+#: src/pages/processespage.cpp:65
+msgid "Command Line"
+msgstr "Komut Satırı"
+
+#: src/pages/processespage.cpp:69
+msgid "Virtual Memory"
+msgstr "Sanal Bellek"
+
+#: src/pages/processespage.cpp:70
+msgid "Resident Memory"
+msgstr "Yerleşik Bellek"
+
+#: src/pages/processespage.cpp:71
+msgid "Shared Memory"
+msgstr "Paylaşılan Bellek"
+
+#: src/pages/processespage.cpp:205 src/pages/processespage.cpp:207
+#: src/pages/processespage.cpp:357
+msgid "End Process"
+msgstr "Süreci Sonlandır"
+
+#: src/pages/processespage.cpp:206
+msgid "The process will be asked to quit. It may lose unsaved work."
+msgstr "Sürecin sonlandırılması istenecektir. Kaydedilmemiş çalışmalar kaybolabilir."
+
+#: src/pages/processespage.cpp:207
+msgid "Could not end the process"
+msgstr "Süreç sonlandırılamadı"
+
+#: src/pages/processespage.cpp:209 src/pages/processespage.cpp:211
+msgid "Kill Process"
+msgstr "Süreci Öldür"
+
+#: src/pages/processespage.cpp:210
+msgid "The process will stop immediately. Unsaved work may be lost."
+msgstr "Süreç hemen durdurulacaktır. Kaydedilmemiş çalışmalar kaybolabilir."
+
+#: src/pages/processespage.cpp:211
+msgid "Could not kill the process"
+msgstr "Süreç öldürülemedi"
+
+#: src/pages/processespage.cpp:213
+msgid "Stop Process"
+msgstr "Süreci Durdur"
+
+#: src/pages/processespage.cpp:214
+msgid "Could not stop the process"
+msgstr "Süreç durdurulamadı"
+
+#: src/pages/processespage.cpp:216
+msgid "Continue Process"
+msgstr "Süreci Sürdür"
+
+#: src/pages/processespage.cpp:217
+msgid "Could not continue the process"
+msgstr "Sürece devam edilmedi"
+
+#: src/pages/processespage.cpp:343
+msgid "All Processes"
+msgstr "Tüm Süreçler"
+
+#: src/pages/processespage.cpp:344
+msgid "My Processes"
+msgstr "Süreçlerim"
+
+#: src/pages/processespage.cpp:345
+msgid "Active Processes"
+msgstr "Etkin Süreçler"
+
+#: src/pages/processespage.cpp:350
+msgid "Process tree"
+msgstr "Süreç ağacı"
+
+#: src/pages/processespage.cpp:351
+msgid "Show each process under the one that started it"
+msgstr "Her bir süreci, onu başlatan sürecin altında gösterir"
+
+#: src/pages/processespage.cpp:370
+msgid "Pauses the process"
+msgstr "Süreci durdurur"
+
+#: src/pages/processespage.cpp:833
+msgid "The selected process has already exited."
+msgstr "Seçilen işlem zaten sona erdi."
+
+#: src/disk.cpp:117 src/disk.cpp:141
+msgid "System drive"
+msgstr "Sistem sürücüsü"
+
+#: src/pages/processespage.cpp:963
+msgid "You do not have permission to end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Diğer kullanıcıların süreçlerini sonlandırma izniniz yok. polkit ile yeniden kimlik doğrulaması yapıp tekrar deneyin."
+
+#: src/pages/processespage.cpp:961
+msgid "You do not have permission to forcibly end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Diğer kullanıcıların süreçlerini zorla sonlandırma izniniz yok. polkit ile yeniden kimlik doğrulaması yapıp tekrar deneyin."

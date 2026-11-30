@@ -1,0 +1,1007 @@
+# Bulgarian translation for linuxmint
+# Copyright (c) 2026 Rosetta Contributors and Canonical Ltd 2026
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: miryulight@example.com\n"
+"POT-Creation-Date: 2026-11-29 12:04+0800\n"
+"PO-Revision-Date: 2026-11-22 11:18+0000\n"
+"Last-Translator: Salif Mehmed <mail@salif.eu>\n"
+"Language-Team: Bulgarian <bg@li.org>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
+"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+
+#: src/proc.cpp:390 src/proc.cpp:410 src/nvml.cpp:285
+msgid "Unknown GPU"
+msgstr "Неизвестно GPU"
+
+#: src/chunk.cpp:51
+msgid "Cache"
+msgstr "Кеш"
+
+#: src/chunk.cpp:69
+msgid "Clear Cache…"
+msgstr "Изчистване на кеша…"
+
+#: src/chunk.cpp:70
+msgid "Clear the cache?"
+msgstr "Да изчистя ли кеша?"
+
+#: src/chunk.cpp:72
+msgid "%1 of temporary files will be deleted. Programs can be slower the first time they start afterwards."
+msgstr "%1 временни файла ще бъдат изтрити. Някои програми може да са по-бавни при първото си стартиране след това."
+
+#: src/chunk.cpp:75
+msgid "Clear Cache"
+msgstr "Изчисти кеша"
+
+#: src/chunk.cpp:84
+msgid "Temp files"
+msgstr "Временни файлове"
+
+#: src/chunk.cpp:104
+msgid "System cache"
+msgstr "Системен кеш"
+
+#: src/chunk.cpp:119
+msgid "Log files"
+msgstr "Файлове с отчети"
+
+#: src/chunk.cpp:158
+msgid "Other"
+msgstr "Друго"
+
+#: src/chunk.cpp:177
+msgid "Hidden files"
+msgstr "Скрити файлове"
+
+#: src/chunk.cpp:199
+msgid "Personal files"
+msgstr "Лични файлове"
+
+#: src/chunk.cpp:245
+msgid "System Snapshots"
+msgstr "Системни снимки"
+
+#: src/chunk.cpp:266 src/graphs.cpp:103 src/pages/resourcespage.cpp:303
+#: src/pages/resourcespage.cpp:307 src/pages/resourcespage.cpp:311
+#: src/pages/appspage.cpp:66 src/pages/processespage.cpp:72
+msgid "Swap"
+msgstr "Виртуална памет"
+
+#: src/chunk.cpp:308
+msgid "Trash"
+msgstr "Кошче"
+
+#: src/chunk.cpp:350
+msgctxt "trash"
+msgid "Empty"
+msgstr "Празно"
+
+#: src/chunk.cpp:359
+msgid "Empty Trash…"
+msgstr "Изпразване на кошчето"
+
+#: src/chunk.cpp:360
+msgid "Empty the trash?"
+msgstr "Да изпразня ли кошчето?"
+
+#: src/chunk.cpp:361
+msgid "%1 will be deleted for good."
+msgstr "%1 ще бъде изтрито завинаги."
+
+#: src/chunk.cpp:362
+msgid "Empty Trash"
+msgstr "Изпразни кошчето"
+
+#: src/chunk.cpp:387 src/pages/flatpakview.cpp:79
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: src/chunk.cpp:403
+msgid "Steam"
+msgstr "Steam"
+
+#: src/mainwindow.cpp:25 src/platform.h:25 src/platform_qt.cpp:19
+#: src/platform_kf6.cpp:22
+msgid "System Monitor"
+msgstr "Наблюдение на системата"
+
+#: src/mainwindow.cpp:55
+msgid "Resources"
+msgstr "Ресурси"
+
+#: src/mainwindow.cpp:66
+msgid "Apps"
+msgstr "Приложения"
+
+#: src/mainwindow.cpp:71 src/pages/appspage.cpp:61
+msgid "Processes"
+msgstr "Процеси"
+
+#: src/mainwindow.cpp:76 src/mainwindow.cpp:187 src/pages/batterypage.cpp:79
+#: src/pages/batterypage.cpp:192
+msgid "Battery"
+msgstr "Батерия"
+
+#: src/mainwindow.cpp:81
+msgid "Storage"
+msgstr "Дисково пространство"
+
+#: src/format.cpp:22
+msgid "%1 byte"
+msgid_plural "%1 bytes"
+msgstr[0] "%1 байт"
+msgstr[1] "%1 байта"
+
+#: src/format.cpp:65 src/graphs.cpp:125
+msgid "%1/s"
+msgstr "%1/с"
+
+#: src/format.cpp:77
+msgid "Very High"
+msgstr "Много високо"
+
+#: src/format.cpp:80
+msgid "High"
+msgstr "Високо"
+
+#: src/format.cpp:83
+msgid "Normal"
+msgstr "Нормално"
+
+#: src/format.cpp:86
+msgid "Low"
+msgstr "Ниско"
+
+#: src/format.cpp:88
+msgid "Very Low"
+msgstr "Много ниско"
+
+#: src/format.cpp:109
+msgid "Today, %1"
+msgstr "Днес, %1"
+
+#: src/format.cpp:112
+msgid "Yesterday, %1"
+msgstr "Вчера, %1"
+
+#: src/format.cpp:120
+msgid "Running"
+msgstr "Работещи"
+
+#: src/format.cpp:123
+msgid "Sleeping"
+msgstr "Спящи"
+
+#: src/format.cpp:126
+msgid "Disk Sleep"
+msgstr "Заспиване на диск"
+
+#: src/format.cpp:129
+msgid "Stopped"
+msgstr "Спряно"
+
+#: src/format.cpp:132
+msgid "Tracing Stop"
+msgstr "Спиране на проследяване"
+
+#: src/format.cpp:135
+msgid "Zombie"
+msgstr "Зомби"
+
+#: src/format.cpp:138
+msgid "Dead"
+msgstr "Мъртъв"
+
+#: src/format.cpp:141
+msgctxt "process state"
+msgid "Idle"
+msgstr "Неактивен"
+
+#: src/graphs.cpp:72 src/graphs.cpp:100 src/pages/resourcespage.cpp:275
+#: src/pages/resourcespage.cpp:276 src/pages/appspage.cpp:63
+#: src/pages/processespage.cpp:66
+msgid "CPU"
+msgstr "Процесор"
+
+#: src/graphs.cpp:75 src/graphs.cpp:101 src/nvml.cpp:352 src/nvml.cpp:356
+#: src/pages/resourcespage.cpp:282 src/pages/resourcespage.cpp:283
+#: src/pages/resourcespage.cpp:286 src/pages/appspage.cpp:71
+#: src/pages/processespage.cpp:77
+msgid "GPU"
+msgstr "Видео"
+
+#: src/graphs.cpp:77 src/pages/resourcespage.cpp:155
+msgid "Disk"
+msgstr "Диск"
+
+#: src/graphs.cpp:102 src/pages/resourcespage.cpp:294
+#: src/pages/resourcespage.cpp:298 src/pages/appspage.cpp:65
+#: src/pages/processespage.cpp:68
+msgid "Memory"
+msgstr "Памет"
+
+#: src/graphs.cpp:108
+msgid "Received"
+msgstr "Общо получени"
+
+#: src/graphs.cpp:109
+msgid "Sent"
+msgstr "Изпратено"
+
+#: src/graphs.cpp:114
+msgid "Read"
+msgstr "Четете"
+
+#: src/graphs.cpp:115
+msgid "Written"
+msgstr "Записване"
+
+#: src/graphs.cpp:121
+msgid "< 1 kB/s"
+msgstr "< 1 kB/s"
+
+#: src/graphs.cpp:259
+msgid "1 min"
+msgstr "1 мин"
+
+#: src/graphs.cpp:261
+msgid "%1 secs"
+msgstr "%1 скди"
+
+#: src/graphs.cpp:713
+msgid "%1 °C"
+msgstr "%1 °C"
+
+#: src/graphs.cpp:735
+msgid "Fan %1"
+msgstr "Вентилатор %1"
+
+#: src/graphs.cpp:805
+msgid "%1 RPM"
+msgstr "%1 RPM"
+
+#: src/main.cpp:21 src/platform.h:26 src/platform_kf6.cpp:24
+msgid "Monitor system resources and processes"
+msgstr "Наблюдение на системните ресурси и процеси"
+
+#: src/main.cpp:25
+msgid "Open this page on startup."
+msgstr "Отваряне на тази страница при стартиране."
+
+#: src/platform.h:27
+msgid "Version %1"
+msgstr "Версия %1"
+
+#: src/platform.h:28
+msgid "Licensed under the GNU General Public License, version 3 or later."
+msgstr "Лицензирано под GNU GPL версия 3 или по-нова."
+
+#: src/platform_qt.cpp:124 src/platform_kf6.cpp:120
+msgid "About System Monitor"
+msgstr "Наблюдение на системата"
+
+#: src/pages/storagepage.cpp:161 src/pages/flatpakview.cpp:92
+#: src/pages/steamview.cpp:118 src/pages/folderview.cpp:125
+msgid "Measure again"
+msgstr "Измери отново"
+
+#: src/pages/storagepage.cpp:509
+msgid "used of %1"
+msgstr "използвано от %1"
+
+#: src/pages/storagepage.cpp:510
+msgid "%1 free"
+msgstr "%1 свободни"
+
+#: src/pages/storagepage.cpp:513
+msgid "%1 are kept by the file system for the system and can't be used."
+msgstr "%1 са запазени за системата и не може да се използват."
+
+#: src/pages/storagepage.cpp:634
+msgid "Measuring…"
+msgstr "Измерване…"
+
+#: src/pages/storagepage.cpp:636
+msgid "There is nothing on this drive."
+msgstr "На този диск няма нищо."
+
+#: src/pages/storagepage.cpp:695 src/pages/folderview.cpp:492
+#: src/pages/folderview.cpp:511 src/pages/appspage.cpp:886
+#: src/pages/processespage.cpp:817
+msgid "Cancel"
+msgstr "Отказ"
+
+#: src/pages/storagepage.cpp:717
+msgid "Some files could not be deleted"
+msgstr "Някои файлове не могат да бъдат изтрити"
+
+#: src/pages/storagepage.cpp:718
+msgid "Cleanup"
+msgstr "Почистване"
+
+#: src/pages/storagepage.cpp:735
+msgid "Explore Home Folder…"
+msgstr "Изследване на домашната папка…"
+
+#: src/pages/storagepage.cpp:738
+msgid "Explore File System…"
+msgstr "Изследване на файловата система…"
+
+#: src/pages/storagepage.cpp:739
+msgid "Explore Folders…"
+msgstr "Изследване на папки"
+
+#: src/pages/batterypage.cpp:80
+msgid "Uninterruptible Power Supply"
+msgstr "Непрекъснато електрозахранване (UPS)"
+
+#: src/pages/batterypage.cpp:81
+msgid "Mouse"
+msgstr "Мишка"
+
+#: src/pages/batterypage.cpp:82
+msgid "Keyboard"
+msgstr "Клавиатура"
+
+#: src/pages/batterypage.cpp:83
+msgid "Game Controller"
+msgstr "Игрови контролер"
+
+#: src/pages/batterypage.cpp:84
+msgid "Phone"
+msgstr "Телефон"
+
+#: src/pages/batterypage.cpp:85
+msgid "Tablet"
+msgstr "Таблет"
+
+#: src/pages/batterypage.cpp:86
+msgid "Pen"
+msgstr "Писалка"
+
+#: src/pages/batterypage.cpp:87
+msgid "Touchpad"
+msgstr "Сензорен панел"
+
+#: src/pages/batterypage.cpp:88
+msgid "Headset"
+msgstr "Слушалка"
+
+#: src/pages/batterypage.cpp:89
+msgid "Headphones"
+msgstr "Слушалки"
+
+#: src/pages/batterypage.cpp:90
+msgid "Speakers"
+msgstr "Говорители"
+
+#: src/pages/batterypage.cpp:91
+msgid "Media Player"
+msgstr "Медиен плеър"
+
+#: src/pages/batterypage.cpp:92
+msgid "Personal Digital Assistant"
+msgstr "Личен дигитален асистент"
+
+#: src/pages/batterypage.cpp:93
+msgid "Computer"
+msgstr "Компютър"
+
+#: src/pages/batterypage.cpp:94
+msgid "Remote Control"
+msgstr "Дистанционно управление"
+
+#: src/pages/batterypage.cpp:102 src/pages/batterypage.cpp:208
+#: src/pages/batterypage.cpp:420
+msgid "Charging"
+msgstr "Зареждане"
+
+#: src/pages/batterypage.cpp:104 src/pages/batterypage.cpp:207
+#: src/pages/batterypage.cpp:419
+msgid "Discharging"
+msgstr "Разреждащ се"
+
+#: src/pages/batterypage.cpp:106
+msgctxt "battery state"
+msgid "Empty"
+msgstr "Празно"
+
+#: src/pages/batterypage.cpp:108
+msgid "Fully charged"
+msgstr "Напълно заредена"
+
+#: src/pages/batterypage.cpp:110
+msgid "Waiting to charge"
+msgstr "Изчаква зареждане"
+
+#: src/pages/batterypage.cpp:112
+msgid "Waiting to discharge"
+msgstr "Изчаква разреждане"
+
+#: src/pages/batterypage.cpp:122
+msgid "Lithium Ion"
+msgstr "Литиево-йонна"
+
+#: src/pages/batterypage.cpp:124
+msgid "Lithium Polymer"
+msgstr "Литиево-полимерна"
+
+#: src/pages/batterypage.cpp:126
+msgid "Lithium Iron Phosphate"
+msgstr "Литиево-желязно-фосфатна"
+
+#: src/pages/batterypage.cpp:128
+msgid "Lead acid"
+msgstr "Оловна"
+
+#: src/pages/batterypage.cpp:130
+msgid "Nickel Cadmium"
+msgstr "Никелово-кадмиева"
+
+#: src/pages/batterypage.cpp:132
+msgid "Nickel metal hydride"
+msgstr "Никелово-метално-хидридна"
+
+#: src/pages/batterypage.cpp:145
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 час"
+msgstr[1] "%1 часа"
+
+#: src/pages/batterypage.cpp:148
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 минута"
+msgstr[1] "%1 минути"
+
+#: src/pages/batterypage.cpp:163
+msgid "30 minutes"
+msgstr "30 минути"
+
+#: src/pages/batterypage.cpp:164
+msgid "3 hours"
+msgstr "3 часа"
+
+#: src/pages/batterypage.cpp:165
+msgid "8 hours"
+msgstr "8 часа"
+
+#: src/pages/batterypage.cpp:166
+msgid "1 day"
+msgstr "1 ден"
+
+#: src/pages/batterypage.cpp:167
+msgid "1 week"
+msgstr "1 седмица"
+
+#: src/pages/batterypage.cpp:209 src/pages/batterypage.cpp:421
+msgctxt "battery history"
+msgid "Idle"
+msgstr "В покой"
+
+#: src/pages/batterypage.cpp:239
+msgid "%1 d"
+msgstr "%1 д"
+
+#: src/pages/batterypage.cpp:244
+msgid "%1 h"
+msgstr "%1 ч"
+
+#: src/pages/batterypage.cpp:246
+msgid "%1 min"
+msgstr "1 мин"
+
+#: src/pages/batterypage.cpp:366
+msgid "Details"
+msgstr "Детайли"
+
+#: src/pages/batterypage.cpp:375
+msgid "Vendor"
+msgstr "Производител"
+
+#: src/pages/batterypage.cpp:376
+msgid "Model"
+msgstr "Модел"
+
+#: src/pages/batterypage.cpp:377
+msgid "Technology"
+msgstr "Технология"
+
+#: src/pages/batterypage.cpp:378
+msgid "Energy"
+msgstr "Енергия"
+
+#: src/pages/batterypage.cpp:379
+msgid "Energy when full"
+msgstr "Енергия след зареждане"
+
+#: src/pages/batterypage.cpp:380
+msgid "Health"
+msgstr "Здраве"
+
+#: src/pages/batterypage.cpp:381 src/pages/batterypage.cpp:441
+msgid "Power"
+msgstr "Производителност"
+
+#: src/pages/batterypage.cpp:382
+msgid "Voltage"
+msgstr "Волтаж"
+
+#: src/pages/batterypage.cpp:383
+msgid "Charge cycles"
+msgstr "Цикли на зареждане"
+
+#: src/pages/batterypage.cpp:384 src/pages/resourcespage.cpp:164
+msgid "Temperature"
+msgstr "Температура"
+
+#: src/pages/batterypage.cpp:425
+msgid "No history is available for this device yet"
+msgstr "Все още няма налична история за това устройство"
+
+#: src/pages/batterypage.cpp:440
+msgid "Charge"
+msgstr "Заряд"
+
+#: src/pages/batterypage.cpp:619
+msgid "%1, %2 remaining"
+msgstr "%1, остават %2"
+
+#: src/pages/batterypage.cpp:621
+msgid "%1, %2 until full"
+msgstr "%1, %2 до напълване"
+
+#: src/pages/flatpakview.cpp:76 src/pages/folderview.cpp:99
+msgid "Back to the overview"
+msgstr "Обратно към преглед"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132 src/pages/appspage.cpp:60
+#: src/pages/processespage.cpp:58
+msgid "Name"
+msgstr "Име"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Type"
+msgstr "Тип"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Installation"
+msgstr "Инсталация"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132
+msgid "Size"
+msgstr "Размер"
+
+#: src/pages/flatpakview.cpp:267
+msgid "App"
+msgstr "Приложение"
+
+#: src/pages/flatpakview.cpp:267
+msgid "Runtime"
+msgstr "Среда за изпълнение"
+
+#: src/pages/flatpakview.cpp:270 src/pages/processespage.cpp:60
+msgid "User"
+msgstr "Потребител"
+
+#: src/pages/flatpakview.cpp:270
+msgid "System"
+msgstr "Системен"
+
+#: src/pages/flatpakview.cpp:341 src/pages/steamview.cpp:449
+#: src/pages/folderview.cpp:465
+msgid "%1 selected, %2"
+msgid_plural "%1 selected, %2"
+msgstr[0] "%1 избран, %2"
+msgstr[1] "%1 избрани, %2"
+
+#: src/pages/flatpakview.cpp:355
+msgid "%1 app, %2"
+msgid_plural "%1 apps, %2"
+msgstr[0] "%1 приложение, %2"
+msgstr[1] "%1 приложения, %2"
+
+#: src/pages/resourcespage.cpp:127 src/pages/resourcespage.cpp:161
+#: src/pages/resourcespage.cpp:171
+msgid "Collecting data…"
+msgstr "Събират се данни…"
+
+#: src/pages/resourcespage.cpp:130
+msgid "Overall usage"
+msgstr "Обща употреба"
+
+#: src/pages/resourcespage.cpp:139
+msgid "CPU cores"
+msgstr "Ядра"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Receiving"
+msgstr "Получаване"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Total Received"
+msgstr "Общо получени"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Sending"
+msgstr "Изпращане"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Total Sent"
+msgstr "Общо изпратени"
+
+#: src/pages/resourcespage.cpp:147
+msgid "Network"
+msgstr "Мрежа"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Reading"
+msgstr "Четете"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Total Read"
+msgstr "Общо прочетени"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Writing"
+msgstr "Записване"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Total Written"
+msgstr "Общо записани"
+
+#: src/pages/resourcespage.cpp:174
+msgid "Fan Speed"
+msgstr "Скорост на вентилатор"
+
+#: src/pages/resourcespage.cpp:269
+msgid "Offline"
+msgstr "Изключен"
+
+#: src/pages/resourcespage.cpp:287
+msgid "Usage unavailable from driver"
+msgstr "Употребата не се поддържа от драйвера"
+
+#: src/pages/resourcespage.cpp:311
+msgid "Not configured"
+msgstr "Не е конфигурирано"
+
+#: src/pages/resourcespage.cpp:322 src/pages/resourcespage.cpp:341
+msgid "Unavailable"
+msgstr "Недостъпно"
+
+#: src/pages/steamview.cpp:102
+msgid "Back"
+msgstr "Назад"
+
+#: src/pages/steamview.cpp:105
+msgid "Steam games"
+msgstr "Steam игри"
+
+#: src/pages/steamview.cpp:125
+msgid "Drive"
+msgstr "Устройство"
+
+#: src/pages/steamview.cpp:125
+msgid "Last played"
+msgstr "Последно играна"
+
+#: src/pages/steamview.cpp:315
+msgid "Left over from removed games"
+msgstr "Останало след премахнати игри"
+
+#: src/pages/steamview.cpp:355
+msgid "Never"
+msgstr "Никога"
+
+#: src/pages/steamview.cpp:463
+msgid "%1 game, %2"
+msgid_plural "%1 games, %2"
+msgstr[0] "%1 игра, %2"
+msgstr[1] "%1 игри, %2"
+
+#: src/pages/folderview.cpp:132
+msgid "Share"
+msgstr "Споделяне"
+
+#: src/pages/folderview.cpp:132
+msgid "Modified"
+msgstr "Променен"
+
+#: src/pages/folderview.cpp:173
+msgid "Show in File Manager"
+msgstr "Покажи във файловия мениджър"
+
+#: src/pages/folderview.cpp:176 src/pages/folderview.cpp:491
+#: src/pages/folderview.cpp:492 src/pages/folderview.cpp:574
+msgid "Move to Trash"
+msgstr "Преместване в кошчето"
+
+#: src/pages/folderview.cpp:262
+msgid "Home"
+msgstr "Начало"
+
+#: src/pages/folderview.cpp:270
+msgid "File System"
+msgstr "Файлова система"
+
+#: src/pages/folderview.cpp:367
+msgid "Can't be read"
+msgstr "Не може да се прочете"
+
+#: src/pages/folderview.cpp:414
+msgid "There is nothing in this folder."
+msgstr "В тази папка няма нищо."
+
+#: src/pages/folderview.cpp:417
+msgid "Folders you can't read are left out of the sizes."
+msgstr "Папките, които не могат да се четат, са оставени без размери."
+
+#: src/pages/folderview.cpp:471
+msgid "%1 item, %2"
+msgid_plural "%1 items, %2"
+msgstr[0] "%1 елемент, %2"
+msgstr[1] "%1 елемента, %2"
+
+#: src/pages/folderview.cpp:486
+msgid "Move \"%1\" to the trash?"
+msgstr "Преместване на \"%1\" в кошчето?"
+
+#: src/pages/folderview.cpp:487
+msgid "Move %1 item to the trash?"
+msgid_plural "Move %1 items to the trash?"
+msgstr[0] "Да изместя ли %1 елемент в кошчето?"
+msgstr[1] "Да изместя ли %1 елемента в кошчето?"
+
+#: src/pages/folderview.cpp:489
+msgid "%1 will be freed when the trash is emptied."
+msgstr "%1 ще бъдат освободени, когато кошчето се изпразни."
+
+#: src/pages/folderview.cpp:494 src/disk.cpp:415
+msgid "Could not move it to the trash"
+msgstr "Не може да се премести в кошчето"
+
+#: src/pages/folderview.cpp:505
+msgid "Permanently delete \"%1\"?"
+msgstr "Окончателно изтриване на \"%1\"?"
+
+#: src/pages/folderview.cpp:506
+msgid "Permanently delete %1 item?"
+msgid_plural "Permanently delete %1 items?"
+msgstr[0] "Окончателно изтриване на %1 елемент?"
+msgstr[1] "Окончателно изтриване на %1 елемента?"
+
+#: src/pages/folderview.cpp:509
+msgid "%1 will be freed. This can't be undone."
+msgstr "%1 ще бъдат освободени. Това действие е окончателно."
+
+#: src/pages/folderview.cpp:510 src/pages/folderview.cpp:511
+#: src/pages/folderview.cpp:575
+msgid "Delete"
+msgstr "Изтрий"
+
+#: src/pages/folderview.cpp:513 src/disk.cpp:404
+msgid "Could not delete it"
+msgstr "Не може да бъде изтрито"
+
+#: src/pages/appspage.cpp:62 src/pages/processespage.cpp:63
+msgid "Started"
+msgstr "Стартиран"
+
+#: src/pages/appspage.cpp:64 src/pages/processespage.cpp:67
+msgid "CPU Time"
+msgstr "Процесорно време"
+
+#: src/pages/appspage.cpp:67 src/pages/processespage.cpp:73
+msgid "Disk Read"
+msgstr "Четене от диска"
+
+#: src/pages/appspage.cpp:68 src/pages/processespage.cpp:74
+msgid "Disk Write"
+msgstr "Запис на диска"
+
+#: src/pages/appspage.cpp:69 src/pages/processespage.cpp:75
+msgid "Disk Read Total"
+msgstr "Четене от диска — общо"
+
+#: src/pages/appspage.cpp:70 src/pages/processespage.cpp:76
+msgid "Disk Write Total"
+msgstr "Запис на диска — общо"
+
+#: src/pages/appspage.cpp:72 src/pages/processespage.cpp:78
+msgid "Video Memory"
+msgstr "Видео памет"
+
+#: src/pages/appspage.cpp:73 src/pages/processespage.cpp:79
+msgid "Video Encoder"
+msgstr "Видео енкодер"
+
+#: src/pages/appspage.cpp:74 src/pages/processespage.cpp:80
+msgid "Video Decoder"
+msgstr "Видео декодер"
+
+#: src/pages/appspage.cpp:145 src/pages/appspage.cpp:147
+#: src/pages/appspage.cpp:470
+msgid "End Application"
+msgstr "Край на приложение"
+
+#: src/pages/appspage.cpp:145 src/pages/processespage.cpp:205
+msgid "End \"%1\"?"
+msgstr "Край на \"%1\"?"
+
+#: src/pages/appspage.cpp:146
+msgid "All its processes will be asked to quit. They may lose unsaved work."
+msgstr "Всички свързани процеси ще се опита да бъдат спрени. Може да загубите незапазени файлове."
+
+#: src/pages/appspage.cpp:147
+msgid "Could not end the application"
+msgstr "Не мога да спра приложението"
+
+#: src/pages/appspage.cpp:149 src/pages/appspage.cpp:151
+msgid "Kill Application"
+msgstr "Убий приложението"
+
+#: src/pages/appspage.cpp:149 src/pages/processespage.cpp:209
+msgid "Kill \"%1\"?"
+msgstr "Да убия ли \"%1\"?"
+
+#: src/pages/appspage.cpp:150
+msgid "All its processes will stop immediately. Unsaved work may be lost."
+msgstr "Всички свързани процеси ще бъдат спрени незабавно. Може да загубите незапазени файлове."
+
+#: src/pages/appspage.cpp:151
+msgid "Could not kill the application"
+msgstr "Не мога да убия приложението"
+
+#: src/pages/appspage.cpp:153
+msgid "Stop Application"
+msgstr "Спри приложението"
+
+#: src/pages/appspage.cpp:154
+msgid "Could not stop the application"
+msgstr "Не мога да спра приложението"
+
+#: src/pages/appspage.cpp:156
+msgid "Continue Application"
+msgstr "Нека приложението да продължи"
+
+#: src/pages/appspage.cpp:157
+msgid "Could not continue the application"
+msgstr "Приложението не може да продължи"
+
+#: src/pages/appspage.cpp:464 src/pages/processespage.cpp:337
+msgid "Search"
+msgstr "Търсене"
+
+#: src/pages/appspage.cpp:482
+msgid "Pauses the application"
+msgstr "Паузиране на приложение"
+
+#: src/pages/appspage.cpp:608 src/pages/processespage.cpp:527
+msgid "Use Default"
+msgstr "Използване на стандартно"
+
+#: src/pages/processespage.cpp:59
+msgid "PID"
+msgstr "PID"
+
+#: src/pages/processespage.cpp:61
+msgid "State"
+msgstr "Състояние"
+
+#: src/pages/processespage.cpp:62
+msgid "Priority"
+msgstr "Приоритет"
+
+#: src/pages/processespage.cpp:64
+msgid "Systemd Unit"
+msgstr "Елемент на systemd"
+
+#: src/pages/processespage.cpp:65
+msgid "Command Line"
+msgstr "Команден ред"
+
+#: src/pages/processespage.cpp:69
+msgid "Virtual Memory"
+msgstr "Виртуална памет"
+
+#: src/pages/processespage.cpp:70
+msgid "Resident Memory"
+msgstr "Постоянна памет"
+
+#: src/pages/processespage.cpp:71
+msgid "Shared Memory"
+msgstr "Споделена памет"
+
+#: src/pages/processespage.cpp:205 src/pages/processespage.cpp:207
+#: src/pages/processespage.cpp:357
+msgid "End Process"
+msgstr "Спиране на процеса"
+
+#: src/pages/processespage.cpp:206
+msgid "The process will be asked to quit. It may lose unsaved work."
+msgstr "От процеса ще бъде поискано да спре. Възможна е загуба на незапазени данни."
+
+#: src/pages/processespage.cpp:207
+msgid "Could not end the process"
+msgstr "Не мога да спра процеса"
+
+#: src/pages/processespage.cpp:209 src/pages/processespage.cpp:211
+msgid "Kill Process"
+msgstr "Убий процеса"
+
+#: src/pages/processespage.cpp:210
+msgid "The process will stop immediately. Unsaved work may be lost."
+msgstr "Процесът ще бъде прекратен незабавно. Незаписаните данни може да бъдат изгубени."
+
+#: src/pages/processespage.cpp:211
+msgid "Could not kill the process"
+msgstr "Не мога да убия процеса"
+
+#: src/pages/processespage.cpp:213
+msgid "Stop Process"
+msgstr "Спри процеса"
+
+#: src/pages/processespage.cpp:214
+msgid "Could not stop the process"
+msgstr "Не мога да спра процеса"
+
+#: src/pages/processespage.cpp:216
+msgid "Continue Process"
+msgstr "Продължи процеса"
+
+#: src/pages/processespage.cpp:217
+msgid "Could not continue the process"
+msgstr "Процесът не може да продължи"
+
+#: src/pages/processespage.cpp:343
+msgid "All Processes"
+msgstr "Всички процеси"
+
+#: src/pages/processespage.cpp:344
+msgid "My Processes"
+msgstr "Моите процеси"
+
+#: src/pages/processespage.cpp:345
+msgid "Active Processes"
+msgstr "Активни процеси"
+
+#: src/pages/processespage.cpp:350
+msgid "Process tree"
+msgstr "Дърво на процеси"
+
+#: src/pages/processespage.cpp:351
+msgid "Show each process under the one that started it"
+msgstr "Показвай всеки процес под този, който го е стартирал"
+
+#: src/pages/processespage.cpp:370
+msgid "Pauses the process"
+msgstr "Паузиране на процесите"
+
+#: src/pages/processespage.cpp:833
+msgid "The selected process has already exited."
+msgstr "Избраният процес вече е приключил."
+
+#: src/disk.cpp:117 src/disk.cpp:141
+msgid "System drive"
+msgstr "Системен диск"
+
+#: src/pages/processespage.cpp:963
+msgid "You do not have permission to end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Нямате право да прекратявате процеси на други потребители. Удостоверете се отново чрез polkit и опитайте пак."
+
+#: src/pages/processespage.cpp:961
+msgid "You do not have permission to forcibly end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Нямате право да принудително прекратявате процеси на други потребители. Удостоверете се отново чрез polkit и опитайте пак."

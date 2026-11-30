@@ -1,0 +1,1007 @@
+# Finnish translation for linuxmint
+# Copyright (c) 2026 Rosetta Contributors and Canonical Ltd 2026
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: miryulight@example.com\n"
+"POT-Creation-Date: 2026-11-29 12:04+0800\n"
+"PO-Revision-Date: 2026-11-20 13:10+0000\n"
+"Last-Translator: Hiiri522 <hhiiri522@gmail.com>\n"
+"Language-Team: Finnish <fi@li.org>\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
+"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+
+#: src/proc.cpp:390 src/proc.cpp:410 src/nvml.cpp:285
+msgid "Unknown GPU"
+msgstr "Tuntematon näytönohjain"
+
+#: src/chunk.cpp:51
+msgid "Cache"
+msgstr "Välimuisti"
+
+#: src/chunk.cpp:69
+msgid "Clear Cache…"
+msgstr "Tyhjennä välimuisti…"
+
+#: src/chunk.cpp:70
+msgid "Clear the cache?"
+msgstr "Tyhjennetäänkö välimuisti?"
+
+#: src/chunk.cpp:72
+msgid "%1 of temporary files will be deleted. Programs can be slower the first time they start afterwards."
+msgstr "Väliaikaisia tiedostoja poistetaan %1. Ohjelmat saattavat käynnistyä hitaammin ensimmäisellä kerralla tämän jälkeen."
+
+#: src/chunk.cpp:75
+msgid "Clear Cache"
+msgstr "Tyhjennä välimuisti"
+
+#: src/chunk.cpp:84
+msgid "Temp files"
+msgstr "Väliaikaistiedostot"
+
+#: src/chunk.cpp:104
+msgid "System cache"
+msgstr "Järjestelmän välimuisti"
+
+#: src/chunk.cpp:119
+msgid "Log files"
+msgstr "Lokitiedostot"
+
+#: src/chunk.cpp:158
+msgid "Other"
+msgstr "Muut"
+
+#: src/chunk.cpp:177
+msgid "Hidden files"
+msgstr "Piilotiedostot"
+
+#: src/chunk.cpp:199
+msgid "Personal files"
+msgstr "Omat tiedostot"
+
+#: src/chunk.cpp:245
+msgid "System Snapshots"
+msgstr "Palautuspisteet"
+
+#: src/chunk.cpp:266 src/graphs.cpp:103 src/pages/resourcespage.cpp:303
+#: src/pages/resourcespage.cpp:307 src/pages/resourcespage.cpp:311
+#: src/pages/appspage.cpp:66 src/pages/processespage.cpp:72
+msgid "Swap"
+msgstr "Sivutus"
+
+#: src/chunk.cpp:308
+msgid "Trash"
+msgstr "Roskakori"
+
+#: src/chunk.cpp:350
+msgctxt "trash"
+msgid "Empty"
+msgstr "Tyhjä"
+
+#: src/chunk.cpp:359
+msgid "Empty Trash…"
+msgstr "Tyhjennä roskakori…"
+
+#: src/chunk.cpp:360
+msgid "Empty the trash?"
+msgstr "Oletko varma, että haluat tyhjentää roskakorin?"
+
+#: src/chunk.cpp:361
+msgid "%1 will be deleted for good."
+msgstr "%1 poistetaan pysyvästi."
+
+#: src/chunk.cpp:362
+msgid "Empty Trash"
+msgstr "Tyhjennä roskakori"
+
+#: src/chunk.cpp:387 src/pages/flatpakview.cpp:79
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: src/chunk.cpp:403
+msgid "Steam"
+msgstr "Steam"
+
+#: src/mainwindow.cpp:25 src/platform.h:25 src/platform_qt.cpp:19
+#: src/platform_kf6.cpp:22
+msgid "System Monitor"
+msgstr "Järjestelmän valvonta"
+
+#: src/mainwindow.cpp:55
+msgid "Resources"
+msgstr "Resurssit"
+
+#: src/mainwindow.cpp:66
+msgid "Apps"
+msgstr "Sovellukset"
+
+#: src/mainwindow.cpp:71 src/pages/appspage.cpp:61
+msgid "Processes"
+msgstr "Prosessit"
+
+#: src/mainwindow.cpp:76 src/mainwindow.cpp:187 src/pages/batterypage.cpp:79
+#: src/pages/batterypage.cpp:192
+msgid "Battery"
+msgstr "Akku"
+
+#: src/mainwindow.cpp:81
+msgid "Storage"
+msgstr "Tallennustila"
+
+#: src/format.cpp:22
+msgid "%1 byte"
+msgid_plural "%1 bytes"
+msgstr[0] "%1 tavu"
+msgstr[1] "%1 tavua"
+
+#: src/format.cpp:65 src/graphs.cpp:125
+msgid "%1/s"
+msgstr "%1/s"
+
+#: src/format.cpp:77
+msgid "Very High"
+msgstr "Erittäin korkea"
+
+#: src/format.cpp:80
+msgid "High"
+msgstr "Korkea"
+
+#: src/format.cpp:83
+msgid "Normal"
+msgstr "Normaali"
+
+#: src/format.cpp:86
+msgid "Low"
+msgstr "Matala"
+
+#: src/format.cpp:88
+msgid "Very Low"
+msgstr "Erittäin matala"
+
+#: src/format.cpp:109
+msgid "Today, %1"
+msgstr "Tänään, %1"
+
+#: src/format.cpp:112
+msgid "Yesterday, %1"
+msgstr "Eilen, %1"
+
+#: src/format.cpp:120
+msgid "Running"
+msgstr "Käynnissä"
+
+#: src/format.cpp:123
+msgid "Sleeping"
+msgstr "Nukkuu"
+
+#: src/format.cpp:126
+msgid "Disk Sleep"
+msgstr "Levyn lepotila"
+
+#: src/format.cpp:129
+msgid "Stopped"
+msgstr "Pysäytetty"
+
+#: src/format.cpp:132
+msgid "Tracing Stop"
+msgstr "Seuranta pysäytetty"
+
+#: src/format.cpp:135
+msgid "Zombie"
+msgstr "Zombi"
+
+#: src/format.cpp:138
+msgid "Dead"
+msgstr "Kuollut"
+
+#: src/format.cpp:141
+msgctxt "process state"
+msgid "Idle"
+msgstr "Käyttämättömänä"
+
+#: src/graphs.cpp:72 src/graphs.cpp:100 src/pages/resourcespage.cpp:275
+#: src/pages/resourcespage.cpp:276 src/pages/appspage.cpp:63
+#: src/pages/processespage.cpp:66
+msgid "CPU"
+msgstr "CPU"
+
+#: src/graphs.cpp:75 src/graphs.cpp:101 src/nvml.cpp:352 src/nvml.cpp:356
+#: src/pages/resourcespage.cpp:282 src/pages/resourcespage.cpp:283
+#: src/pages/resourcespage.cpp:286 src/pages/appspage.cpp:71
+#: src/pages/processespage.cpp:77
+msgid "GPU"
+msgstr "GPU"
+
+#: src/graphs.cpp:77 src/pages/resourcespage.cpp:155
+msgid "Disk"
+msgstr "Levy"
+
+#: src/graphs.cpp:102 src/pages/resourcespage.cpp:294
+#: src/pages/resourcespage.cpp:298 src/pages/appspage.cpp:65
+#: src/pages/processespage.cpp:68
+msgid "Memory"
+msgstr "Muisti"
+
+#: src/graphs.cpp:108
+msgid "Received"
+msgstr "Vastaanotettu kaikkiaan"
+
+#: src/graphs.cpp:109
+msgid "Sent"
+msgstr "Lähetetty"
+
+#: src/graphs.cpp:114
+msgid "Read"
+msgstr "Luetaan"
+
+#: src/graphs.cpp:115
+msgid "Written"
+msgstr "Kirjoitetaan"
+
+#: src/graphs.cpp:121
+msgid "< 1 kB/s"
+msgstr "< 1 kB/s"
+
+#: src/graphs.cpp:259
+msgid "1 min"
+msgstr "1 minuutti"
+
+#: src/graphs.cpp:261
+msgid "%1 secs"
+msgstr "%1 sekuntia"
+
+#: src/graphs.cpp:713
+msgid "%1 °C"
+msgstr "%1 °C"
+
+#: src/graphs.cpp:735
+msgid "Fan %1"
+msgstr "Tuuletin %1"
+
+#: src/graphs.cpp:805
+msgid "%1 RPM"
+msgstr "%1 RPM"
+
+#: src/main.cpp:21 src/platform.h:26 src/platform_kf6.cpp:24
+msgid "Monitor system resources and processes"
+msgstr "Valvo tietokoneen resursseja ja prosesseja"
+
+#: src/main.cpp:25
+msgid "Open this page on startup."
+msgstr "Avaa tämä sivu käynnistyksen yhteydessä."
+
+#: src/platform.h:27
+msgid "Version %1"
+msgstr "Versio %1"
+
+#: src/platform.h:28
+msgid "Licensed under the GNU General Public License, version 3 or later."
+msgstr "Lisensoitu GNU GPL -lisenssin versiolla 3 tai uudemmalla."
+
+#: src/platform_qt.cpp:124 src/platform_kf6.cpp:120
+msgid "About System Monitor"
+msgstr "Järjestelmän valvonta"
+
+#: src/pages/storagepage.cpp:161 src/pages/flatpakview.cpp:92
+#: src/pages/steamview.cpp:118 src/pages/folderview.cpp:125
+msgid "Measure again"
+msgstr "Mittaa uudelleen"
+
+#: src/pages/storagepage.cpp:509
+msgid "used of %1"
+msgstr "käytetty / %1"
+
+#: src/pages/storagepage.cpp:510
+msgid "%1 free"
+msgstr "%1 vapaana"
+
+#: src/pages/storagepage.cpp:513
+msgid "%1 are kept by the file system for the system and can't be used."
+msgstr "Tiedostojärjestelmälle on varattu %1. Sitä ei voi käyttää itse."
+
+#: src/pages/storagepage.cpp:634
+msgid "Measuring…"
+msgstr "Mitataan…"
+
+#: src/pages/storagepage.cpp:636
+msgid "There is nothing on this drive."
+msgstr "Asemalla ei ole mitään."
+
+#: src/pages/storagepage.cpp:695 src/pages/folderview.cpp:492
+#: src/pages/folderview.cpp:511 src/pages/appspage.cpp:886
+#: src/pages/processespage.cpp:817
+msgid "Cancel"
+msgstr "Peru"
+
+#: src/pages/storagepage.cpp:717
+msgid "Some files could not be deleted"
+msgstr "Joidenkin tiedostojen poistaminen epäonnistui"
+
+#: src/pages/storagepage.cpp:718
+msgid "Cleanup"
+msgstr "Siivous"
+
+#: src/pages/storagepage.cpp:735
+msgid "Explore Home Folder…"
+msgstr "Selaa kotikansiota…"
+
+#: src/pages/storagepage.cpp:738
+msgid "Explore File System…"
+msgstr "Selaa tiedostojärjestelmää…"
+
+#: src/pages/storagepage.cpp:739
+msgid "Explore Folders…"
+msgstr "Selaa kansioita…"
+
+#: src/pages/batterypage.cpp:80
+msgid "Uninterruptible Power Supply"
+msgstr "UPS (keskeytymätön virransyöttö)"
+
+#: src/pages/batterypage.cpp:81
+msgid "Mouse"
+msgstr "Hiiri"
+
+#: src/pages/batterypage.cpp:82
+msgid "Keyboard"
+msgstr "Näppäimistö"
+
+#: src/pages/batterypage.cpp:83
+msgid "Game Controller"
+msgstr "Peliohjain"
+
+#: src/pages/batterypage.cpp:84
+msgid "Phone"
+msgstr "Puhelin"
+
+#: src/pages/batterypage.cpp:85
+msgid "Tablet"
+msgstr "Tabletti"
+
+#: src/pages/batterypage.cpp:86
+msgid "Pen"
+msgstr "Kynä"
+
+#: src/pages/batterypage.cpp:87
+msgid "Touchpad"
+msgstr "Kosketuslevy"
+
+#: src/pages/batterypage.cpp:88
+msgid "Headset"
+msgstr "Kuulokemikrofoni"
+
+#: src/pages/batterypage.cpp:89
+msgid "Headphones"
+msgstr "Kuulokkeet"
+
+#: src/pages/batterypage.cpp:90
+msgid "Speakers"
+msgstr "Kaiuttimet"
+
+#: src/pages/batterypage.cpp:91
+msgid "Media Player"
+msgstr "Mediasoitin"
+
+#: src/pages/batterypage.cpp:92
+msgid "Personal Digital Assistant"
+msgstr "Digitaalinen avustaja"
+
+#: src/pages/batterypage.cpp:93
+msgid "Computer"
+msgstr "Tietokone"
+
+#: src/pages/batterypage.cpp:94
+msgid "Remote Control"
+msgstr "Kaukosäädin"
+
+#: src/pages/batterypage.cpp:102 src/pages/batterypage.cpp:208
+#: src/pages/batterypage.cpp:420
+msgid "Charging"
+msgstr "Latautuu"
+
+#: src/pages/batterypage.cpp:104 src/pages/batterypage.cpp:207
+#: src/pages/batterypage.cpp:419
+msgid "Discharging"
+msgstr "Purkautuu"
+
+#: src/pages/batterypage.cpp:106
+msgctxt "battery state"
+msgid "Empty"
+msgstr "Tyhjä"
+
+#: src/pages/batterypage.cpp:108
+msgid "Fully charged"
+msgstr "Ladattu täyteen"
+
+#: src/pages/batterypage.cpp:110
+msgid "Waiting to charge"
+msgstr "Odottaa latausta"
+
+#: src/pages/batterypage.cpp:112
+msgid "Waiting to discharge"
+msgstr "Odottaa tyhjenemistä"
+
+#: src/pages/batterypage.cpp:122
+msgid "Lithium Ion"
+msgstr "Litium-ioni"
+
+#: src/pages/batterypage.cpp:124
+msgid "Lithium Polymer"
+msgstr "Litium-polymeeri"
+
+#: src/pages/batterypage.cpp:126
+msgid "Lithium Iron Phosphate"
+msgstr "Litium-rautafosfaatti"
+
+#: src/pages/batterypage.cpp:128
+msgid "Lead acid"
+msgstr "Lyijyakku"
+
+#: src/pages/batterypage.cpp:130
+msgid "Nickel Cadmium"
+msgstr "Nikkeli-kadmium"
+
+#: src/pages/batterypage.cpp:132
+msgid "Nickel metal hydride"
+msgstr "Nikkeli-metallihydridi"
+
+#: src/pages/batterypage.cpp:145
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 tunti"
+msgstr[1] "%1 tuntia"
+
+#: src/pages/batterypage.cpp:148
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 minuutti"
+msgstr[1] "%1 minuuttia"
+
+#: src/pages/batterypage.cpp:163
+msgid "30 minutes"
+msgstr "30 minuuttia"
+
+#: src/pages/batterypage.cpp:164
+msgid "3 hours"
+msgstr "3 tuntia"
+
+#: src/pages/batterypage.cpp:165
+msgid "8 hours"
+msgstr "8 tuntia"
+
+#: src/pages/batterypage.cpp:166
+msgid "1 day"
+msgstr "1 päivä"
+
+#: src/pages/batterypage.cpp:167
+msgid "1 week"
+msgstr "1 viikko"
+
+#: src/pages/batterypage.cpp:209 src/pages/batterypage.cpp:421
+msgctxt "battery history"
+msgid "Idle"
+msgstr "Käyttämättömänä"
+
+#: src/pages/batterypage.cpp:239
+msgid "%1 d"
+msgstr "%1 pv"
+
+#: src/pages/batterypage.cpp:244
+msgid "%1 h"
+msgstr "%1 t"
+
+#: src/pages/batterypage.cpp:246
+msgid "%1 min"
+msgstr "1 minuutti"
+
+#: src/pages/batterypage.cpp:366
+msgid "Details"
+msgstr "Tiedot"
+
+#: src/pages/batterypage.cpp:375
+msgid "Vendor"
+msgstr "Valmistaja"
+
+#: src/pages/batterypage.cpp:376
+msgid "Model"
+msgstr "Malli"
+
+#: src/pages/batterypage.cpp:377
+msgid "Technology"
+msgstr "Tekniikka"
+
+#: src/pages/batterypage.cpp:378
+msgid "Energy"
+msgstr "Alkuperäinen kapasiteetti"
+
+#: src/pages/batterypage.cpp:379
+msgid "Energy when full"
+msgstr "Nykyinen kapasiteetti"
+
+#: src/pages/batterypage.cpp:380
+msgid "Health"
+msgstr "Kunto"
+
+#: src/pages/batterypage.cpp:381 src/pages/batterypage.cpp:441
+msgid "Power"
+msgstr "Virta"
+
+#: src/pages/batterypage.cpp:382
+msgid "Voltage"
+msgstr "Jännite"
+
+#: src/pages/batterypage.cpp:383
+msgid "Charge cycles"
+msgstr "Lataussyklit"
+
+#: src/pages/batterypage.cpp:384 src/pages/resourcespage.cpp:164
+msgid "Temperature"
+msgstr "Lämpötila"
+
+#: src/pages/batterypage.cpp:425
+msgid "No history is available for this device yet"
+msgstr "Laitteen historia ei ole vielä saatavilla"
+
+#: src/pages/batterypage.cpp:440
+msgid "Charge"
+msgstr "Lataus"
+
+#: src/pages/batterypage.cpp:619
+msgid "%1, %2 remaining"
+msgstr "%1, %2 jäljellä"
+
+#: src/pages/batterypage.cpp:621
+msgid "%1, %2 until full"
+msgstr "%1, %2 täyteen"
+
+#: src/pages/flatpakview.cpp:76 src/pages/folderview.cpp:99
+msgid "Back to the overview"
+msgstr "Palaa päänäkymään"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132 src/pages/appspage.cpp:60
+#: src/pages/processespage.cpp:58
+msgid "Name"
+msgstr "Nimi"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Type"
+msgstr "Tyyppi"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Installation"
+msgstr "Asennus"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132
+msgid "Size"
+msgstr "Koko"
+
+#: src/pages/flatpakview.cpp:267
+msgid "App"
+msgstr "Sovellus"
+
+#: src/pages/flatpakview.cpp:267
+msgid "Runtime"
+msgstr "Suoritusaika"
+
+#: src/pages/flatpakview.cpp:270 src/pages/processespage.cpp:60
+msgid "User"
+msgstr "Käyttäjä"
+
+#: src/pages/flatpakview.cpp:270
+msgid "System"
+msgstr "Järjestelmä"
+
+#: src/pages/flatpakview.cpp:341 src/pages/steamview.cpp:449
+#: src/pages/folderview.cpp:465
+msgid "%1 selected, %2"
+msgid_plural "%1 selected, %2"
+msgstr[0] "%1 valittu, %2"
+msgstr[1] "%1 valittua, yhteensä %2"
+
+#: src/pages/flatpakview.cpp:355
+msgid "%1 app, %2"
+msgid_plural "%1 apps, %2"
+msgstr[0] "%1 sovellus, %2"
+msgstr[1] "%1 sovellusta, %2"
+
+#: src/pages/resourcespage.cpp:127 src/pages/resourcespage.cpp:161
+#: src/pages/resourcespage.cpp:171
+msgid "Collecting data…"
+msgstr "Kerätään tietoa..."
+
+#: src/pages/resourcespage.cpp:130
+msgid "Overall usage"
+msgstr "Käyttömäärä"
+
+#: src/pages/resourcespage.cpp:139
+msgid "CPU cores"
+msgstr "Suoritinytimet"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Receiving"
+msgstr "Vastaanottaa"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Total Received"
+msgstr "Vastaanotettu kaikkiaan"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Sending"
+msgstr "Lähettää"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Total Sent"
+msgstr "Lähetetty kaikkiaan"
+
+#: src/pages/resourcespage.cpp:147
+msgid "Network"
+msgstr "Verkko"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Reading"
+msgstr "Luetaan"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Total Read"
+msgstr "Luettu kaikkiaan"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Writing"
+msgstr "Kirjoitetaan"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Total Written"
+msgstr "Kirjoitettu kaikkiaan"
+
+#: src/pages/resourcespage.cpp:174
+msgid "Fan Speed"
+msgstr "Tuulettimen nopeus"
+
+#: src/pages/resourcespage.cpp:269
+msgid "Offline"
+msgstr "Ei verkkoyhteyttä"
+
+#: src/pages/resourcespage.cpp:287
+msgid "Usage unavailable from driver"
+msgstr "Käyttömäärä ei ole ajurin saatavilla"
+
+#: src/pages/resourcespage.cpp:311
+msgid "Not configured"
+msgstr "Ei määritetty"
+
+#: src/pages/resourcespage.cpp:322 src/pages/resourcespage.cpp:341
+msgid "Unavailable"
+msgstr "Ei saatavilla"
+
+#: src/pages/steamview.cpp:102
+msgid "Back"
+msgstr "Takaisin"
+
+#: src/pages/steamview.cpp:105
+msgid "Steam games"
+msgstr "Steam-pelit"
+
+#: src/pages/steamview.cpp:125
+msgid "Drive"
+msgstr "Asema"
+
+#: src/pages/steamview.cpp:125
+msgid "Last played"
+msgstr "Viimeksi toistettu"
+
+#: src/pages/steamview.cpp:315
+msgid "Left over from removed games"
+msgstr "Jäänteitä poistetuista peleistä"
+
+#: src/pages/steamview.cpp:355
+msgid "Never"
+msgstr "Ei koskaan"
+
+#: src/pages/steamview.cpp:463
+msgid "%1 game, %2"
+msgid_plural "%1 games, %2"
+msgstr[0] "%1 peli, %2"
+msgstr[1] "%1 peliä, %2"
+
+#: src/pages/folderview.cpp:132
+msgid "Share"
+msgstr "Jaa"
+
+#: src/pages/folderview.cpp:132
+msgid "Modified"
+msgstr "Muokattu"
+
+#: src/pages/folderview.cpp:173
+msgid "Show in File Manager"
+msgstr "Näytä tiedostonhallinnassa"
+
+#: src/pages/folderview.cpp:176 src/pages/folderview.cpp:491
+#: src/pages/folderview.cpp:492 src/pages/folderview.cpp:574
+msgid "Move to Trash"
+msgstr "Siirrä roskakoriin"
+
+#: src/pages/folderview.cpp:262
+msgid "Home"
+msgstr "Koti"
+
+#: src/pages/folderview.cpp:270
+msgid "File System"
+msgstr "Tiedostojärjestelmä"
+
+#: src/pages/folderview.cpp:367
+msgid "Can't be read"
+msgstr "Lukeminen ei onnistu"
+
+#: src/pages/folderview.cpp:414
+msgid "There is nothing in this folder."
+msgstr "Kansiossa ei ole mitään."
+
+#: src/pages/folderview.cpp:417
+msgid "Folders you can't read are left out of the sizes."
+msgstr "Laskennasta jätetään pois kansiot, joita et voi lukea."
+
+#: src/pages/folderview.cpp:471
+msgid "%1 item, %2"
+msgid_plural "%1 items, %2"
+msgstr[0] "%1 kohde, %2"
+msgstr[1] "%1 kohdetta, %2"
+
+#: src/pages/folderview.cpp:486
+msgid "Move \"%1\" to the trash?"
+msgstr "Siirretäänkö \"%1\" roskakoriin?"
+
+#: src/pages/folderview.cpp:487
+msgid "Move %1 item to the trash?"
+msgid_plural "Move %1 items to the trash?"
+msgstr[0] "Siirretäänkö %1 kohde roskakoriin?"
+msgstr[1] "Siirretäänkö %1 kohdetta roskakoriin?"
+
+#: src/pages/folderview.cpp:489
+msgid "%1 will be freed when the trash is emptied."
+msgstr "Kun roskakori tyhjennetään, tilaa vapautuu %1."
+
+#: src/pages/folderview.cpp:494 src/disk.cpp:415
+msgid "Could not move it to the trash"
+msgstr "Roskakoriin siirtäminen epäonnistui"
+
+#: src/pages/folderview.cpp:505
+msgid "Permanently delete \"%1\"?"
+msgstr "Oletko varma, että haluat poistaa kohteen \"%1\" pysyvästi?"
+
+#: src/pages/folderview.cpp:506
+msgid "Permanently delete %1 item?"
+msgid_plural "Permanently delete %1 items?"
+msgstr[0] "Oletko varma, että haluat poistaa %1 kohteen pysyvästi?"
+msgstr[1] "Oletko varma, että haluat poistaa %1 kohdetta pysyvästi?"
+
+#: src/pages/folderview.cpp:509
+msgid "%1 will be freed. This can't be undone."
+msgstr "Tilaa vapautuu %1. Tätä ei voi perua."
+
+#: src/pages/folderview.cpp:510 src/pages/folderview.cpp:511
+#: src/pages/folderview.cpp:575
+msgid "Delete"
+msgstr "Poista"
+
+#: src/pages/folderview.cpp:513 src/disk.cpp:404
+msgid "Could not delete it"
+msgstr "Sen poistaminen epäonnistui."
+
+#: src/pages/appspage.cpp:62 src/pages/processespage.cpp:63
+msgid "Started"
+msgstr "Käynnistetty"
+
+#: src/pages/appspage.cpp:64 src/pages/processespage.cpp:67
+msgid "CPU Time"
+msgstr "Suoritinaika"
+
+#: src/pages/appspage.cpp:67 src/pages/processespage.cpp:73
+msgid "Disk Read"
+msgstr "Levyn luku"
+
+#: src/pages/appspage.cpp:68 src/pages/processespage.cpp:74
+msgid "Disk Write"
+msgstr "Levyn kirjoitus"
+
+#: src/pages/appspage.cpp:69 src/pages/processespage.cpp:75
+msgid "Disk Read Total"
+msgstr "Luettu"
+
+#: src/pages/appspage.cpp:70 src/pages/processespage.cpp:76
+msgid "Disk Write Total"
+msgstr "Kirjoitettu"
+
+#: src/pages/appspage.cpp:72 src/pages/processespage.cpp:78
+msgid "Video Memory"
+msgstr "Näyttömuisti"
+
+#: src/pages/appspage.cpp:73 src/pages/processespage.cpp:79
+msgid "Video Encoder"
+msgstr "Videopakkaus"
+
+#: src/pages/appspage.cpp:74 src/pages/processespage.cpp:80
+msgid "Video Decoder"
+msgstr "Videopurku"
+
+#: src/pages/appspage.cpp:145 src/pages/appspage.cpp:147
+#: src/pages/appspage.cpp:470
+msgid "End Application"
+msgstr "Lopeta ohjelma"
+
+#: src/pages/appspage.cpp:145 src/pages/processespage.cpp:205
+msgid "End \"%1\"?"
+msgstr "Lopetetaanko \"%1\"?"
+
+#: src/pages/appspage.cpp:146
+msgid "All its processes will be asked to quit. They may lose unsaved work."
+msgstr "Kaikkia sen prosesseja pyydetään lopettamaan itsensä. Tallentamattomat tiedostot saattavat hävitä."
+
+#: src/pages/appspage.cpp:147
+msgid "Could not end the application"
+msgstr "Ohjelman lopettaminen epäonnistui"
+
+#: src/pages/appspage.cpp:149 src/pages/appspage.cpp:151
+msgid "Kill Application"
+msgstr "Tapa ohjelma"
+
+#: src/pages/appspage.cpp:149 src/pages/processespage.cpp:209
+msgid "Kill \"%1\"?"
+msgstr "Tapetaanko \"%1\"?"
+
+#: src/pages/appspage.cpp:150
+msgid "All its processes will stop immediately. Unsaved work may be lost."
+msgstr "Kaikki sen prosessit pysähtyvät välittömästi. Tallentamattomat tiedostot saattavat hävitä."
+
+#: src/pages/appspage.cpp:151
+msgid "Could not kill the application"
+msgstr "Ohjelman tappaminen epäonnistui"
+
+#: src/pages/appspage.cpp:153
+msgid "Stop Application"
+msgstr "Pysäytä ohjelma"
+
+#: src/pages/appspage.cpp:154
+msgid "Could not stop the application"
+msgstr "Ohjelman pysäyttäminen epäonnistui"
+
+#: src/pages/appspage.cpp:156
+msgid "Continue Application"
+msgstr "Jatka ohjelman suoritusta"
+
+#: src/pages/appspage.cpp:157
+msgid "Could not continue the application"
+msgstr "Ohjelman suorittamisen jatkaminen epäonnistui"
+
+#: src/pages/appspage.cpp:464 src/pages/processespage.cpp:337
+msgid "Search"
+msgstr "Etsi"
+
+#: src/pages/appspage.cpp:482
+msgid "Pauses the application"
+msgstr "Keskeyttää ohjelman"
+
+#: src/pages/appspage.cpp:608 src/pages/processespage.cpp:527
+msgid "Use Default"
+msgstr "Käytä oletusta"
+
+#: src/pages/processespage.cpp:59
+msgid "PID"
+msgstr "PID"
+
+#: src/pages/processespage.cpp:61
+msgid "State"
+msgstr "Tila"
+
+#: src/pages/processespage.cpp:62
+msgid "Priority"
+msgstr "Prioriteetti"
+
+#: src/pages/processespage.cpp:64
+msgid "Systemd Unit"
+msgstr "Systemd-yksikkö"
+
+#: src/pages/processespage.cpp:65
+msgid "Command Line"
+msgstr "Komentorivi"
+
+#: src/pages/processespage.cpp:69
+msgid "Virtual Memory"
+msgstr "Virtuaalimuisti"
+
+#: src/pages/processespage.cpp:70
+msgid "Resident Memory"
+msgstr "Käytetty muisti"
+
+#: src/pages/processespage.cpp:71
+msgid "Shared Memory"
+msgstr "Jaettu muisti"
+
+#: src/pages/processespage.cpp:205 src/pages/processespage.cpp:207
+#: src/pages/processespage.cpp:357
+msgid "End Process"
+msgstr "Lopeta prosessi"
+
+#: src/pages/processespage.cpp:206
+msgid "The process will be asked to quit. It may lose unsaved work."
+msgstr "Prosessi pyydetään lopettamaan. Tallentamaton työ menetetään."
+
+#: src/pages/processespage.cpp:207
+msgid "Could not end the process"
+msgstr "Prosessin lopettaminen epäonnistui"
+
+#: src/pages/processespage.cpp:209 src/pages/processespage.cpp:211
+msgid "Kill Process"
+msgstr "Tapa prosessi"
+
+#: src/pages/processespage.cpp:210
+msgid "The process will stop immediately. Unsaved work may be lost."
+msgstr "Prosessi pysähtyy välittömästi. Tallentamattomat tiedot menetetään."
+
+#: src/pages/processespage.cpp:211
+msgid "Could not kill the process"
+msgstr "Prosessin tappaminen epäonnistui"
+
+#: src/pages/processespage.cpp:213
+msgid "Stop Process"
+msgstr "Pysäytä prosessi"
+
+#: src/pages/processespage.cpp:214
+msgid "Could not stop the process"
+msgstr "Prosessin pysäytys epäonnistui"
+
+#: src/pages/processespage.cpp:216
+msgid "Continue Process"
+msgstr "Jatka prosessia"
+
+#: src/pages/processespage.cpp:217
+msgid "Could not continue the process"
+msgstr "Prosessin jatkaminen epäonnistui"
+
+#: src/pages/processespage.cpp:343
+msgid "All Processes"
+msgstr "Kaikki prosessit"
+
+#: src/pages/processespage.cpp:344
+msgid "My Processes"
+msgstr "Minun prosessini"
+
+#: src/pages/processespage.cpp:345
+msgid "Active Processes"
+msgstr "Aktiiviset prosessit"
+
+#: src/pages/processespage.cpp:350
+msgid "Process tree"
+msgstr "Prosessipuu"
+
+#: src/pages/processespage.cpp:351
+msgid "Show each process under the one that started it"
+msgstr "Näytä jokainen prosessi sen käynnistäneen alla"
+
+#: src/pages/processespage.cpp:370
+msgid "Pauses the process"
+msgstr "Pysäyttää prosessin"
+
+#: src/pages/processespage.cpp:833
+msgid "The selected process has already exited."
+msgstr "Valittu prosessi on jo poistunut."
+
+#: src/disk.cpp:117 src/disk.cpp:141
+msgid "System drive"
+msgstr "Järjestelmälevy"
+
+#: src/pages/processespage.cpp:963
+msgid "You do not have permission to end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Sinulla ei ole oikeutta lopettaa muiden käyttäjien prosesseja. Tunnistaudu uudelleen polkitilla ja yritä uudelleen."
+
+#: src/pages/processespage.cpp:961
+msgid "You do not have permission to forcibly end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Sinulla ei ole oikeutta lopettaa pakotetusti muiden käyttäjien prosesseja. Tunnistaudu uudelleen polkitilla ja yritä uudelleen."

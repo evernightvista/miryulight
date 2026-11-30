@@ -1,0 +1,998 @@
+# Uyghur translation for linuxmint
+# Copyright (c) 2026 Rosetta Contributors and Canonical Ltd 2026
+# This file is distributed under the same license as the linuxmint package.
+# Abduqadir Abliz <sahranbay@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: miryulight@example.com\n"
+"POT-Creation-Date: 2026-11-29 12:04+0800\n"
+"PO-Revision-Date: 2026-11-23 01:09+0000\n"
+"Last-Translator: Abduqadir Abliz <Unknown>\n"
+"Language-Team: Uyghur <ug@li.org>\n"
+"Language: ug\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
+"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+
+#: src/proc.cpp:390 src/proc.cpp:410 src/nvml.cpp:285
+msgid "Unknown GPU"
+msgstr "يوچۇن GPU"
+
+#: src/chunk.cpp:51
+msgid "Cache"
+msgstr "غەملەك"
+
+#: src/chunk.cpp:69
+msgid "Clear Cache…"
+msgstr "غەملەكنى تازىلا…"
+
+#: src/chunk.cpp:70
+msgid "Clear the cache?"
+msgstr "غەملەكنى تازىلامدۇ؟"
+
+#: src/chunk.cpp:72
+msgid "%1 of temporary files will be deleted. Programs can be slower the first time they start afterwards."
+msgstr "%1 ۋاقىتلىق ھۆججەت ئۆچۈرۈلىدۇ. پىروگرامما تۇنجى قېتىم ئىجرا قىلىنغاندا ئاستا بولۇشى مۇمكىن."
+
+#: src/chunk.cpp:75
+msgid "Clear Cache"
+msgstr "غەملەكنى تازىلا"
+
+#: src/chunk.cpp:84
+msgid "Temp files"
+msgstr "ۋاقىتلىق ھۆججەت"
+
+#: src/chunk.cpp:104
+msgid "System cache"
+msgstr "سىستېما غەملەك"
+
+#: src/chunk.cpp:119
+msgid "Log files"
+msgstr "خاتىرە ھۆججەت"
+
+#: src/chunk.cpp:158
+msgid "Other"
+msgstr "باشقا"
+
+#: src/chunk.cpp:177
+msgid "Hidden files"
+msgstr "يوشۇرۇن ھۆججەت"
+
+#: src/chunk.cpp:199
+msgid "Personal files"
+msgstr "شەخسىي ھۆججەت"
+
+#: src/chunk.cpp:245
+msgid "System Snapshots"
+msgstr "سىستېما تېز پەيتى"
+
+#: src/chunk.cpp:266 src/graphs.cpp:103 src/pages/resourcespage.cpp:303
+#: src/pages/resourcespage.cpp:307 src/pages/resourcespage.cpp:311
+#: src/pages/appspage.cpp:66 src/pages/processespage.cpp:72
+msgid "Swap"
+msgstr "ئالماشتۇر"
+
+#: src/chunk.cpp:308
+msgid "Trash"
+msgstr "ئەخلەتخانا"
+
+#: src/chunk.cpp:350
+msgctxt "trash"
+msgid "Empty"
+msgstr "بوش"
+
+#: src/chunk.cpp:359
+msgid "Empty Trash…"
+msgstr "ئەخلەتخانىنى بوشات…"
+
+#: src/chunk.cpp:360
+msgid "Empty the trash?"
+msgstr "ئەخلەتخانىنى بوشىتامدۇ؟"
+
+#: src/chunk.cpp:361
+msgid "%1 will be deleted for good."
+msgstr "%1 مەڭگۈلۈك ئۆچۈرۈلىدۇ."
+
+#: src/chunk.cpp:362
+msgid "Empty Trash"
+msgstr "ئەخلەتخانىنى بوشات"
+
+#: src/chunk.cpp:387 src/pages/flatpakview.cpp:79
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: src/chunk.cpp:403
+msgid "Steam"
+msgstr "ئېقىن"
+
+#: src/mainwindow.cpp:25 src/platform.h:25 src/platform_qt.cpp:19
+#: src/platform_kf6.cpp:22
+msgid "System Monitor"
+msgstr "سىستېما كۆزەتكۈچ"
+
+#: src/mainwindow.cpp:55
+msgid "Resources"
+msgstr "مەنبە"
+
+#: src/mainwindow.cpp:66
+msgid "Apps"
+msgstr "ئەپ"
+
+#: src/mainwindow.cpp:71 src/pages/appspage.cpp:61
+msgid "Processes"
+msgstr "جەريان"
+
+#: src/mainwindow.cpp:76 src/mainwindow.cpp:187 src/pages/batterypage.cpp:79
+#: src/pages/batterypage.cpp:192
+msgid "Battery"
+msgstr "توكدان"
+
+#: src/mainwindow.cpp:81
+msgid "Storage"
+msgstr "ساقلىغۇچ"
+
+#: src/format.cpp:22
+msgid "%1 byte"
+msgid_plural "%1 bytes"
+msgstr[0] "%1 بايت"
+
+#: src/format.cpp:65 src/graphs.cpp:125
+msgid "%1/s"
+msgstr "%1/س"
+
+#: src/format.cpp:77
+msgid "Very High"
+msgstr "بەك يۇقىرى"
+
+#: src/format.cpp:80
+msgid "High"
+msgstr "يۇقىرى"
+
+#: src/format.cpp:83
+msgid "Normal"
+msgstr "ئادەتتىكى"
+
+#: src/format.cpp:86
+msgid "Low"
+msgstr "تۆۋەن"
+
+#: src/format.cpp:88
+msgid "Very Low"
+msgstr "بەك تۆۋەن"
+
+#: src/format.cpp:109
+msgid "Today, %1"
+msgstr "بۈگۈن، %1"
+
+#: src/format.cpp:112
+msgid "Yesterday, %1"
+msgstr "تۈنۈگۈن، %1"
+
+#: src/format.cpp:120
+msgid "Running"
+msgstr "ئىجرا قىلىۋاتىدۇ"
+
+#: src/format.cpp:123
+msgid "Sleeping"
+msgstr "ئۇخلاۋاتىدۇ"
+
+#: src/format.cpp:126
+msgid "Disk Sleep"
+msgstr "دسىكا ئۇيقۇسى"
+
+#: src/format.cpp:129
+msgid "Stopped"
+msgstr "توختىدى"
+
+#: src/format.cpp:132
+msgid "Tracing Stop"
+msgstr "ئىزلاش توختىدى"
+
+#: src/format.cpp:135
+msgid "Zombie"
+msgstr "قېتىپ قالغان"
+
+#: src/format.cpp:138
+msgid "Dead"
+msgstr "ئۆلۈك"
+
+#: src/format.cpp:141
+msgctxt "process state"
+msgid "Idle"
+msgstr "بىكار"
+
+#: src/graphs.cpp:72 src/graphs.cpp:100 src/pages/resourcespage.cpp:275
+#: src/pages/resourcespage.cpp:276 src/pages/appspage.cpp:63
+#: src/pages/processespage.cpp:66
+msgid "CPU"
+msgstr "CPU"
+
+#: src/graphs.cpp:75 src/graphs.cpp:101 src/nvml.cpp:352 src/nvml.cpp:356
+#: src/pages/resourcespage.cpp:282 src/pages/resourcespage.cpp:283
+#: src/pages/resourcespage.cpp:286 src/pages/appspage.cpp:71
+#: src/pages/processespage.cpp:77
+msgid "GPU"
+msgstr "GPU"
+
+#: src/graphs.cpp:77 src/pages/resourcespage.cpp:155
+msgid "Disk"
+msgstr "دىسكا"
+
+#: src/graphs.cpp:102 src/pages/resourcespage.cpp:294
+#: src/pages/resourcespage.cpp:298 src/pages/appspage.cpp:65
+#: src/pages/processespage.cpp:68
+msgid "Memory"
+msgstr "ئەسلەك"
+
+#: src/graphs.cpp:108
+msgid "Received"
+msgstr "جەمئىي قوبۇللىغىنى"
+
+#: src/graphs.cpp:109
+msgid "Sent"
+msgstr "ئەۋەتىلدى"
+
+#: src/graphs.cpp:114
+msgid "Read"
+msgstr "ئوقۇۋاتىدۇ"
+
+#: src/graphs.cpp:115
+msgid "Written"
+msgstr "يېزىۋاتىدۇ"
+
+#: src/graphs.cpp:121
+msgid "< 1 kB/s"
+msgstr "< 1 kB/s"
+
+#: src/graphs.cpp:259
+msgid "1 min"
+msgstr "1 مىنۇت"
+
+#: src/graphs.cpp:261
+msgid "%1 secs"
+msgstr "%1 secs"
+
+#: src/graphs.cpp:713
+msgid "%1 °C"
+msgstr "%1 °C"
+
+#: src/graphs.cpp:735
+msgid "Fan %1"
+msgstr "شامالدۇرغۇچ %1"
+
+#: src/graphs.cpp:805
+msgid "%1 RPM"
+msgstr "%1 RPM"
+
+#: src/main.cpp:21 src/platform.h:26 src/platform_kf6.cpp:24
+msgid "Monitor system resources and processes"
+msgstr "سىستېما مەنبەسى ۋە جەرياننى كۆزىتىدۇ"
+
+#: src/main.cpp:25
+msgid "Open this page on startup."
+msgstr "بۇ بەتنى قوزغىتىشتا ئېچىش."
+
+#: src/platform.h:27
+msgid "Version %1"
+msgstr "نەشرى %1"
+
+#: src/platform.h:28
+msgid "Licensed under the GNU General Public License, version 3 or later."
+msgstr "GNU GPL 3-نەشرى ياكى ئۇنىڭدىن يېڭىسى بويىچە لىتسېنزىيەلەنگەن."
+
+#: src/platform_qt.cpp:124 src/platform_kf6.cpp:120
+msgid "About System Monitor"
+msgstr "سىستېما كۆزەتكۈچ"
+
+#: src/pages/storagepage.cpp:161 src/pages/flatpakview.cpp:92
+#: src/pages/steamview.cpp:118 src/pages/folderview.cpp:125
+msgid "Measure again"
+msgstr "قايتا ئۆلچە"
+
+#: src/pages/storagepage.cpp:509
+msgid "used of %1"
+msgstr "%1 ئىشلەتكەن"
+
+#: src/pages/storagepage.cpp:510
+msgid "%1 free"
+msgstr "%1 بوش"
+
+#: src/pages/storagepage.cpp:513
+msgid "%1 are kept by the file system for the system and can't be used."
+msgstr "سىستېمىدىكى سىستېما ھۆججىتىنىڭ ئىشلىتىشى ئۈچۈن %1 قالدۇرۇلدى، ئۇنى ئىشلەتكىلى بولمايدۇ."
+
+#: src/pages/storagepage.cpp:634
+msgid "Measuring…"
+msgstr "ئۆلچەۋاتىدۇ…"
+
+#: src/pages/storagepage.cpp:636
+msgid "There is nothing on this drive."
+msgstr "بۇ دىسكىدا ھېچنېمە يوق."
+
+#: src/pages/storagepage.cpp:695 src/pages/folderview.cpp:492
+#: src/pages/folderview.cpp:511 src/pages/appspage.cpp:886
+#: src/pages/processespage.cpp:817
+msgid "Cancel"
+msgstr "ۋاز كەچ"
+
+#: src/pages/storagepage.cpp:717
+msgid "Some files could not be deleted"
+msgstr "بەزى ھۆججەتنى ئۆچۈرگىلى بولمىدى"
+
+#: src/pages/storagepage.cpp:718
+msgid "Cleanup"
+msgstr "تازىلاش"
+
+#: src/pages/storagepage.cpp:735
+msgid "Explore Home Folder…"
+msgstr "باش مۇندەرىجىگە كۆز يۈگۈرتىدۇ…"
+
+#: src/pages/storagepage.cpp:738
+msgid "Explore File System…"
+msgstr "ھۆججەت سىستېمىسىغا كۆز يۈگۈرتىدۇ…"
+
+#: src/pages/storagepage.cpp:739
+msgid "Explore Folders…"
+msgstr "قىسقۇچقا كۆز يۈگۈرتىدۇ…"
+
+#: src/pages/batterypage.cpp:80
+msgid "Uninterruptible Power Supply"
+msgstr "ئۈزۈلمەس توك مەنبەسى"
+
+#: src/pages/batterypage.cpp:81
+msgid "Mouse"
+msgstr "چاشقىنەك"
+
+#: src/pages/batterypage.cpp:82
+msgid "Keyboard"
+msgstr "ھەرپتاختا"
+
+#: src/pages/batterypage.cpp:83
+msgid "Game Controller"
+msgstr "ئويۇن تىزگىنەك"
+
+#: src/pages/batterypage.cpp:84
+msgid "Phone"
+msgstr "تېلېفون"
+
+#: src/pages/batterypage.cpp:85
+msgid "Tablet"
+msgstr "سەزگۈر تاختا"
+
+#: src/pages/batterypage.cpp:86
+msgid "Pen"
+msgstr "قەلەم"
+
+#: src/pages/batterypage.cpp:87
+msgid "Touchpad"
+msgstr "سەزگۈر تاختا"
+
+#: src/pages/batterypage.cpp:88
+msgid "Headset"
+msgstr "مىكروفونلۇق تىڭشىغۇچ"
+
+#: src/pages/batterypage.cpp:89
+msgid "Headphones"
+msgstr "تىڭشىغۇچ"
+
+#: src/pages/batterypage.cpp:90
+msgid "Speakers"
+msgstr "ياڭراتقۇ"
+
+#: src/pages/batterypage.cpp:91
+msgid "Media Player"
+msgstr "ۋاسىتە ياڭراتقۇچ"
+
+#: src/pages/batterypage.cpp:92
+msgid "Personal Digital Assistant"
+msgstr "شەخسىي رەقەملىك ياردەمچى"
+
+#: src/pages/batterypage.cpp:93
+msgid "Computer"
+msgstr "كومپيۇتېر"
+
+#: src/pages/batterypage.cpp:94
+msgid "Remote Control"
+msgstr "تىزگىنەك"
+
+#: src/pages/batterypage.cpp:102 src/pages/batterypage.cpp:208
+#: src/pages/batterypage.cpp:420
+msgid "Charging"
+msgstr "توكلاۋاتىدۇ"
+
+#: src/pages/batterypage.cpp:104 src/pages/batterypage.cpp:207
+#: src/pages/batterypage.cpp:419
+msgid "Discharging"
+msgstr "توكسىزلاۋاتىدۇ"
+
+#: src/pages/batterypage.cpp:106
+msgctxt "battery state"
+msgid "Empty"
+msgstr "بوش"
+
+#: src/pages/batterypage.cpp:108
+msgid "Fully charged"
+msgstr "لىق توكلاندى"
+
+#: src/pages/batterypage.cpp:110
+msgid "Waiting to charge"
+msgstr "توكلاشنى كۈتۈۋاتىدۇ"
+
+#: src/pages/batterypage.cpp:112
+msgid "Waiting to discharge"
+msgstr "توكسىزلاشنى كۈتۈۋاتىدۇ"
+
+#: src/pages/batterypage.cpp:122
+msgid "Lithium Ion"
+msgstr "لىتىي ئىيون"
+
+#: src/pages/batterypage.cpp:124
+msgid "Lithium Polymer"
+msgstr "لىتىي پولىمېر"
+
+#: src/pages/batterypage.cpp:126
+msgid "Lithium Iron Phosphate"
+msgstr "لىتىي تۆمۈر فوسفات"
+
+#: src/pages/batterypage.cpp:128
+msgid "Lead acid"
+msgstr "قوغۇشۇن كىسلاتاسى"
+
+#: src/pages/batterypage.cpp:130
+msgid "Nickel Cadmium"
+msgstr "نىكېل كادمىي"
+
+#: src/pages/batterypage.cpp:132
+msgid "Nickel metal hydride"
+msgstr "نىكېل مېتال ھىدرىد"
+
+#: src/pages/batterypage.cpp:145
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 سائەت"
+
+#: src/pages/batterypage.cpp:148
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 مىنۇت"
+
+#: src/pages/batterypage.cpp:163
+msgid "30 minutes"
+msgstr "30 مىنۇت"
+
+#: src/pages/batterypage.cpp:164
+msgid "3 hours"
+msgstr "3 سائەت"
+
+#: src/pages/batterypage.cpp:165
+msgid "8 hours"
+msgstr "8 سائەت"
+
+#: src/pages/batterypage.cpp:166
+msgid "1 day"
+msgstr "1 كۈن"
+
+#: src/pages/batterypage.cpp:167
+msgid "1 week"
+msgstr "1 ھەپتە"
+
+#: src/pages/batterypage.cpp:209 src/pages/batterypage.cpp:421
+msgctxt "battery history"
+msgid "Idle"
+msgstr "بىكار"
+
+#: src/pages/batterypage.cpp:239
+msgid "%1 d"
+msgstr "%1 كۈن"
+
+#: src/pages/batterypage.cpp:244
+msgid "%1 h"
+msgstr "%1 سائەت"
+
+#: src/pages/batterypage.cpp:246
+msgid "%1 min"
+msgstr "1 مىنۇت"
+
+#: src/pages/batterypage.cpp:366
+msgid "Details"
+msgstr "تەپسىلاتى"
+
+#: src/pages/batterypage.cpp:375
+msgid "Vendor"
+msgstr "تارقاتقۇچى"
+
+#: src/pages/batterypage.cpp:376
+msgid "Model"
+msgstr "ئەندىزە"
+
+#: src/pages/batterypage.cpp:377
+msgid "Technology"
+msgstr "تېخنىكا"
+
+#: src/pages/batterypage.cpp:378
+msgid "Energy"
+msgstr "قۇۋۋىتى"
+
+#: src/pages/batterypage.cpp:379
+msgid "Energy when full"
+msgstr "تولۇق قۇۋۋەت"
+
+#: src/pages/batterypage.cpp:380
+msgid "Health"
+msgstr "ساغلاملىق"
+
+#: src/pages/batterypage.cpp:381 src/pages/batterypage.cpp:441
+msgid "Power"
+msgstr "توك مەنبە"
+
+#: src/pages/batterypage.cpp:382
+msgid "Voltage"
+msgstr "توك بېسىمى"
+
+#: src/pages/batterypage.cpp:383
+msgid "Charge cycles"
+msgstr "توڭلاش دەۋرىيلىكى"
+
+#: src/pages/batterypage.cpp:384 src/pages/resourcespage.cpp:164
+msgid "Temperature"
+msgstr "تېمپېراتۇرا"
+
+#: src/pages/batterypage.cpp:425
+msgid "No history is available for this device yet"
+msgstr "بۇ ئۈسكۈنىنىڭ تېخى تارىخ خاتىرىسى يوق"
+
+#: src/pages/batterypage.cpp:440
+msgid "Charge"
+msgstr "توكلا"
+
+#: src/pages/batterypage.cpp:619
+msgid "%1, %2 remaining"
+msgstr "%1، %2 قالدى"
+
+#: src/pages/batterypage.cpp:621
+msgid "%1, %2 until full"
+msgstr "لىق توشاشقا %1، %2 قالدى"
+
+#: src/pages/flatpakview.cpp:76 src/pages/folderview.cpp:99
+msgid "Back to the overview"
+msgstr "ئىخچام كۆرۈنۈشكە قايت"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132 src/pages/appspage.cpp:60
+#: src/pages/processespage.cpp:58
+msgid "Name"
+msgstr "ئاتى"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Type"
+msgstr "تۈرى"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Installation"
+msgstr "ئورنىتىش"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132
+msgid "Size"
+msgstr "چوڭلۇقى"
+
+#: src/pages/flatpakview.cpp:267
+msgid "App"
+msgstr "ئەپ"
+
+#: src/pages/flatpakview.cpp:267
+msgid "Runtime"
+msgstr "ئىجرا قىلىش ۋاقتى"
+
+#: src/pages/flatpakview.cpp:270 src/pages/processespage.cpp:60
+msgid "User"
+msgstr "ئىشلەتكۈچى"
+
+#: src/pages/flatpakview.cpp:270
+msgid "System"
+msgstr "سىستېما"
+
+#: src/pages/flatpakview.cpp:341 src/pages/steamview.cpp:449
+#: src/pages/folderview.cpp:465
+msgid "%1 selected, %2"
+msgid_plural "%1 selected, %2"
+msgstr[0] "%1 تاللاندى، %2"
+
+#: src/pages/flatpakview.cpp:355
+msgid "%1 app, %2"
+msgid_plural "%1 apps, %2"
+msgstr[0] "%1 ئەپ, %2"
+
+#: src/pages/resourcespage.cpp:127 src/pages/resourcespage.cpp:161
+#: src/pages/resourcespage.cpp:171
+msgid "Collecting data…"
+msgstr "سانلىق مەلۇمات توپلاۋاتىدۇ…"
+
+#: src/pages/resourcespage.cpp:130
+msgid "Overall usage"
+msgstr "ئومۇمىي ئىشلىتىلىشى"
+
+#: src/pages/resourcespage.cpp:139
+msgid "CPU cores"
+msgstr "CPU يادروسى"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Receiving"
+msgstr "قوبۇللاۋاتىدۇ"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Total Received"
+msgstr "جەمئىي قوبۇللىغىنى"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Sending"
+msgstr "يوللاۋاتىدۇ"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Total Sent"
+msgstr "جەمئىي يوللىغىنى"
+
+#: src/pages/resourcespage.cpp:147
+msgid "Network"
+msgstr "تور"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Reading"
+msgstr "ئوقۇۋاتىدۇ"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Total Read"
+msgstr "جەمئىي ئوقۇلۇشى"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Writing"
+msgstr "يېزىۋاتىدۇ"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Total Written"
+msgstr "جەمئىي يازغىنى"
+
+#: src/pages/resourcespage.cpp:174
+msgid "Fan Speed"
+msgstr "شامالدۇرغۇچ سۈرئىتى"
+
+#: src/pages/resourcespage.cpp:269
+msgid "Offline"
+msgstr "توردا يوق"
+
+#: src/pages/resourcespage.cpp:287
+msgid "Usage unavailable from driver"
+msgstr "دىسكىنىڭ ئىشلىتىلىشىنى ئىشلەتكىلى بولمايدۇ"
+
+#: src/pages/resourcespage.cpp:311
+msgid "Not configured"
+msgstr "سەپلەنمىگەن"
+
+#: src/pages/resourcespage.cpp:322 src/pages/resourcespage.cpp:341
+msgid "Unavailable"
+msgstr "ئىشلەتكىلى بولمايدۇ"
+
+#: src/pages/steamview.cpp:102
+msgid "Back"
+msgstr "قايت"
+
+#: src/pages/steamview.cpp:105
+msgid "Steam games"
+msgstr "تور ئويۇنى"
+
+#: src/pages/steamview.cpp:125
+msgid "Drive"
+msgstr "قوزغاتقۇچ"
+
+#: src/pages/steamview.cpp:125
+msgid "Last played"
+msgstr "ئاخىرقى ياڭرىتىلغان"
+
+#: src/pages/steamview.cpp:315
+msgid "Left over from removed games"
+msgstr "چىقىرىۋېتىلگەن ئويۇننىڭ قېپقالغان مەزمۇن"
+
+#: src/pages/steamview.cpp:355
+msgid "Never"
+msgstr "ھەرگىز"
+
+#: src/pages/steamview.cpp:463
+msgid "%1 game, %2"
+msgid_plural "%1 games, %2"
+msgstr[0] "%1 ئويۇن, %2"
+
+#: src/pages/folderview.cpp:132
+msgid "Share"
+msgstr "ھەمبەھىر"
+
+#: src/pages/folderview.cpp:132
+msgid "Modified"
+msgstr "ئۆزگەرتىلگەن ۋاقتى"
+
+#: src/pages/folderview.cpp:173
+msgid "Show in File Manager"
+msgstr "ھۆججەت باشقۇرغۇچتا كۆرسەت"
+
+#: src/pages/folderview.cpp:176 src/pages/folderview.cpp:491
+#: src/pages/folderview.cpp:492 src/pages/folderview.cpp:574
+msgid "Move to Trash"
+msgstr "ئەخلەتخانىغا يۆتكە"
+
+#: src/pages/folderview.cpp:262
+msgid "Home"
+msgstr "باش مۇندەرىجە"
+
+#: src/pages/folderview.cpp:270
+msgid "File System"
+msgstr "ھۆججەت سىستېمىسى"
+
+#: src/pages/folderview.cpp:367
+msgid "Can't be read"
+msgstr "ئوقۇغىلى بولمىدى"
+
+#: src/pages/folderview.cpp:414
+msgid "There is nothing in this folder."
+msgstr "بۇ قىسقۇچتا ھېچنېمە يوق."
+
+#: src/pages/folderview.cpp:417
+msgid "Folders you can't read are left out of the sizes."
+msgstr "سىز ئوقۇيالمىغان قىسقۇچنىڭ چوڭلۇقى بۇنىڭ سىرتىدا."
+
+#: src/pages/folderview.cpp:471
+msgid "%1 item, %2"
+msgid_plural "%1 items, %2"
+msgstr[0] "%1 تۈر, %2"
+
+#: src/pages/folderview.cpp:486
+msgid "Move \"%1\" to the trash?"
+msgstr "«%1» نى ئەخلەتخانىغا يۆتكەمدۇ؟"
+
+#: src/pages/folderview.cpp:487
+msgid "Move %1 item to the trash?"
+msgid_plural "Move %1 items to the trash?"
+msgstr[0] "%1 تۈرنى ئەخلەتخانىغا يۆتكەمدۇ؟"
+
+#: src/pages/folderview.cpp:489
+msgid "%1 will be freed when the trash is emptied."
+msgstr "ئەخلەتخانا بوشىتىلسا %1 بوشلۇق بىكارلىنىدۇ."
+
+#: src/pages/folderview.cpp:494 src/disk.cpp:415
+msgid "Could not move it to the trash"
+msgstr "ئۇنىنى ئەخلەتخانىغا يۆتكىگىلى بولمىدى"
+
+#: src/pages/folderview.cpp:505
+msgid "Permanently delete \"%1\"?"
+msgstr "«%1» نى مەڭگۈلۈك ئۆچۈرەمدۇ؟"
+
+#: src/pages/folderview.cpp:506
+msgid "Permanently delete %1 item?"
+msgid_plural "Permanently delete %1 items?"
+msgstr[0] "%1 تۈرنى مەڭگۈلۈك ئۆچۈرەمدۇ؟"
+
+#: src/pages/folderview.cpp:509
+msgid "%1 will be freed. This can't be undone."
+msgstr "%1 بوشلۇق بىكارلىنىدۇ. بۇ مەشغۇلاتتىن يېنىۋالغىلى بولمايدۇ."
+
+#: src/pages/folderview.cpp:510 src/pages/folderview.cpp:511
+#: src/pages/folderview.cpp:575
+msgid "Delete"
+msgstr "ئۆچۈر"
+
+#: src/pages/folderview.cpp:513 src/disk.cpp:404
+msgid "Could not delete it"
+msgstr "ئۇنى ئۆچۈرگىلى بولمىدى"
+
+#: src/pages/appspage.cpp:62 src/pages/processespage.cpp:63
+msgid "Started"
+msgstr "باشلاندى"
+
+#: src/pages/appspage.cpp:64 src/pages/processespage.cpp:67
+msgid "CPU Time"
+msgstr "CPU ۋاقتى"
+
+#: src/pages/appspage.cpp:67 src/pages/processespage.cpp:73
+msgid "Disk Read"
+msgstr "دىسكا ئوقۇش"
+
+#: src/pages/appspage.cpp:68 src/pages/processespage.cpp:74
+msgid "Disk Write"
+msgstr "دىسكا يېزىش"
+
+#: src/pages/appspage.cpp:69 src/pages/processespage.cpp:75
+msgid "Disk Read Total"
+msgstr "دىسكا ئوقۇش يىغىندىسى"
+
+#: src/pages/appspage.cpp:70 src/pages/processespage.cpp:76
+msgid "Disk Write Total"
+msgstr "دىسكا يېزىش يىغىندىسى"
+
+#: src/pages/appspage.cpp:72 src/pages/processespage.cpp:78
+msgid "Video Memory"
+msgstr "سىن ئەسلەك"
+
+#: src/pages/appspage.cpp:73 src/pages/processespage.cpp:79
+msgid "Video Encoder"
+msgstr "سىن كودلىغۇچ"
+
+#: src/pages/appspage.cpp:74 src/pages/processespage.cpp:80
+msgid "Video Decoder"
+msgstr "سىن كود يەشكۈچ"
+
+#: src/pages/appspage.cpp:145 src/pages/appspage.cpp:147
+#: src/pages/appspage.cpp:470
+msgid "End Application"
+msgstr "پىروگراممىنى ئاخىرلاشتۇر"
+
+#: src/pages/appspage.cpp:145 src/pages/processespage.cpp:205
+msgid "End \"%1\"?"
+msgstr "«%1» نى ئاخىرلاشتۇرامدۇ؟"
+
+#: src/pages/appspage.cpp:146
+msgid "All its processes will be asked to quit. They may lose unsaved work."
+msgstr "ئۇنىڭ ھەممە جەرياندىن چېكىنىشىنى تەلەپ قىلىدۇ. ئۇلار ساقلىمىغان ئىشىدىن ئايرىلىپ قېلىشى مۇمكىن."
+
+#: src/pages/appspage.cpp:147
+msgid "Could not end the application"
+msgstr "پىروگراممىنى ئاخىرلاشتۇرغىلى بولمىدى"
+
+#: src/pages/appspage.cpp:149 src/pages/appspage.cpp:151
+msgid "Kill Application"
+msgstr "پىروگراممىنى ئاخىرلاشتۇر"
+
+#: src/pages/appspage.cpp:149 src/pages/processespage.cpp:209
+msgid "Kill \"%1\"?"
+msgstr "«%1» نى ئاخىرلاشتۇرامدۇ؟"
+
+#: src/pages/appspage.cpp:150
+msgid "All its processes will stop immediately. Unsaved work may be lost."
+msgstr "ئۇنىڭ ھەممە جەريانى دەرھال توختىتىلىدۇ. ساقلانمىغان ئىش يوقاپ كېتىشى مۇمكىن."
+
+#: src/pages/appspage.cpp:151
+msgid "Could not kill the application"
+msgstr "پىروگراممىنى ئاخىرلاشتۇرغىلى بولمىدى"
+
+#: src/pages/appspage.cpp:153
+msgid "Stop Application"
+msgstr "پىروگراممىنى توختات"
+
+#: src/pages/appspage.cpp:154
+msgid "Could not stop the application"
+msgstr "پىروگراممىنى توختاتقىلى بولمىدى"
+
+#: src/pages/appspage.cpp:156
+msgid "Continue Application"
+msgstr "پىروگراممىنى داۋاملاشتۇر"
+
+#: src/pages/appspage.cpp:157
+msgid "Could not continue the application"
+msgstr "پىروگراممىنى داۋاملاشتۇرغىلى بولمىدى"
+
+#: src/pages/appspage.cpp:464 src/pages/processespage.cpp:337
+msgid "Search"
+msgstr "ئىزدە"
+
+#: src/pages/appspage.cpp:482
+msgid "Pauses the application"
+msgstr "پىروگراممىنى ۋاقىتلىق توختىتىدۇ"
+
+#: src/pages/appspage.cpp:608 src/pages/processespage.cpp:527
+msgid "Use Default"
+msgstr "كۆڭۈلدىكىنى ئىشلەت"
+
+#: src/pages/processespage.cpp:59
+msgid "PID"
+msgstr "PID"
+
+#: src/pages/processespage.cpp:61
+msgid "State"
+msgstr "ھالەت"
+
+#: src/pages/processespage.cpp:62
+msgid "Priority"
+msgstr "ئالدىنلىقى"
+
+#: src/pages/processespage.cpp:64
+msgid "Systemd Unit"
+msgstr "Systemd تارمىقى"
+
+#: src/pages/processespage.cpp:65
+msgid "Command Line"
+msgstr "بۇيرۇق قۇرى"
+
+#: src/pages/processespage.cpp:69
+msgid "Virtual Memory"
+msgstr "مەۋھۇم ئەسلەك"
+
+#: src/pages/processespage.cpp:70
+msgid "Resident Memory"
+msgstr "دائىمىي ئەسلەك"
+
+#: src/pages/processespage.cpp:71
+msgid "Shared Memory"
+msgstr "ھەمبەھىر ئەسلەك"
+
+#: src/pages/processespage.cpp:205 src/pages/processespage.cpp:207
+#: src/pages/processespage.cpp:357
+msgid "End Process"
+msgstr "جەرياننى ئاخىرلاشتۇر"
+
+#: src/pages/processespage.cpp:206
+msgid "The process will be asked to quit. It may lose unsaved work."
+msgstr "چېكىنگەندە جەرياننى ئاخىرلاشتۇرۇشنى سورايدۇ. ساقلانمىغان ئىش يوقىلىشى مۇمكىن."
+
+#: src/pages/processespage.cpp:207
+msgid "Could not end the process"
+msgstr "جەرياننى ئاخىرلاشتۇرغىلى بولمىدى"
+
+#: src/pages/processespage.cpp:209 src/pages/processespage.cpp:211
+msgid "Kill Process"
+msgstr "جەرياننى ئۆلتۈر"
+
+#: src/pages/processespage.cpp:210
+msgid "The process will stop immediately. Unsaved work may be lost."
+msgstr "جەرياننى دەرھال توختىتىدۇ. ساقلانمىغان ئىش يوقاپ كېتىشى مۇمكىن."
+
+#: src/pages/processespage.cpp:211
+msgid "Could not kill the process"
+msgstr "جەرياننى ئاخىرلاشتۇرغىلى بولمىدى"
+
+#: src/pages/processespage.cpp:213
+msgid "Stop Process"
+msgstr "جەرياننى توختات"
+
+#: src/pages/processespage.cpp:214
+msgid "Could not stop the process"
+msgstr "جەرياننى توختاتقىلى بولمىدى"
+
+#: src/pages/processespage.cpp:216
+msgid "Continue Process"
+msgstr "جەرياننى داۋاملاشتۇر"
+
+#: src/pages/processespage.cpp:217
+msgid "Could not continue the process"
+msgstr "جەرياننى داۋاملاشتۇرغىلى بولمىدى"
+
+#: src/pages/processespage.cpp:343
+msgid "All Processes"
+msgstr "ھەممە جەريان"
+
+#: src/pages/processespage.cpp:344
+msgid "My Processes"
+msgstr "جەريانىم"
+
+#: src/pages/processespage.cpp:345
+msgid "Active Processes"
+msgstr "ئاكتىپ جەريان"
+
+#: src/pages/processespage.cpp:350
+msgid "Process tree"
+msgstr "جەريان شېخى"
+
+#: src/pages/processespage.cpp:351
+msgid "Show each process under the one that started it"
+msgstr "ھەر بىر جەرياننى ئۇنى باشلىغان جەرياننىڭ ئاستىدا كۆرسىتىدۇ"
+
+#: src/pages/processespage.cpp:370
+msgid "Pauses the process"
+msgstr "جەرياننى ۋاقىتلىق توختىتىدۇ"
+
+#: src/pages/processespage.cpp:833
+msgid "The selected process has already exited."
+msgstr "تاللانغان جەريان مەۋجۇت."
+
+#: src/disk.cpp:117 src/disk.cpp:141
+msgid "System drive"
+msgstr "سىستېما قوزغاتقۇچ"
+
+#: src/pages/processespage.cpp:963
+msgid "You do not have permission to end other users' processes. Please authenticate with polkit again and try again."
+msgstr "باشقا ئىشلەتكۈچىلەرنىڭ جەريانلىرىنى توختىتىش ھوقۇقىڭىز يوق. polkit ئارقىلىق قايتا دەلىللەپ، قايتا سىناڭ."
+
+#: src/pages/processespage.cpp:961
+msgid "You do not have permission to forcibly end other users' processes. Please authenticate with polkit again and try again."
+msgstr "باشقا ئىشلەتكۈچىلەرنىڭ جەريانلىرىنى مەجبۇرىي توختىتىش ھوقۇقىڭىز يوق. polkit ئارقىلىق قايتا دەلىللەپ، قايتا سىناڭ."

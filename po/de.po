@@ -1,0 +1,1007 @@
+# German translation for linuxmint
+# Copyright (c) 2026 Rosetta Contributors and Canonical Ltd 2026
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: miryulight@example.com\n"
+"POT-Creation-Date: 2026-11-29 12:04+0800\n"
+"PO-Revision-Date: 2026-10-11 19:50+0000\n"
+"Last-Translator: Luka <Unknown>\n"
+"Language-Team: German <de@li.org>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
+"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+
+#: src/proc.cpp:390 src/proc.cpp:410 src/nvml.cpp:285
+msgid "Unknown GPU"
+msgstr "Unbekannte GPU"
+
+#: src/chunk.cpp:51
+msgid "Cache"
+msgstr "Cache"
+
+#: src/chunk.cpp:69
+msgid "Clear Cache…"
+msgstr "Cache leeren…"
+
+#: src/chunk.cpp:70
+msgid "Clear the cache?"
+msgstr "Cache leeren?"
+
+#: src/chunk.cpp:72
+msgid "%1 of temporary files will be deleted. Programs can be slower the first time they start afterwards."
+msgstr "%1 an temporären Dateien werden gelöscht. Programme können beim nächsten Start zunächst langsamer sein."
+
+#: src/chunk.cpp:75
+msgid "Clear Cache"
+msgstr "Cache leeren"
+
+#: src/chunk.cpp:84
+msgid "Temp files"
+msgstr "Temporäre Dateien"
+
+#: src/chunk.cpp:104
+msgid "System cache"
+msgstr "Systemcache"
+
+#: src/chunk.cpp:119
+msgid "Log files"
+msgstr "Protokolldateien"
+
+#: src/chunk.cpp:158
+msgid "Other"
+msgstr "Sonstiges"
+
+#: src/chunk.cpp:177
+msgid "Hidden files"
+msgstr "Versteckte Dateien"
+
+#: src/chunk.cpp:199
+msgid "Personal files"
+msgstr "Persönliche Dateien"
+
+#: src/chunk.cpp:245
+msgid "System Snapshots"
+msgstr "System-Snapshots"
+
+#: src/chunk.cpp:266 src/graphs.cpp:103 src/pages/resourcespage.cpp:303
+#: src/pages/resourcespage.cpp:307 src/pages/resourcespage.cpp:311
+#: src/pages/appspage.cpp:66 src/pages/processespage.cpp:72
+msgid "Swap"
+msgstr "Auslagerungsspeicher"
+
+#: src/chunk.cpp:308
+msgid "Trash"
+msgstr "Papierkorb"
+
+#: src/chunk.cpp:350
+msgctxt "trash"
+msgid "Empty"
+msgstr "Leer"
+
+#: src/chunk.cpp:359
+msgid "Empty Trash…"
+msgstr "Papierkorb leeren…"
+
+#: src/chunk.cpp:360
+msgid "Empty the trash?"
+msgstr "Papierkorb leeren?"
+
+#: src/chunk.cpp:361
+msgid "%1 will be deleted for good."
+msgstr "%1 werden endgültig gelöscht."
+
+#: src/chunk.cpp:362
+msgid "Empty Trash"
+msgstr "Papierkorb leeren"
+
+#: src/chunk.cpp:387 src/pages/flatpakview.cpp:79
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: src/chunk.cpp:403
+msgid "Steam"
+msgstr "Steam"
+
+#: src/mainwindow.cpp:25 src/platform.h:25 src/platform_qt.cpp:19
+#: src/platform_kf6.cpp:22
+msgid "System Monitor"
+msgstr "Systemmonitor"
+
+#: src/mainwindow.cpp:55
+msgid "Resources"
+msgstr "Ressourcen"
+
+#: src/mainwindow.cpp:66
+msgid "Apps"
+msgstr "Anwendungen"
+
+#: src/mainwindow.cpp:71 src/pages/appspage.cpp:61
+msgid "Processes"
+msgstr "Prozesse"
+
+#: src/mainwindow.cpp:76 src/mainwindow.cpp:187 src/pages/batterypage.cpp:79
+#: src/pages/batterypage.cpp:192
+msgid "Battery"
+msgstr "Akku"
+
+#: src/mainwindow.cpp:81
+msgid "Storage"
+msgstr "Speicher"
+
+#: src/format.cpp:22
+msgid "%1 byte"
+msgid_plural "%1 bytes"
+msgstr[0] "%1 Byte"
+msgstr[1] "%1 Bytes"
+
+#: src/format.cpp:65 src/graphs.cpp:125
+msgid "%1/s"
+msgstr "%1/s"
+
+#: src/format.cpp:77
+msgid "Very High"
+msgstr "Sehr hoch"
+
+#: src/format.cpp:80
+msgid "High"
+msgstr "Hoch"
+
+#: src/format.cpp:83
+msgid "Normal"
+msgstr "Normal"
+
+#: src/format.cpp:86
+msgid "Low"
+msgstr "Niedrig"
+
+#: src/format.cpp:88
+msgid "Very Low"
+msgstr "Sehr niedrig"
+
+#: src/format.cpp:109
+msgid "Today, %1"
+msgstr "Heute, %1"
+
+#: src/format.cpp:112
+msgid "Yesterday, %1"
+msgstr "Gestern, %1"
+
+#: src/format.cpp:120
+msgid "Running"
+msgstr "Läuft"
+
+#: src/format.cpp:123
+msgid "Sleeping"
+msgstr "Schlafend"
+
+#: src/format.cpp:126
+msgid "Disk Sleep"
+msgstr "Festplattenruhezustand"
+
+#: src/format.cpp:129
+msgid "Stopped"
+msgstr "Angehalten"
+
+#: src/format.cpp:132
+msgid "Tracing Stop"
+msgstr "Trace-Stopp"
+
+#: src/format.cpp:135
+msgid "Zombie"
+msgstr "Zombie"
+
+#: src/format.cpp:138
+msgid "Dead"
+msgstr "Tot"
+
+#: src/format.cpp:141
+msgctxt "process state"
+msgid "Idle"
+msgstr "Leerlauf"
+
+#: src/graphs.cpp:72 src/graphs.cpp:100 src/pages/resourcespage.cpp:275
+#: src/pages/resourcespage.cpp:276 src/pages/appspage.cpp:63
+#: src/pages/processespage.cpp:66
+msgid "CPU"
+msgstr "CPU"
+
+#: src/graphs.cpp:75 src/graphs.cpp:101 src/nvml.cpp:352 src/nvml.cpp:356
+#: src/pages/resourcespage.cpp:282 src/pages/resourcespage.cpp:283
+#: src/pages/resourcespage.cpp:286 src/pages/appspage.cpp:71
+#: src/pages/processespage.cpp:77
+msgid "GPU"
+msgstr "Grafikprozessor"
+
+#: src/graphs.cpp:77 src/pages/resourcespage.cpp:155
+msgid "Disk"
+msgstr "Datenträger"
+
+#: src/graphs.cpp:102 src/pages/resourcespage.cpp:294
+#: src/pages/resourcespage.cpp:298 src/pages/appspage.cpp:65
+#: src/pages/processespage.cpp:68
+msgid "Memory"
+msgstr "Arbeitsspeicher"
+
+#: src/graphs.cpp:108
+msgid "Received"
+msgstr "Empfangen"
+
+#: src/graphs.cpp:109
+msgid "Sent"
+msgstr "Gesendet"
+
+#: src/graphs.cpp:114
+msgid "Read"
+msgstr "Gerätelesevorgänge"
+
+#: src/graphs.cpp:115
+msgid "Written"
+msgstr "Geschrieben"
+
+#: src/graphs.cpp:121
+msgid "< 1 kB/s"
+msgstr "< 1 kB/s"
+
+#: src/graphs.cpp:259
+msgid "1 min"
+msgstr "1 Min."
+
+#: src/graphs.cpp:261
+msgid "%1 secs"
+msgstr "%1 Sek."
+
+#: src/graphs.cpp:713
+msgid "%1 °C"
+msgstr "%1 °C"
+
+#: src/graphs.cpp:735
+msgid "Fan %1"
+msgstr "Lüfter %1"
+
+#: src/graphs.cpp:805
+msgid "%1 RPM"
+msgstr "%1 U/min"
+
+#: src/main.cpp:21 src/platform.h:26 src/platform_kf6.cpp:24
+msgid "Monitor system resources and processes"
+msgstr "Systemressourcen und Prozesse überwachen"
+
+#: src/main.cpp:25
+msgid "Open this page on startup."
+msgstr "Diese Seite beim Start öffnen."
+
+#: src/platform.h:27
+msgid "Version %1"
+msgstr "Version %1"
+
+#: src/platform.h:28
+msgid "Licensed under the GNU General Public License, version 3 or later."
+msgstr "Lizenziert unter der GNU General Public License, Version 3 oder neuer."
+
+#: src/platform_qt.cpp:124 src/platform_kf6.cpp:120
+msgid "About System Monitor"
+msgstr "Über Systemmonitor"
+
+#: src/pages/storagepage.cpp:161 src/pages/flatpakview.cpp:92
+#: src/pages/steamview.cpp:118 src/pages/folderview.cpp:125
+msgid "Measure again"
+msgstr "Erneut messen"
+
+#: src/pages/storagepage.cpp:509
+msgid "used of %1"
+msgstr "belegt von %1"
+
+#: src/pages/storagepage.cpp:510
+msgid "%1 free"
+msgstr "%1 frei"
+
+#: src/pages/storagepage.cpp:513
+msgid "%1 are kept by the file system for the system and can't be used."
+msgstr "%1 werden vom Dateisystem für das System reserviert und können nicht genutzt werden."
+
+#: src/pages/storagepage.cpp:634
+msgid "Measuring…"
+msgstr "Messung läuft…"
+
+#: src/pages/storagepage.cpp:636
+msgid "There is nothing on this drive."
+msgstr "Auf diesem Datenträger ist nichts."
+
+#: src/pages/storagepage.cpp:695 src/pages/folderview.cpp:492
+#: src/pages/folderview.cpp:511 src/pages/appspage.cpp:886
+#: src/pages/processespage.cpp:817
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: src/pages/storagepage.cpp:717
+msgid "Some files could not be deleted"
+msgstr "Einige Dateien konnten nicht gelöscht werden"
+
+#: src/pages/storagepage.cpp:718
+msgid "Cleanup"
+msgstr "Aufräumen"
+
+#: src/pages/storagepage.cpp:735
+msgid "Explore Home Folder…"
+msgstr "Persönlichen Ordner öffnen…"
+
+#: src/pages/storagepage.cpp:738
+msgid "Explore File System…"
+msgstr "Dateisystem öffnen…"
+
+#: src/pages/storagepage.cpp:739
+msgid "Explore Folders…"
+msgstr "Ordner öffnen…"
+
+#: src/pages/batterypage.cpp:80
+msgid "Uninterruptible Power Supply"
+msgstr "Unterbrecherfreie Stromversorgung"
+
+#: src/pages/batterypage.cpp:81
+msgid "Mouse"
+msgstr "Maus"
+
+#: src/pages/batterypage.cpp:82
+msgid "Keyboard"
+msgstr "Tastatur"
+
+#: src/pages/batterypage.cpp:83
+msgid "Game Controller"
+msgstr "Spielcontroller"
+
+#: src/pages/batterypage.cpp:84
+msgid "Phone"
+msgstr "Telefon"
+
+#: src/pages/batterypage.cpp:85
+msgid "Tablet"
+msgstr "Tablet"
+
+#: src/pages/batterypage.cpp:86
+msgid "Pen"
+msgstr "Stift"
+
+#: src/pages/batterypage.cpp:87
+msgid "Touchpad"
+msgstr "Touchpad"
+
+#: src/pages/batterypage.cpp:88
+msgid "Headset"
+msgstr "Headset"
+
+#: src/pages/batterypage.cpp:89
+msgid "Headphones"
+msgstr "Kopfhörer"
+
+#: src/pages/batterypage.cpp:90
+msgid "Speakers"
+msgstr "Lautsprecher"
+
+#: src/pages/batterypage.cpp:91
+msgid "Media Player"
+msgstr "Mediaplayer"
+
+#: src/pages/batterypage.cpp:92
+msgid "Personal Digital Assistant"
+msgstr "Persönlicher digitaler Assistent"
+
+#: src/pages/batterypage.cpp:93
+msgid "Computer"
+msgstr "Computer"
+
+#: src/pages/batterypage.cpp:94
+msgid "Remote Control"
+msgstr "Fernbedienung"
+
+#: src/pages/batterypage.cpp:102 src/pages/batterypage.cpp:208
+#: src/pages/batterypage.cpp:420
+msgid "Charging"
+msgstr "Wird geladen"
+
+#: src/pages/batterypage.cpp:104 src/pages/batterypage.cpp:207
+#: src/pages/batterypage.cpp:419
+msgid "Discharging"
+msgstr "Entlädt"
+
+#: src/pages/batterypage.cpp:106
+msgctxt "battery state"
+msgid "Empty"
+msgstr "Leer"
+
+#: src/pages/batterypage.cpp:108
+msgid "Fully charged"
+msgstr "Voll geladen"
+
+#: src/pages/batterypage.cpp:110
+msgid "Waiting to charge"
+msgstr "Wartet auf Ladung"
+
+#: src/pages/batterypage.cpp:112
+msgid "Waiting to discharge"
+msgstr "Wartet auf Entladung"
+
+#: src/pages/batterypage.cpp:122
+msgid "Lithium Ion"
+msgstr "Lithium-Ionen"
+
+#: src/pages/batterypage.cpp:124
+msgid "Lithium Polymer"
+msgstr "Lithium-Polymer"
+
+#: src/pages/batterypage.cpp:126
+msgid "Lithium Iron Phosphate"
+msgstr "Lithium-Eisen-Phosphat"
+
+#: src/pages/batterypage.cpp:128
+msgid "Lead acid"
+msgstr "Blei-Säure"
+
+#: src/pages/batterypage.cpp:130
+msgid "Nickel Cadmium"
+msgstr "Nickel-Cadmium"
+
+#: src/pages/batterypage.cpp:132
+msgid "Nickel metal hydride"
+msgstr "Nickel-Metallhydrid"
+
+#: src/pages/batterypage.cpp:145
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 Stunde"
+msgstr[1] "%1 Stunden"
+
+#: src/pages/batterypage.cpp:148
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 Minute"
+msgstr[1] "%1 Minuten"
+
+#: src/pages/batterypage.cpp:163
+msgid "30 minutes"
+msgstr "30 Minuten"
+
+#: src/pages/batterypage.cpp:164
+msgid "3 hours"
+msgstr "3 Stunden"
+
+#: src/pages/batterypage.cpp:165
+msgid "8 hours"
+msgstr "8 Stunden"
+
+#: src/pages/batterypage.cpp:166
+msgid "1 day"
+msgstr "1 Tag"
+
+#: src/pages/batterypage.cpp:167
+msgid "1 week"
+msgstr "1 Woche"
+
+#: src/pages/batterypage.cpp:209 src/pages/batterypage.cpp:421
+msgctxt "battery history"
+msgid "Idle"
+msgstr "Leerlauf"
+
+#: src/pages/batterypage.cpp:239
+msgid "%1 d"
+msgstr "%1 T"
+
+#: src/pages/batterypage.cpp:244
+msgid "%1 h"
+msgstr "%1 Std."
+
+#: src/pages/batterypage.cpp:246
+msgid "%1 min"
+msgstr "%1 Min."
+
+#: src/pages/batterypage.cpp:366
+msgid "Details"
+msgstr "Details"
+
+#: src/pages/batterypage.cpp:375
+msgid "Vendor"
+msgstr "Hersteller"
+
+#: src/pages/batterypage.cpp:376
+msgid "Model"
+msgstr "Modell"
+
+#: src/pages/batterypage.cpp:377
+msgid "Technology"
+msgstr "Technologie"
+
+#: src/pages/batterypage.cpp:378
+msgid "Energy"
+msgstr "Energie"
+
+#: src/pages/batterypage.cpp:379
+msgid "Energy when full"
+msgstr "Energie bei Volladung"
+
+#: src/pages/batterypage.cpp:380
+msgid "Health"
+msgstr "Zustand"
+
+#: src/pages/batterypage.cpp:381 src/pages/batterypage.cpp:441
+msgid "Power"
+msgstr "Leistung"
+
+#: src/pages/batterypage.cpp:382
+msgid "Voltage"
+msgstr "Spannung"
+
+#: src/pages/batterypage.cpp:383
+msgid "Charge cycles"
+msgstr "Ladezyklen"
+
+#: src/pages/batterypage.cpp:384 src/pages/resourcespage.cpp:164
+msgid "Temperature"
+msgstr "Temperatur"
+
+#: src/pages/batterypage.cpp:425
+msgid "No history is available for this device yet"
+msgstr "Für dieses Gerät liegt noch kein Verlauf vor"
+
+#: src/pages/batterypage.cpp:440
+msgid "Charge"
+msgstr "Ladung"
+
+#: src/pages/batterypage.cpp:619
+msgid "%1, %2 remaining"
+msgstr "%1, noch %2"
+
+#: src/pages/batterypage.cpp:621
+msgid "%1, %2 until full"
+msgstr "%1, noch %2 bis voll"
+
+#: src/pages/flatpakview.cpp:76 src/pages/folderview.cpp:99
+msgid "Back to the overview"
+msgstr "Zurück zur Übersicht"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132 src/pages/appspage.cpp:60
+#: src/pages/processespage.cpp:58
+msgid "Name"
+msgstr "Name"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Type"
+msgstr "Typ"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Installation"
+msgstr "Installation"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132
+msgid "Size"
+msgstr "Größe"
+
+#: src/pages/flatpakview.cpp:267
+msgid "App"
+msgstr "Anwendung"
+
+#: src/pages/flatpakview.cpp:267
+msgid "Runtime"
+msgstr "Laufzeit"
+
+#: src/pages/flatpakview.cpp:270 src/pages/processespage.cpp:60
+msgid "User"
+msgstr "Benutzer"
+
+#: src/pages/flatpakview.cpp:270
+msgid "System"
+msgstr "System"
+
+#: src/pages/flatpakview.cpp:341 src/pages/steamview.cpp:449
+#: src/pages/folderview.cpp:465
+msgid "%1 selected, %2"
+msgid_plural "%1 selected, %2"
+msgstr[0] "%1 ausgewählt, %2"
+msgstr[1] "%1 ausgewählt, %2"
+
+#: src/pages/flatpakview.cpp:355
+msgid "%1 app, %2"
+msgid_plural "%1 apps, %2"
+msgstr[0] "%1 Anwendung, %2"
+msgstr[1] "%1 Anwendungen, %2"
+
+#: src/pages/resourcespage.cpp:127 src/pages/resourcespage.cpp:161
+#: src/pages/resourcespage.cpp:171
+msgid "Collecting data…"
+msgstr "Daten werden gesammelt…"
+
+#: src/pages/resourcespage.cpp:130
+msgid "Overall usage"
+msgstr "Gesamtauslastung"
+
+#: src/pages/resourcespage.cpp:139
+msgid "CPU cores"
+msgstr "CPU-Kerne"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Receiving"
+msgstr "Empfangen"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Total Received"
+msgstr "Insgesamt empfangen"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Sending"
+msgstr "Senden"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Total Sent"
+msgstr "Insgesamt gesendet"
+
+#: src/pages/resourcespage.cpp:147
+msgid "Network"
+msgstr "Netzwerk"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Reading"
+msgstr "Lesen"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Total Read"
+msgstr "Insgesamt gelesen"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Writing"
+msgstr "Schreiben"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Total Written"
+msgstr "Insgesamt geschrieben"
+
+#: src/pages/resourcespage.cpp:174
+msgid "Fan Speed"
+msgstr "Lüftergeschwindigkeit"
+
+#: src/pages/resourcespage.cpp:269
+msgid "Offline"
+msgstr "Offline"
+
+#: src/pages/resourcespage.cpp:287
+msgid "Usage unavailable from driver"
+msgstr "Auslastung vom Treiber nicht verfügbar"
+
+#: src/pages/resourcespage.cpp:311
+msgid "Not configured"
+msgstr "Nicht konfiguriert"
+
+#: src/pages/resourcespage.cpp:322 src/pages/resourcespage.cpp:341
+msgid "Unavailable"
+msgstr "Nicht verfügbar"
+
+#: src/pages/steamview.cpp:102
+msgid "Back"
+msgstr "Zurück"
+
+#: src/pages/steamview.cpp:105
+msgid "Steam games"
+msgstr "Steam-Spiele"
+
+#: src/pages/steamview.cpp:125
+msgid "Drive"
+msgstr "Datenträger"
+
+#: src/pages/steamview.cpp:125
+msgid "Last played"
+msgstr "Zuletzt gespielt"
+
+#: src/pages/steamview.cpp:315
+msgid "Left over from removed games"
+msgstr "Übrig von entfernten Spielen"
+
+#: src/pages/steamview.cpp:355
+msgid "Never"
+msgstr "Nie"
+
+#: src/pages/steamview.cpp:463
+msgid "%1 game, %2"
+msgid_plural "%1 games, %2"
+msgstr[0] "%1 Spiel, %2"
+msgstr[1] "%1 Spiele, %2"
+
+#: src/pages/folderview.cpp:132
+msgid "Share"
+msgstr "Anteil"
+
+#: src/pages/folderview.cpp:132
+msgid "Modified"
+msgstr "Geändert"
+
+#: src/pages/folderview.cpp:173
+msgid "Show in File Manager"
+msgstr "Im Dateimanager anzeigen"
+
+#: src/pages/folderview.cpp:176 src/pages/folderview.cpp:491
+#: src/pages/folderview.cpp:492 src/pages/folderview.cpp:574
+msgid "Move to Trash"
+msgstr "In den Papierkorb verschieben"
+
+#: src/pages/folderview.cpp:262
+msgid "Home"
+msgstr "Persönlicher Ordner"
+
+#: src/pages/folderview.cpp:270
+msgid "File System"
+msgstr "Dateisystem"
+
+#: src/pages/folderview.cpp:367
+msgid "Can't be read"
+msgstr "Kann nicht gelesen werden"
+
+#: src/pages/folderview.cpp:414
+msgid "There is nothing in this folder."
+msgstr "In diesem Ordner ist nichts."
+
+#: src/pages/folderview.cpp:417
+msgid "Folders you can't read are left out of the sizes."
+msgstr "Ordner, die Sie nicht lesen können, werden bei den Größen nicht berücksichtigt."
+
+#: src/pages/folderview.cpp:471
+msgid "%1 item, %2"
+msgid_plural "%1 items, %2"
+msgstr[0] "%1 Element, %2"
+msgstr[1] "%1 Elemente, %2"
+
+#: src/pages/folderview.cpp:486
+msgid "Move \"%1\" to the trash?"
+msgstr "„%1“ in den Papierkorb verschieben?"
+
+#: src/pages/folderview.cpp:487
+msgid "Move %1 item to the trash?"
+msgid_plural "Move %1 items to the trash?"
+msgstr[0] "%1 Element in den Papierkorb verschieben?"
+msgstr[1] "%1 Elemente in den Papierkorb verschieben?"
+
+#: src/pages/folderview.cpp:489
+msgid "%1 will be freed when the trash is emptied."
+msgstr "%1 werden frei, wenn der Papierkorb geleert wird."
+
+#: src/pages/folderview.cpp:494 src/disk.cpp:415
+msgid "Could not move it to the trash"
+msgstr "Konnte nicht in den Papierkorb verschoben werden"
+
+#: src/pages/folderview.cpp:505
+msgid "Permanently delete \"%1\"?"
+msgstr "„%1“ endgültig löschen?"
+
+#: src/pages/folderview.cpp:506
+msgid "Permanently delete %1 item?"
+msgid_plural "Permanently delete %1 items?"
+msgstr[0] "%1 Element endgültig löschen?"
+msgstr[1] "%1 Elemente endgültig löschen?"
+
+#: src/pages/folderview.cpp:509
+msgid "%1 will be freed. This can't be undone."
+msgstr "%1 werden frei. Dies kann nicht rückgängig gemacht werden."
+
+#: src/pages/folderview.cpp:510 src/pages/folderview.cpp:511
+#: src/pages/folderview.cpp:575
+msgid "Delete"
+msgstr "Löschen"
+
+#: src/pages/folderview.cpp:513 src/disk.cpp:404
+msgid "Could not delete it"
+msgstr "Konnte nicht gelöscht werden"
+
+#: src/pages/appspage.cpp:62 src/pages/processespage.cpp:63
+msgid "Started"
+msgstr "Startzeit"
+
+#: src/pages/appspage.cpp:64 src/pages/processespage.cpp:67
+msgid "CPU Time"
+msgstr "CPU-Zeit"
+
+#: src/pages/appspage.cpp:67 src/pages/processespage.cpp:73
+msgid "Disk Read"
+msgstr "Gerätelesevorgänge"
+
+#: src/pages/appspage.cpp:68 src/pages/processespage.cpp:74
+msgid "Disk Write"
+msgstr "Geräteschreibvorgänge"
+
+#: src/pages/appspage.cpp:69 src/pages/processespage.cpp:75
+msgid "Disk Read Total"
+msgstr "Gerätelesevorgänge gesamt"
+
+#: src/pages/appspage.cpp:70 src/pages/processespage.cpp:76
+msgid "Disk Write Total"
+msgstr "Geräteschreibvorgänge gesamt"
+
+#: src/pages/appspage.cpp:72 src/pages/processespage.cpp:78
+msgid "Video Memory"
+msgstr "Videospeicher"
+
+#: src/pages/appspage.cpp:73 src/pages/processespage.cpp:79
+msgid "Video Encoder"
+msgstr "Videokodierer"
+
+#: src/pages/appspage.cpp:74 src/pages/processespage.cpp:80
+msgid "Video Decoder"
+msgstr "Videodekodierer"
+
+#: src/pages/appspage.cpp:145 src/pages/appspage.cpp:147
+#: src/pages/appspage.cpp:470
+msgid "End Application"
+msgstr "Anwendung beenden"
+
+#: src/pages/appspage.cpp:145 src/pages/processespage.cpp:205
+msgid "End \"%1\"?"
+msgstr "\"%1\" beenden?"
+
+#: src/pages/appspage.cpp:146
+msgid "All its processes will be asked to quit. They may lose unsaved work."
+msgstr "Alle prozesse werden gefragt zu schließen. Sie werden vielleicht ungespeicherte Änderungen verlieren."
+
+#: src/pages/appspage.cpp:147
+msgid "Could not end the application"
+msgstr "Anwendung konnte nicht beendet werden"
+
+#: src/pages/appspage.cpp:149 src/pages/appspage.cpp:151
+msgid "Kill Application"
+msgstr "Anwendung töten"
+
+#: src/pages/appspage.cpp:149 src/pages/processespage.cpp:209
+msgid "Kill \"%1\"?"
+msgstr "\"%1\" Töten?"
+
+#: src/pages/appspage.cpp:150
+msgid "All its processes will stop immediately. Unsaved work may be lost."
+msgstr "Alle prozesse werden sofort beendet. Sie werden vielleicht ungespeicherte Änderungen verlieren."
+
+#: src/pages/appspage.cpp:151
+msgid "Could not kill the application"
+msgstr "Anwendung konnte nicht getötet werden"
+
+#: src/pages/appspage.cpp:153
+msgid "Stop Application"
+msgstr "Anwendung anhalten"
+
+#: src/pages/appspage.cpp:154
+msgid "Could not stop the application"
+msgstr "Anwendung konnte nicht angehalten werden"
+
+#: src/pages/appspage.cpp:156
+msgid "Continue Application"
+msgstr "Anwendung weiterführen"
+
+#: src/pages/appspage.cpp:157
+msgid "Could not continue the application"
+msgstr "Anwendung konnte nicht weitergeführt werden"
+
+#: src/pages/appspage.cpp:464 src/pages/processespage.cpp:337
+msgid "Search"
+msgstr "Suche"
+
+#: src/pages/appspage.cpp:482
+msgid "Pauses the application"
+msgstr "Hält die Anwendung an"
+
+#: src/pages/appspage.cpp:608 src/pages/processespage.cpp:527
+msgid "Use Default"
+msgstr "Standard verwenden"
+
+#: src/pages/processespage.cpp:59
+msgid "PID"
+msgstr "PID"
+
+#: src/pages/processespage.cpp:61
+msgid "State"
+msgstr "Zustand"
+
+#: src/pages/processespage.cpp:62
+msgid "Priority"
+msgstr "Priorität"
+
+#: src/pages/processespage.cpp:64
+msgid "Systemd Unit"
+msgstr "Systemd-Unit"
+
+#: src/pages/processespage.cpp:65
+msgid "Command Line"
+msgstr "Befehlszeile"
+
+#: src/pages/processespage.cpp:69
+msgid "Virtual Memory"
+msgstr "Virtueller Speicher"
+
+#: src/pages/processespage.cpp:70
+msgid "Resident Memory"
+msgstr "Residenter Speicher"
+
+#: src/pages/processespage.cpp:71
+msgid "Shared Memory"
+msgstr "Gemeinsamer Speicher"
+
+#: src/pages/processespage.cpp:205 src/pages/processespage.cpp:207
+#: src/pages/processespage.cpp:357
+msgid "End Process"
+msgstr "Prozess beenden"
+
+#: src/pages/processespage.cpp:206
+msgid "The process will be asked to quit. It may lose unsaved work."
+msgstr "Der Prozess wird gebeten, sich zu beenden. Ungespeicherte Arbeit kann verloren gehen."
+
+#: src/pages/processespage.cpp:207
+msgid "Could not end the process"
+msgstr "Prozess konnte nicht beendet werden"
+
+#: src/pages/processespage.cpp:209 src/pages/processespage.cpp:211
+msgid "Kill Process"
+msgstr "Prozess abbrechen"
+
+#: src/pages/processespage.cpp:210
+msgid "The process will stop immediately. Unsaved work may be lost."
+msgstr "Der Prozess wird sofort beendet. Ungespeicherte Arbeit kann verloren gehen."
+
+#: src/pages/processespage.cpp:211
+msgid "Could not kill the process"
+msgstr "Prozess konnte nicht abgebrochen werden"
+
+#: src/pages/processespage.cpp:213
+msgid "Stop Process"
+msgstr "Prozess anhalten"
+
+#: src/pages/processespage.cpp:214
+msgid "Could not stop the process"
+msgstr "Prozess konnte nicht angehalten werden"
+
+#: src/pages/processespage.cpp:216
+msgid "Continue Process"
+msgstr "Prozess fortsetzen"
+
+#: src/pages/processespage.cpp:217
+msgid "Could not continue the process"
+msgstr "Prozess konnte nicht fortgesetzt werden"
+
+#: src/pages/processespage.cpp:343
+msgid "All Processes"
+msgstr "Alle Prozesse"
+
+#: src/pages/processespage.cpp:344
+msgid "My Processes"
+msgstr "Meine Prozesse"
+
+#: src/pages/processespage.cpp:345
+msgid "Active Processes"
+msgstr "Aktive Prozesse"
+
+#: src/pages/processespage.cpp:350
+msgid "Process tree"
+msgstr "Prozessbaum"
+
+#: src/pages/processespage.cpp:351
+msgid "Show each process under the one that started it"
+msgstr "Jeden Prozess unter dem anzeigen, der ihn gestartet hat"
+
+#: src/pages/processespage.cpp:370
+msgid "Pauses the process"
+msgstr "Hält den Prozess an"
+
+#: src/pages/processespage.cpp:833
+msgid "The selected process has already exited."
+msgstr "Der ausgewählte Prozess wurde bereits beendet."
+
+#: src/disk.cpp:117 src/disk.cpp:141
+msgid "System drive"
+msgstr "Systemdatenträger"
+
+#: src/pages/processespage.cpp:963
+msgid "You do not have permission to end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Sie haben keine Berechtigung, Prozesse anderer Benutzer zu beenden. Authentifizieren Sie sich erneut mit polkit und versuchen Sie es erneut."
+
+#: src/pages/processespage.cpp:961
+msgid "You do not have permission to forcibly end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Sie haben keine Berechtigung, Prozesse anderer Benutzer gewaltsam zu beenden. Authentifizieren Sie sich erneut mit polkit und versuchen Sie es erneut."

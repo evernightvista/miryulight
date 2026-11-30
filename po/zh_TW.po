@@ -1,0 +1,998 @@
+# Chinese (Traditional) translation for linuxmint
+# Copyright (c) 2026 Rosetta Contributors and Canonical Ltd 2026
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: miryulight@example.com\n"
+"POT-Creation-Date: 2026-11-29 12:04+0800\n"
+"PO-Revision-Date: 2026-10-30 07:58+0000\n"
+"Last-Translator: Steven Liao <stevenliao0119@yahoo.com.tw>\n"
+"Language-Team: Chinese (Traditional) <zh_TW@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
+"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+
+#: src/proc.cpp:390 src/proc.cpp:410 src/nvml.cpp:285
+msgid "Unknown GPU"
+msgstr "未知的 GPU"
+
+#: src/chunk.cpp:51
+msgid "Cache"
+msgstr "快取"
+
+#: src/chunk.cpp:69
+msgid "Clear Cache…"
+msgstr "清除快取…"
+
+#: src/chunk.cpp:70
+msgid "Clear the cache?"
+msgstr "是否清除快取？"
+
+#: src/chunk.cpp:72
+msgid "%1 of temporary files will be deleted. Programs can be slower the first time they start afterwards."
+msgstr "將刪除 %1 的暫存檔案。清除後首次啟動程式時，啟動速度可能較慢。"
+
+#: src/chunk.cpp:75
+msgid "Clear Cache"
+msgstr "清除快取"
+
+#: src/chunk.cpp:84
+msgid "Temp files"
+msgstr "暫存檔案"
+
+#: src/chunk.cpp:104
+msgid "System cache"
+msgstr "系統快取"
+
+#: src/chunk.cpp:119
+msgid "Log files"
+msgstr "日誌檔案"
+
+#: src/chunk.cpp:158
+msgid "Other"
+msgstr "其他"
+
+#: src/chunk.cpp:177
+msgid "Hidden files"
+msgstr "隱藏檔案"
+
+#: src/chunk.cpp:199
+msgid "Personal files"
+msgstr "個人檔案"
+
+#: src/chunk.cpp:245
+msgid "System Snapshots"
+msgstr "系統快照"
+
+#: src/chunk.cpp:266 src/graphs.cpp:103 src/pages/resourcespage.cpp:303
+#: src/pages/resourcespage.cpp:307 src/pages/resourcespage.cpp:311
+#: src/pages/appspage.cpp:66 src/pages/processespage.cpp:72
+msgid "Swap"
+msgstr "交換空間"
+
+#: src/chunk.cpp:308
+msgid "Trash"
+msgstr "垃圾桶"
+
+#: src/chunk.cpp:350
+msgctxt "trash"
+msgid "Empty"
+msgstr "空的"
+
+#: src/chunk.cpp:359
+msgid "Empty Trash…"
+msgstr "清空垃圾桶…"
+
+#: src/chunk.cpp:360
+msgid "Empty the trash?"
+msgstr "是否清空垃圾桶？"
+
+#: src/chunk.cpp:361
+msgid "%1 will be deleted for good."
+msgstr "將永久刪除 %1 的資料。"
+
+#: src/chunk.cpp:362
+msgid "Empty Trash"
+msgstr "清空垃圾桶"
+
+#: src/chunk.cpp:387 src/pages/flatpakview.cpp:79
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: src/chunk.cpp:403
+msgid "Steam"
+msgstr "Steam"
+
+#: src/mainwindow.cpp:25 src/platform.h:25 src/platform_qt.cpp:19
+#: src/platform_kf6.cpp:22
+msgid "System Monitor"
+msgstr "系統監視器"
+
+#: src/mainwindow.cpp:55
+msgid "Resources"
+msgstr "資源"
+
+#: src/mainwindow.cpp:66
+msgid "Apps"
+msgstr "應用程式"
+
+#: src/mainwindow.cpp:71 src/pages/appspage.cpp:61
+msgid "Processes"
+msgstr "程序"
+
+#: src/mainwindow.cpp:76 src/mainwindow.cpp:187 src/pages/batterypage.cpp:79
+#: src/pages/batterypage.cpp:192
+msgid "Battery"
+msgstr "電池"
+
+#: src/mainwindow.cpp:81
+msgid "Storage"
+msgstr "儲存空間"
+
+#: src/format.cpp:22
+msgid "%1 byte"
+msgid_plural "%1 bytes"
+msgstr[0] "%1 位元組"
+
+#: src/format.cpp:65 src/graphs.cpp:125
+msgid "%1/s"
+msgstr "%1/秒"
+
+#: src/format.cpp:77
+msgid "Very High"
+msgstr "非常高"
+
+#: src/format.cpp:80
+msgid "High"
+msgstr "高"
+
+#: src/format.cpp:83
+msgid "Normal"
+msgstr "一般"
+
+#: src/format.cpp:86
+msgid "Low"
+msgstr "低"
+
+#: src/format.cpp:88
+msgid "Very Low"
+msgstr "非常低"
+
+#: src/format.cpp:109
+msgid "Today, %1"
+msgstr "今天，%1"
+
+#: src/format.cpp:112
+msgid "Yesterday, %1"
+msgstr "昨天，%1"
+
+#: src/format.cpp:120
+msgid "Running"
+msgstr "執行中"
+
+#: src/format.cpp:123
+msgid "Sleeping"
+msgstr "睡眠中"
+
+#: src/format.cpp:126
+msgid "Disk Sleep"
+msgstr "磁碟等待中"
+
+#: src/format.cpp:129
+msgid "Stopped"
+msgstr "已停止"
+
+#: src/format.cpp:132
+msgid "Tracing Stop"
+msgstr "因追蹤而暫停"
+
+#: src/format.cpp:135
+msgid "Zombie"
+msgstr "殭屍程序"
+
+#: src/format.cpp:138
+msgid "Dead"
+msgstr "已終止"
+
+#: src/format.cpp:141
+msgctxt "process state"
+msgid "Idle"
+msgstr "閒置"
+
+#: src/graphs.cpp:72 src/graphs.cpp:100 src/pages/resourcespage.cpp:275
+#: src/pages/resourcespage.cpp:276 src/pages/appspage.cpp:63
+#: src/pages/processespage.cpp:66
+msgid "CPU"
+msgstr "CPU"
+
+#: src/graphs.cpp:75 src/graphs.cpp:101 src/nvml.cpp:352 src/nvml.cpp:356
+#: src/pages/resourcespage.cpp:282 src/pages/resourcespage.cpp:283
+#: src/pages/resourcespage.cpp:286 src/pages/appspage.cpp:71
+#: src/pages/processespage.cpp:77
+msgid "GPU"
+msgstr "GPU"
+
+#: src/graphs.cpp:77 src/pages/resourcespage.cpp:155
+msgid "Disk"
+msgstr "磁碟"
+
+#: src/graphs.cpp:102 src/pages/resourcespage.cpp:294
+#: src/pages/resourcespage.cpp:298 src/pages/appspage.cpp:65
+#: src/pages/processespage.cpp:68
+msgid "Memory"
+msgstr "記憶體"
+
+#: src/graphs.cpp:108
+msgid "Received"
+msgstr "接收總量"
+
+#: src/graphs.cpp:109
+msgid "Sent"
+msgstr "傳送"
+
+#: src/graphs.cpp:114
+msgid "Read"
+msgstr "讀取中"
+
+#: src/graphs.cpp:115
+msgid "Written"
+msgstr "寫入中"
+
+#: src/graphs.cpp:121
+msgid "< 1 kB/s"
+msgstr "< 1 kB/s"
+
+#: src/graphs.cpp:259
+msgid "1 min"
+msgstr "1 分鐘"
+
+#: src/graphs.cpp:261
+msgid "%1 secs"
+msgstr "%1 秒"
+
+#: src/graphs.cpp:713
+msgid "%1 °C"
+msgstr "%1 °C"
+
+#: src/graphs.cpp:735
+msgid "Fan %1"
+msgstr "風扇 %1"
+
+#: src/graphs.cpp:805
+msgid "%1 RPM"
+msgstr "%1 RPM"
+
+#: src/main.cpp:21 src/platform.h:26 src/platform_kf6.cpp:24
+msgid "Monitor system resources and processes"
+msgstr "監控系統資源與程序"
+
+#: src/main.cpp:25
+msgid "Open this page on startup."
+msgstr "啟動時開啟此頁面。"
+
+#: src/platform.h:27
+msgid "Version %1"
+msgstr "版本 %1"
+
+#: src/platform.h:28
+msgid "Licensed under the GNU General Public License, version 3 or later."
+msgstr "依 GNU 通用公共授權條款第 3 版或更新版本授權。"
+
+#: src/platform_qt.cpp:124 src/platform_kf6.cpp:120
+msgid "About System Monitor"
+msgstr "系統監視器"
+
+#: src/pages/storagepage.cpp:161 src/pages/flatpakview.cpp:92
+#: src/pages/steamview.cpp:118 src/pages/folderview.cpp:125
+msgid "Measure again"
+msgstr "重新量測"
+
+#: src/pages/storagepage.cpp:509
+msgid "used of %1"
+msgstr "已使用空間 %1"
+
+#: src/pages/storagepage.cpp:510
+msgid "%1 free"
+msgstr "可用空間 %1"
+
+#: src/pages/storagepage.cpp:513
+msgid "%1 are kept by the file system for the system and can't be used."
+msgstr "檔案系統保留了 %1 供系統使用，這部分空間無法用於其他用途。"
+
+#: src/pages/storagepage.cpp:634
+msgid "Measuring…"
+msgstr "量測中…"
+
+#: src/pages/storagepage.cpp:636
+msgid "There is nothing on this drive."
+msgstr "此磁碟無內容。"
+
+#: src/pages/storagepage.cpp:695 src/pages/folderview.cpp:492
+#: src/pages/folderview.cpp:511 src/pages/appspage.cpp:886
+#: src/pages/processespage.cpp:817
+msgid "Cancel"
+msgstr "取消"
+
+#: src/pages/storagepage.cpp:717
+msgid "Some files could not be deleted"
+msgstr "部分檔案無法刪除"
+
+#: src/pages/storagepage.cpp:718
+msgid "Cleanup"
+msgstr "清理"
+
+#: src/pages/storagepage.cpp:735
+msgid "Explore Home Folder…"
+msgstr "瀏覽主目錄…"
+
+#: src/pages/storagepage.cpp:738
+msgid "Explore File System…"
+msgstr "瀏覽檔案系統…"
+
+#: src/pages/storagepage.cpp:739
+msgid "Explore Folders…"
+msgstr "瀏覽資料夾…"
+
+#: src/pages/batterypage.cpp:80
+msgid "Uninterruptible Power Supply"
+msgstr "不斷電系統"
+
+#: src/pages/batterypage.cpp:81
+msgid "Mouse"
+msgstr "滑鼠"
+
+#: src/pages/batterypage.cpp:82
+msgid "Keyboard"
+msgstr "鍵盤"
+
+#: src/pages/batterypage.cpp:83
+msgid "Game Controller"
+msgstr "遊戲控制器"
+
+#: src/pages/batterypage.cpp:84
+msgid "Phone"
+msgstr "手機"
+
+#: src/pages/batterypage.cpp:85
+msgid "Tablet"
+msgstr "平板"
+
+#: src/pages/batterypage.cpp:86
+msgid "Pen"
+msgstr "觸控筆"
+
+#: src/pages/batterypage.cpp:87
+msgid "Touchpad"
+msgstr "觸控板"
+
+#: src/pages/batterypage.cpp:88
+msgid "Headset"
+msgstr "耳麥"
+
+#: src/pages/batterypage.cpp:89
+msgid "Headphones"
+msgstr "耳機"
+
+#: src/pages/batterypage.cpp:90
+msgid "Speakers"
+msgstr "喇叭"
+
+#: src/pages/batterypage.cpp:91
+msgid "Media Player"
+msgstr "媒體播放器"
+
+#: src/pages/batterypage.cpp:92
+msgid "Personal Digital Assistant"
+msgstr "PDA"
+
+#: src/pages/batterypage.cpp:93
+msgid "Computer"
+msgstr "電腦"
+
+#: src/pages/batterypage.cpp:94
+msgid "Remote Control"
+msgstr "遙控器"
+
+#: src/pages/batterypage.cpp:102 src/pages/batterypage.cpp:208
+#: src/pages/batterypage.cpp:420
+msgid "Charging"
+msgstr "充電中"
+
+#: src/pages/batterypage.cpp:104 src/pages/batterypage.cpp:207
+#: src/pages/batterypage.cpp:419
+msgid "Discharging"
+msgstr "放電中"
+
+#: src/pages/batterypage.cpp:106
+msgctxt "battery state"
+msgid "Empty"
+msgstr "電量耗盡"
+
+#: src/pages/batterypage.cpp:108
+msgid "Fully charged"
+msgstr "充電完成"
+
+#: src/pages/batterypage.cpp:110
+msgid "Waiting to charge"
+msgstr "等待充電中"
+
+#: src/pages/batterypage.cpp:112
+msgid "Waiting to discharge"
+msgstr "等待放電中"
+
+#: src/pages/batterypage.cpp:122
+msgid "Lithium Ion"
+msgstr "鋰離子"
+
+#: src/pages/batterypage.cpp:124
+msgid "Lithium Polymer"
+msgstr "鋰聚合物"
+
+#: src/pages/batterypage.cpp:126
+msgid "Lithium Iron Phosphate"
+msgstr "磷酸鋰鐵"
+
+#: src/pages/batterypage.cpp:128
+msgid "Lead acid"
+msgstr "鉛酸"
+
+#: src/pages/batterypage.cpp:130
+msgid "Nickel Cadmium"
+msgstr "鎳鎘"
+
+#: src/pages/batterypage.cpp:132
+msgid "Nickel metal hydride"
+msgstr "鎳氫"
+
+#: src/pages/batterypage.cpp:145
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 小時"
+
+#: src/pages/batterypage.cpp:148
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 分鐘"
+
+#: src/pages/batterypage.cpp:163
+msgid "30 minutes"
+msgstr "30 分鐘"
+
+#: src/pages/batterypage.cpp:164
+msgid "3 hours"
+msgstr "3 小時"
+
+#: src/pages/batterypage.cpp:165
+msgid "8 hours"
+msgstr "8 小時"
+
+#: src/pages/batterypage.cpp:166
+msgid "1 day"
+msgstr "1 日"
+
+#: src/pages/batterypage.cpp:167
+msgid "1 week"
+msgstr "1 週"
+
+#: src/pages/batterypage.cpp:209 src/pages/batterypage.cpp:421
+msgctxt "battery history"
+msgid "Idle"
+msgstr "閒置"
+
+#: src/pages/batterypage.cpp:239
+msgid "%1 d"
+msgstr "%1 天"
+
+#: src/pages/batterypage.cpp:244
+msgid "%1 h"
+msgstr "%1 小時"
+
+#: src/pages/batterypage.cpp:246
+msgid "%1 min"
+msgstr "1 分鐘"
+
+#: src/pages/batterypage.cpp:366
+msgid "Details"
+msgstr "詳細資訊"
+
+#: src/pages/batterypage.cpp:375
+msgid "Vendor"
+msgstr "供應商"
+
+#: src/pages/batterypage.cpp:376
+msgid "Model"
+msgstr "型號"
+
+#: src/pages/batterypage.cpp:377
+msgid "Technology"
+msgstr "技術"
+
+#: src/pages/batterypage.cpp:378
+msgid "Energy"
+msgstr "能量"
+
+#: src/pages/batterypage.cpp:379
+msgid "Energy when full"
+msgstr "充飽電時的能量"
+
+#: src/pages/batterypage.cpp:380
+msgid "Health"
+msgstr "電池健康度"
+
+#: src/pages/batterypage.cpp:381 src/pages/batterypage.cpp:441
+msgid "Power"
+msgstr "功率"
+
+#: src/pages/batterypage.cpp:382
+msgid "Voltage"
+msgstr "電壓"
+
+#: src/pages/batterypage.cpp:383
+msgid "Charge cycles"
+msgstr "充電循環次數"
+
+#: src/pages/batterypage.cpp:384 src/pages/resourcespage.cpp:164
+msgid "Temperature"
+msgstr "溫度"
+
+#: src/pages/batterypage.cpp:425
+msgid "No history is available for this device yet"
+msgstr "尚無此裝置的歷史紀錄"
+
+#: src/pages/batterypage.cpp:440
+msgid "Charge"
+msgstr "電量"
+
+#: src/pages/batterypage.cpp:619
+msgid "%1, %2 remaining"
+msgstr "%1，剩餘使用時間 %2"
+
+#: src/pages/batterypage.cpp:621
+msgid "%1, %2 until full"
+msgstr "%1，距離充飽電還需 %2"
+
+#: src/pages/flatpakview.cpp:76 src/pages/folderview.cpp:99
+msgid "Back to the overview"
+msgstr "返回總覽"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132 src/pages/appspage.cpp:60
+#: src/pages/processespage.cpp:58
+msgid "Name"
+msgstr "名稱"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Type"
+msgstr "類型"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Installation"
+msgstr "安裝"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132
+msgid "Size"
+msgstr "大小"
+
+#: src/pages/flatpakview.cpp:267
+msgid "App"
+msgstr "應用程式"
+
+#: src/pages/flatpakview.cpp:267
+msgid "Runtime"
+msgstr "執行環境"
+
+#: src/pages/flatpakview.cpp:270 src/pages/processespage.cpp:60
+msgid "User"
+msgstr "使用者"
+
+#: src/pages/flatpakview.cpp:270
+msgid "System"
+msgstr "系統"
+
+#: src/pages/flatpakview.cpp:341 src/pages/steamview.cpp:449
+#: src/pages/folderview.cpp:465
+msgid "%1 selected, %2"
+msgid_plural "%1 selected, %2"
+msgstr[0] "已選取 %1 個項目，大小 %2"
+
+#: src/pages/flatpakview.cpp:355
+msgid "%1 app, %2"
+msgid_plural "%1 apps, %2"
+msgstr[0] "%1 個應用程式，%2"
+
+#: src/pages/resourcespage.cpp:127 src/pages/resourcespage.cpp:161
+#: src/pages/resourcespage.cpp:171
+msgid "Collecting data…"
+msgstr "收集資料中…"
+
+#: src/pages/resourcespage.cpp:130
+msgid "Overall usage"
+msgstr "整體使用率"
+
+#: src/pages/resourcespage.cpp:139
+msgid "CPU cores"
+msgstr "CPU 核心"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Receiving"
+msgstr "接收中"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Total Received"
+msgstr "接收總量"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Sending"
+msgstr "傳送中"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Total Sent"
+msgstr "傳送總量"
+
+#: src/pages/resourcespage.cpp:147
+msgid "Network"
+msgstr "網路"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Reading"
+msgstr "讀取中"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Total Read"
+msgstr "讀取總量"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Writing"
+msgstr "寫入中"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Total Written"
+msgstr "寫入總量"
+
+#: src/pages/resourcespage.cpp:174
+msgid "Fan Speed"
+msgstr "風扇轉速"
+
+#: src/pages/resourcespage.cpp:269
+msgid "Offline"
+msgstr "離線"
+
+#: src/pages/resourcespage.cpp:287
+msgid "Usage unavailable from driver"
+msgstr "驅動程式未提供使用率資訊"
+
+#: src/pages/resourcespage.cpp:311
+msgid "Not configured"
+msgstr "尚未設定"
+
+#: src/pages/resourcespage.cpp:322 src/pages/resourcespage.cpp:341
+msgid "Unavailable"
+msgstr "無法使用"
+
+#: src/pages/steamview.cpp:102
+msgid "Back"
+msgstr "返回"
+
+#: src/pages/steamview.cpp:105
+msgid "Steam games"
+msgstr "Steam 遊戲"
+
+#: src/pages/steamview.cpp:125
+msgid "Drive"
+msgstr "磁碟機"
+
+#: src/pages/steamview.cpp:125
+msgid "Last played"
+msgstr "上次遊玩時間"
+
+#: src/pages/steamview.cpp:315
+msgid "Left over from removed games"
+msgstr "已移除遊戲的殘留檔案"
+
+#: src/pages/steamview.cpp:355
+msgid "Never"
+msgstr "從未"
+
+#: src/pages/steamview.cpp:463
+msgid "%1 game, %2"
+msgid_plural "%1 games, %2"
+msgstr[0] "%1 個遊戲，%2"
+
+#: src/pages/folderview.cpp:132
+msgid "Share"
+msgstr "占比"
+
+#: src/pages/folderview.cpp:132
+msgid "Modified"
+msgstr "修改時間"
+
+#: src/pages/folderview.cpp:173
+msgid "Show in File Manager"
+msgstr "在檔案管理員中顯示"
+
+#: src/pages/folderview.cpp:176 src/pages/folderview.cpp:491
+#: src/pages/folderview.cpp:492 src/pages/folderview.cpp:574
+msgid "Move to Trash"
+msgstr "移至垃圾桶"
+
+#: src/pages/folderview.cpp:262
+msgid "Home"
+msgstr "主目錄"
+
+#: src/pages/folderview.cpp:270
+msgid "File System"
+msgstr "檔案系統"
+
+#: src/pages/folderview.cpp:367
+msgid "Can't be read"
+msgstr "無法讀取"
+
+#: src/pages/folderview.cpp:414
+msgid "There is nothing in this folder."
+msgstr "此資料夾無內容。"
+
+#: src/pages/folderview.cpp:417
+msgid "Folders you can't read are left out of the sizes."
+msgstr "無法讀取的資料夾不會計入大小統計。"
+
+#: src/pages/folderview.cpp:471
+msgid "%1 item, %2"
+msgid_plural "%1 items, %2"
+msgstr[0] "%1 個項目，%2"
+
+#: src/pages/folderview.cpp:486
+msgid "Move \"%1\" to the trash?"
+msgstr "是否將「%1」移至垃圾桶？"
+
+#: src/pages/folderview.cpp:487
+msgid "Move %1 item to the trash?"
+msgid_plural "Move %1 items to the trash?"
+msgstr[0] "是否將 %1 個項目移至垃圾桶？"
+
+#: src/pages/folderview.cpp:489
+msgid "%1 will be freed when the trash is emptied."
+msgstr "清空垃圾桶後將釋出 %1 的空間。"
+
+#: src/pages/folderview.cpp:494 src/disk.cpp:415
+msgid "Could not move it to the trash"
+msgstr "無法將此項目移至垃圾桶"
+
+#: src/pages/folderview.cpp:505
+msgid "Permanently delete \"%1\"?"
+msgstr "是否永久刪除「%1」？"
+
+#: src/pages/folderview.cpp:506
+msgid "Permanently delete %1 item?"
+msgid_plural "Permanently delete %1 items?"
+msgstr[0] "是否永久刪除 %1 個項目？"
+
+#: src/pages/folderview.cpp:509
+msgid "%1 will be freed. This can't be undone."
+msgstr "將釋出 %1 的空間。此操作無法復原。"
+
+#: src/pages/folderview.cpp:510 src/pages/folderview.cpp:511
+#: src/pages/folderview.cpp:575
+msgid "Delete"
+msgstr "刪除"
+
+#: src/pages/folderview.cpp:513 src/disk.cpp:404
+msgid "Could not delete it"
+msgstr "無法刪除此項目"
+
+#: src/pages/appspage.cpp:62 src/pages/processespage.cpp:63
+msgid "Started"
+msgstr "開始時間"
+
+#: src/pages/appspage.cpp:64 src/pages/processespage.cpp:67
+msgid "CPU Time"
+msgstr "CPU 時間"
+
+#: src/pages/appspage.cpp:67 src/pages/processespage.cpp:73
+msgid "Disk Read"
+msgstr "磁碟讀取"
+
+#: src/pages/appspage.cpp:68 src/pages/processespage.cpp:74
+msgid "Disk Write"
+msgstr "磁碟寫入"
+
+#: src/pages/appspage.cpp:69 src/pages/processespage.cpp:75
+msgid "Disk Read Total"
+msgstr "磁碟讀取總量"
+
+#: src/pages/appspage.cpp:70 src/pages/processespage.cpp:76
+msgid "Disk Write Total"
+msgstr "磁碟寫入總量"
+
+#: src/pages/appspage.cpp:72 src/pages/processespage.cpp:78
+msgid "Video Memory"
+msgstr "視訊記憶體"
+
+#: src/pages/appspage.cpp:73 src/pages/processespage.cpp:79
+msgid "Video Encoder"
+msgstr "視訊編碼器"
+
+#: src/pages/appspage.cpp:74 src/pages/processespage.cpp:80
+msgid "Video Decoder"
+msgstr "視訊解碼器"
+
+#: src/pages/appspage.cpp:145 src/pages/appspage.cpp:147
+#: src/pages/appspage.cpp:470
+msgid "End Application"
+msgstr "結束應用程式"
+
+#: src/pages/appspage.cpp:145 src/pages/processespage.cpp:205
+msgid "End \"%1\"?"
+msgstr "是否結束「%1」？"
+
+#: src/pages/appspage.cpp:146
+msgid "All its processes will be asked to quit. They may lose unsaved work."
+msgstr "將要求此應用程式的所有程序結束，未儲存的工作可能會遺失。"
+
+#: src/pages/appspage.cpp:147
+msgid "Could not end the application"
+msgstr "無法結束應用程式"
+
+#: src/pages/appspage.cpp:149 src/pages/appspage.cpp:151
+msgid "Kill Application"
+msgstr "強制結束應用程式"
+
+#: src/pages/appspage.cpp:149 src/pages/processespage.cpp:209
+msgid "Kill \"%1\"?"
+msgstr "是否強制結束「%1」？"
+
+#: src/pages/appspage.cpp:150
+msgid "All its processes will stop immediately. Unsaved work may be lost."
+msgstr "此應用程式的所有程序將立即終止，未儲存的工作可能會遺失。"
+
+#: src/pages/appspage.cpp:151
+msgid "Could not kill the application"
+msgstr "無法強制結束應用程式"
+
+#: src/pages/appspage.cpp:153
+msgid "Stop Application"
+msgstr "停止應用程式"
+
+#: src/pages/appspage.cpp:154
+msgid "Could not stop the application"
+msgstr "無法停止應用程式"
+
+#: src/pages/appspage.cpp:156
+msgid "Continue Application"
+msgstr "繼續執行應用程式"
+
+#: src/pages/appspage.cpp:157
+msgid "Could not continue the application"
+msgstr "無法繼續執行應用程式"
+
+#: src/pages/appspage.cpp:464 src/pages/processespage.cpp:337
+msgid "Search"
+msgstr "搜尋"
+
+#: src/pages/appspage.cpp:482
+msgid "Pauses the application"
+msgstr "暫停應用程式"
+
+#: src/pages/appspage.cpp:608 src/pages/processespage.cpp:527
+msgid "Use Default"
+msgstr "使用預設值"
+
+#: src/pages/processespage.cpp:59
+msgid "PID"
+msgstr "PID"
+
+#: src/pages/processespage.cpp:61
+msgid "State"
+msgstr "狀態"
+
+#: src/pages/processespage.cpp:62
+msgid "Priority"
+msgstr "優先等級"
+
+#: src/pages/processespage.cpp:64
+msgid "Systemd Unit"
+msgstr "Systemd 單元"
+
+#: src/pages/processespage.cpp:65
+msgid "Command Line"
+msgstr "命令列"
+
+#: src/pages/processespage.cpp:69
+msgid "Virtual Memory"
+msgstr "虛擬記憶體"
+
+#: src/pages/processespage.cpp:70
+msgid "Resident Memory"
+msgstr "常駐記憶體"
+
+#: src/pages/processespage.cpp:71
+msgid "Shared Memory"
+msgstr "共享記憶體"
+
+#: src/pages/processespage.cpp:205 src/pages/processespage.cpp:207
+#: src/pages/processespage.cpp:357
+msgid "End Process"
+msgstr "結束程序"
+
+#: src/pages/processespage.cpp:206
+msgid "The process will be asked to quit. It may lose unsaved work."
+msgstr "將要求此程序結束，未儲存的工作可能會遺失。"
+
+#: src/pages/processespage.cpp:207
+msgid "Could not end the process"
+msgstr "無法結束程序"
+
+#: src/pages/processespage.cpp:209 src/pages/processespage.cpp:211
+msgid "Kill Process"
+msgstr "強制結束程序"
+
+#: src/pages/processespage.cpp:210
+msgid "The process will stop immediately. Unsaved work may be lost."
+msgstr "此程序將立即終止，未儲存的工作可能會遺失。"
+
+#: src/pages/processespage.cpp:211
+msgid "Could not kill the process"
+msgstr "無法強制結束程序"
+
+#: src/pages/processespage.cpp:213
+msgid "Stop Process"
+msgstr "停止程序"
+
+#: src/pages/processespage.cpp:214
+msgid "Could not stop the process"
+msgstr "無法停止程序"
+
+#: src/pages/processespage.cpp:216
+msgid "Continue Process"
+msgstr "繼續執行程序"
+
+#: src/pages/processespage.cpp:217
+msgid "Could not continue the process"
+msgstr "無法繼續執行程序"
+
+#: src/pages/processespage.cpp:343
+msgid "All Processes"
+msgstr "所有程序"
+
+#: src/pages/processespage.cpp:344
+msgid "My Processes"
+msgstr "我的程序"
+
+#: src/pages/processespage.cpp:345
+msgid "Active Processes"
+msgstr "活動中的程序"
+
+#: src/pages/processespage.cpp:350
+msgid "Process tree"
+msgstr "程序樹狀檢視"
+
+#: src/pages/processespage.cpp:351
+msgid "Show each process under the one that started it"
+msgstr "將每個程序顯示在啟動它的程序下方"
+
+#: src/pages/processespage.cpp:370
+msgid "Pauses the process"
+msgstr "暫停程序的執行"
+
+#: src/pages/processespage.cpp:833
+msgid "The selected process has already exited."
+msgstr "選取的程序已退出執行。"
+
+#: src/disk.cpp:117 src/disk.cpp:141
+msgid "System drive"
+msgstr "系統磁碟"
+
+#: src/pages/processespage.cpp:963
+msgid "You do not have permission to end other users' processes. Please authenticate with polkit again and try again."
+msgstr "你沒有權限結束其他使用者的程序，請重新透過 polkit 驗證後再試一次"
+
+#: src/pages/processespage.cpp:961
+msgid "You do not have permission to forcibly end other users' processes. Please authenticate with polkit again and try again."
+msgstr "你沒有權限強制結束其他使用者的程序，請重新透過 polkit 驗證後再試一次"

@@ -1,0 +1,1007 @@
+# Hungarian translation for linuxmint
+# Copyright (c) 2026 Rosetta Contributors and Canonical Ltd 2026
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: miryulight@example.com\n"
+"POT-Creation-Date: 2026-11-29 12:04+0800\n"
+"PO-Revision-Date: 2026-11-08 17:06+0000\n"
+"Last-Translator: KAMI <kami911@gmail.com>\n"
+"Language-Team: Hungarian <hu@li.org>\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
+"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+
+#: src/proc.cpp:390 src/proc.cpp:410 src/nvml.cpp:285
+msgid "Unknown GPU"
+msgstr "Ismeretlen GPU"
+
+#: src/chunk.cpp:51
+msgid "Cache"
+msgstr "Gyorsítótár"
+
+#: src/chunk.cpp:69
+msgid "Clear Cache…"
+msgstr "Gyorsítótár törlése…"
+
+#: src/chunk.cpp:70
+msgid "Clear the cache?"
+msgstr "Törli a gyorsítótárat?"
+
+#: src/chunk.cpp:72
+msgid "%1 of temporary files will be deleted. Programs can be slower the first time they start afterwards."
+msgstr "%1 ideiglenes fájl lesz törölve. A programok az ezt követő első indításkor lassabbak lehetnek."
+
+#: src/chunk.cpp:75
+msgid "Clear Cache"
+msgstr "Gyorsítótár törlése"
+
+#: src/chunk.cpp:84
+msgid "Temp files"
+msgstr "Ideiglenes fájlok"
+
+#: src/chunk.cpp:104
+msgid "System cache"
+msgstr "Rendszer gyorsítótár"
+
+#: src/chunk.cpp:119
+msgid "Log files"
+msgstr "Naplófájlok"
+
+#: src/chunk.cpp:158
+msgid "Other"
+msgstr "Egyéb"
+
+#: src/chunk.cpp:177
+msgid "Hidden files"
+msgstr "Rejtett fájlok"
+
+#: src/chunk.cpp:199
+msgid "Personal files"
+msgstr "Személyes fájlok"
+
+#: src/chunk.cpp:245
+msgid "System Snapshots"
+msgstr "Rendszer pillanatfelvételek"
+
+#: src/chunk.cpp:266 src/graphs.cpp:103 src/pages/resourcespage.cpp:303
+#: src/pages/resourcespage.cpp:307 src/pages/resourcespage.cpp:311
+#: src/pages/appspage.cpp:66 src/pages/processespage.cpp:72
+msgid "Swap"
+msgstr "Cserehely"
+
+#: src/chunk.cpp:308
+msgid "Trash"
+msgstr "Kuka"
+
+#: src/chunk.cpp:350
+msgctxt "trash"
+msgid "Empty"
+msgstr "Üres"
+
+#: src/chunk.cpp:359
+msgid "Empty Trash…"
+msgstr "Kuka ürítése…"
+
+#: src/chunk.cpp:360
+msgid "Empty the trash?"
+msgstr "Üríti a kukát?"
+
+#: src/chunk.cpp:361
+msgid "%1 will be deleted for good."
+msgstr "%1 véglegesen törölve lesz."
+
+#: src/chunk.cpp:362
+msgid "Empty Trash"
+msgstr "Kuka ürítése"
+
+#: src/chunk.cpp:387 src/pages/flatpakview.cpp:79
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: src/chunk.cpp:403
+msgid "Steam"
+msgstr "Steam (alkalmazásbolt)"
+
+#: src/mainwindow.cpp:25 src/platform.h:25 src/platform_qt.cpp:19
+#: src/platform_kf6.cpp:22
+msgid "System Monitor"
+msgstr "Rendszerfigyelő"
+
+#: src/mainwindow.cpp:55
+msgid "Resources"
+msgstr "Erőforrások"
+
+#: src/mainwindow.cpp:66
+msgid "Apps"
+msgstr "Alkalmazások"
+
+#: src/mainwindow.cpp:71 src/pages/appspage.cpp:61
+msgid "Processes"
+msgstr "Folyamatok"
+
+#: src/mainwindow.cpp:76 src/mainwindow.cpp:187 src/pages/batterypage.cpp:79
+#: src/pages/batterypage.cpp:192
+msgid "Battery"
+msgstr "Akkumulátor"
+
+#: src/mainwindow.cpp:81
+msgid "Storage"
+msgstr "Tároló"
+
+#: src/format.cpp:22
+msgid "%1 byte"
+msgid_plural "%1 bytes"
+msgstr[0] "%1 bájt"
+msgstr[1] "%1 bájt"
+
+#: src/format.cpp:65 src/graphs.cpp:125
+msgid "%1/s"
+msgstr "%1/s"
+
+#: src/format.cpp:77
+msgid "Very High"
+msgstr "Nagyon magas"
+
+#: src/format.cpp:80
+msgid "High"
+msgstr "Magas"
+
+#: src/format.cpp:83
+msgid "Normal"
+msgstr "Normál"
+
+#: src/format.cpp:86
+msgid "Low"
+msgstr "Alacsony"
+
+#: src/format.cpp:88
+msgid "Very Low"
+msgstr "Nagyon alacsony"
+
+#: src/format.cpp:109
+msgid "Today, %1"
+msgstr "Ma, %1"
+
+#: src/format.cpp:112
+msgid "Yesterday, %1"
+msgstr "Tegnap, %1"
+
+#: src/format.cpp:120
+msgid "Running"
+msgstr "Fut"
+
+#: src/format.cpp:123
+msgid "Sleeping"
+msgstr "Alszik"
+
+#: src/format.cpp:126
+msgid "Disk Sleep"
+msgstr "Lemezalvás"
+
+#: src/format.cpp:129
+msgid "Stopped"
+msgstr "Leállítva"
+
+#: src/format.cpp:132
+msgid "Tracing Stop"
+msgstr "Nyomkövetés leállítva"
+
+#: src/format.cpp:135
+msgid "Zombie"
+msgstr "Zombi"
+
+#: src/format.cpp:138
+msgid "Dead"
+msgstr "Halott"
+
+#: src/format.cpp:141
+msgctxt "process state"
+msgid "Idle"
+msgstr "Tétlen"
+
+#: src/graphs.cpp:72 src/graphs.cpp:100 src/pages/resourcespage.cpp:275
+#: src/pages/resourcespage.cpp:276 src/pages/appspage.cpp:63
+#: src/pages/processespage.cpp:66
+msgid "CPU"
+msgstr "Processzor"
+
+#: src/graphs.cpp:75 src/graphs.cpp:101 src/nvml.cpp:352 src/nvml.cpp:356
+#: src/pages/resourcespage.cpp:282 src/pages/resourcespage.cpp:283
+#: src/pages/resourcespage.cpp:286 src/pages/appspage.cpp:71
+#: src/pages/processespage.cpp:77
+msgid "GPU"
+msgstr "GPU"
+
+#: src/graphs.cpp:77 src/pages/resourcespage.cpp:155
+msgid "Disk"
+msgstr "Lemez"
+
+#: src/graphs.cpp:102 src/pages/resourcespage.cpp:294
+#: src/pages/resourcespage.cpp:298 src/pages/appspage.cpp:65
+#: src/pages/processespage.cpp:68
+msgid "Memory"
+msgstr "Memória"
+
+#: src/graphs.cpp:108
+msgid "Received"
+msgstr "Fogadva összesen"
+
+#: src/graphs.cpp:109
+msgid "Sent"
+msgstr "Elküldve"
+
+#: src/graphs.cpp:114
+msgid "Read"
+msgstr "Reading"
+
+#: src/graphs.cpp:115
+msgid "Written"
+msgstr "Írás"
+
+#: src/graphs.cpp:121
+msgid "< 1 kB/s"
+msgstr "< 1 kB/s"
+
+#: src/graphs.cpp:259
+msgid "1 min"
+msgstr "1 perc"
+
+#: src/graphs.cpp:261
+msgid "%1 secs"
+msgstr "%1 mp"
+
+#: src/graphs.cpp:713
+msgid "%1 °C"
+msgstr "%1 °C"
+
+#: src/graphs.cpp:735
+msgid "Fan %1"
+msgstr "%1. ventilátor"
+
+#: src/graphs.cpp:805
+msgid "%1 RPM"
+msgstr "%1 ford./perc"
+
+#: src/main.cpp:21 src/platform.h:26 src/platform_kf6.cpp:24
+msgid "Monitor system resources and processes"
+msgstr "Rendszererőforrások és folyamatok figyelése"
+
+#: src/main.cpp:25
+msgid "Open this page on startup."
+msgstr "Oldal megnyitása indításkor."
+
+#: src/platform.h:27
+msgid "Version %1"
+msgstr "%1. verzió"
+
+#: src/platform.h:28
+msgid "Licensed under the GNU General Public License, version 3 or later."
+msgstr "GNU GPL 3. vagy újabb verziója alatt licencelt."
+
+#: src/platform_qt.cpp:124 src/platform_kf6.cpp:120
+msgid "About System Monitor"
+msgstr "Rendszerfigyelő"
+
+#: src/pages/storagepage.cpp:161 src/pages/flatpakview.cpp:92
+#: src/pages/steamview.cpp:118 src/pages/folderview.cpp:125
+msgid "Measure again"
+msgstr "Mérés újra"
+
+#: src/pages/storagepage.cpp:509
+msgid "used of %1"
+msgstr "használt, összesen: %1"
+
+#: src/pages/storagepage.cpp:510
+msgid "%1 free"
+msgstr "%1 szabad"
+
+#: src/pages/storagepage.cpp:513
+msgid "%1 are kept by the file system for the system and can't be used."
+msgstr "%1 a fájlrendszer által a rendszer számára van fenntartva, és nem használható."
+
+#: src/pages/storagepage.cpp:634
+msgid "Measuring…"
+msgstr "Mérés…"
+
+#: src/pages/storagepage.cpp:636
+msgid "There is nothing on this drive."
+msgstr "Ezen a meghajtón nincs semmi."
+
+#: src/pages/storagepage.cpp:695 src/pages/folderview.cpp:492
+#: src/pages/folderview.cpp:511 src/pages/appspage.cpp:886
+#: src/pages/processespage.cpp:817
+msgid "Cancel"
+msgstr "Mégse"
+
+#: src/pages/storagepage.cpp:717
+msgid "Some files could not be deleted"
+msgstr "Néhány fájl nem törölhető"
+
+#: src/pages/storagepage.cpp:718
+msgid "Cleanup"
+msgstr "Tisztítás"
+
+#: src/pages/storagepage.cpp:735
+msgid "Explore Home Folder…"
+msgstr "Saját mappa böngészése…"
+
+#: src/pages/storagepage.cpp:738
+msgid "Explore File System…"
+msgstr "Fájlrendszer böngészése…"
+
+#: src/pages/storagepage.cpp:739
+msgid "Explore Folders…"
+msgstr "Mappák böngészése…"
+
+#: src/pages/batterypage.cpp:80
+msgid "Uninterruptible Power Supply"
+msgstr "Szünetmentes tápegység"
+
+#: src/pages/batterypage.cpp:81
+msgid "Mouse"
+msgstr "Egér"
+
+#: src/pages/batterypage.cpp:82
+msgid "Keyboard"
+msgstr "Billentyűzet"
+
+#: src/pages/batterypage.cpp:83
+msgid "Game Controller"
+msgstr "Játékvezérlő"
+
+#: src/pages/batterypage.cpp:84
+msgid "Phone"
+msgstr "Telefon"
+
+#: src/pages/batterypage.cpp:85
+msgid "Tablet"
+msgstr "Táblagép"
+
+#: src/pages/batterypage.cpp:86
+msgid "Pen"
+msgstr "Toll"
+
+#: src/pages/batterypage.cpp:87
+msgid "Touchpad"
+msgstr "Érintőtábla"
+
+#: src/pages/batterypage.cpp:88
+msgid "Headset"
+msgstr "Mikrofonos fejhallgató"
+
+#: src/pages/batterypage.cpp:89
+msgid "Headphones"
+msgstr "Fejhallgató"
+
+#: src/pages/batterypage.cpp:90
+msgid "Speakers"
+msgstr "Hangszórók"
+
+#: src/pages/batterypage.cpp:91
+msgid "Media Player"
+msgstr "Médialejátszó"
+
+#: src/pages/batterypage.cpp:92
+msgid "Personal Digital Assistant"
+msgstr "Személyi digitális asszisztens"
+
+#: src/pages/batterypage.cpp:93
+msgid "Computer"
+msgstr "Számítógép"
+
+#: src/pages/batterypage.cpp:94
+msgid "Remote Control"
+msgstr "Távirányító"
+
+#: src/pages/batterypage.cpp:102 src/pages/batterypage.cpp:208
+#: src/pages/batterypage.cpp:420
+msgid "Charging"
+msgstr "Töltés"
+
+#: src/pages/batterypage.cpp:104 src/pages/batterypage.cpp:207
+#: src/pages/batterypage.cpp:419
+msgid "Discharging"
+msgstr "Kisül"
+
+#: src/pages/batterypage.cpp:106
+msgctxt "battery state"
+msgid "Empty"
+msgstr "Üres"
+
+#: src/pages/batterypage.cpp:108
+msgid "Fully charged"
+msgstr "Teljesen feltöltve"
+
+#: src/pages/batterypage.cpp:110
+msgid "Waiting to charge"
+msgstr "Várakozás töltésre"
+
+#: src/pages/batterypage.cpp:112
+msgid "Waiting to discharge"
+msgstr "Várakozás kisülésre"
+
+#: src/pages/batterypage.cpp:122
+msgid "Lithium Ion"
+msgstr "Lítiumion"
+
+#: src/pages/batterypage.cpp:124
+msgid "Lithium Polymer"
+msgstr "Lítiumpolimer"
+
+#: src/pages/batterypage.cpp:126
+msgid "Lithium Iron Phosphate"
+msgstr "Lítium-vasfoszfát"
+
+#: src/pages/batterypage.cpp:128
+msgid "Lead acid"
+msgstr "Ólmos-savas"
+
+#: src/pages/batterypage.cpp:130
+msgid "Nickel Cadmium"
+msgstr "Nikkel-kadmium"
+
+#: src/pages/batterypage.cpp:132
+msgid "Nickel metal hydride"
+msgstr "Nikkel-fém hidrid"
+
+#: src/pages/batterypage.cpp:145
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 óra"
+msgstr[1] "%1 óra"
+
+#: src/pages/batterypage.cpp:148
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 perc"
+msgstr[1] "%1 perc"
+
+#: src/pages/batterypage.cpp:163
+msgid "30 minutes"
+msgstr "30 perc"
+
+#: src/pages/batterypage.cpp:164
+msgid "3 hours"
+msgstr "3 óra"
+
+#: src/pages/batterypage.cpp:165
+msgid "8 hours"
+msgstr "8 óra"
+
+#: src/pages/batterypage.cpp:166
+msgid "1 day"
+msgstr "1 nap"
+
+#: src/pages/batterypage.cpp:167
+msgid "1 week"
+msgstr "1 hét"
+
+#: src/pages/batterypage.cpp:209 src/pages/batterypage.cpp:421
+msgctxt "battery history"
+msgid "Idle"
+msgstr "Tétlen"
+
+#: src/pages/batterypage.cpp:239
+msgid "%1 d"
+msgstr "%1 nap"
+
+#: src/pages/batterypage.cpp:244
+msgid "%1 h"
+msgstr "%1 óra"
+
+#: src/pages/batterypage.cpp:246
+msgid "%1 min"
+msgstr "1 perc"
+
+#: src/pages/batterypage.cpp:366
+msgid "Details"
+msgstr "Részletek"
+
+#: src/pages/batterypage.cpp:375
+msgid "Vendor"
+msgstr "Gyártó"
+
+#: src/pages/batterypage.cpp:376
+msgid "Model"
+msgstr "Modell"
+
+#: src/pages/batterypage.cpp:377
+msgid "Technology"
+msgstr "Technológia"
+
+#: src/pages/batterypage.cpp:378
+msgid "Energy"
+msgstr "Energia"
+
+#: src/pages/batterypage.cpp:379
+msgid "Energy when full"
+msgstr "Energia feltöltve"
+
+#: src/pages/batterypage.cpp:380
+msgid "Health"
+msgstr "Életerő"
+
+#: src/pages/batterypage.cpp:381 src/pages/batterypage.cpp:441
+msgid "Power"
+msgstr "Energiagazdálkodás"
+
+#: src/pages/batterypage.cpp:382
+msgid "Voltage"
+msgstr "Feszültség"
+
+#: src/pages/batterypage.cpp:383
+msgid "Charge cycles"
+msgstr "Töltési ciklusok"
+
+#: src/pages/batterypage.cpp:384 src/pages/resourcespage.cpp:164
+msgid "Temperature"
+msgstr "Hőmérséklet"
+
+#: src/pages/batterypage.cpp:425
+msgid "No history is available for this device yet"
+msgstr "Ehhez az eszközhöz még nem érhető el előzmény"
+
+#: src/pages/batterypage.cpp:440
+msgid "Charge"
+msgstr "Töltés"
+
+#: src/pages/batterypage.cpp:619
+msgid "%1, %2 remaining"
+msgstr "%1, %2 van hátra"
+
+#: src/pages/batterypage.cpp:621
+msgid "%1, %2 until full"
+msgstr "%1, %2 a teljes feltöltésig"
+
+#: src/pages/flatpakview.cpp:76 src/pages/folderview.cpp:99
+msgid "Back to the overview"
+msgstr "Vissza az áttekintéshez"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132 src/pages/appspage.cpp:60
+#: src/pages/processespage.cpp:58
+msgid "Name"
+msgstr "Név"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Type"
+msgstr "Típus"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Installation"
+msgstr "Telepítés"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132
+msgid "Size"
+msgstr "Méret"
+
+#: src/pages/flatpakview.cpp:267
+msgid "App"
+msgstr "Alkalmazás"
+
+#: src/pages/flatpakview.cpp:267
+msgid "Runtime"
+msgstr "Futtatókörnyezet"
+
+#: src/pages/flatpakview.cpp:270 src/pages/processespage.cpp:60
+msgid "User"
+msgstr "Felhasználó"
+
+#: src/pages/flatpakview.cpp:270
+msgid "System"
+msgstr "Rendszer"
+
+#: src/pages/flatpakview.cpp:341 src/pages/steamview.cpp:449
+#: src/pages/folderview.cpp:465
+msgid "%1 selected, %2"
+msgid_plural "%1 selected, %2"
+msgstr[0] "%1 kijelölve, %2"
+msgstr[1] "%1 kijelölve, %2"
+
+#: src/pages/flatpakview.cpp:355
+msgid "%1 app, %2"
+msgid_plural "%1 apps, %2"
+msgstr[0] "%1 alkalmazás, %2"
+msgstr[1] "%1 alkalmazás, %2"
+
+#: src/pages/resourcespage.cpp:127 src/pages/resourcespage.cpp:161
+#: src/pages/resourcespage.cpp:171
+msgid "Collecting data…"
+msgstr "Adatok gyűjtése…"
+
+#: src/pages/resourcespage.cpp:130
+msgid "Overall usage"
+msgstr "Teljes használat"
+
+#: src/pages/resourcespage.cpp:139
+msgid "CPU cores"
+msgstr "CPU-magok"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Receiving"
+msgstr "Fogadás"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Total Received"
+msgstr "Fogadva összesen"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Sending"
+msgstr "Küldés"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Total Sent"
+msgstr "Küldve összesen"
+
+#: src/pages/resourcespage.cpp:147
+msgid "Network"
+msgstr "Hálózat"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Reading"
+msgstr "Reading"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Total Read"
+msgstr "Olvasva összesen"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Writing"
+msgstr "Írás"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Total Written"
+msgstr "Írva összesen"
+
+#: src/pages/resourcespage.cpp:174
+msgid "Fan Speed"
+msgstr "Ventilátor sebessége"
+
+#: src/pages/resourcespage.cpp:269
+msgid "Offline"
+msgstr "Nem érhető el"
+
+#: src/pages/resourcespage.cpp:287
+msgid "Usage unavailable from driver"
+msgstr "A használat nem érhető el az illesztőprogramtól"
+
+#: src/pages/resourcespage.cpp:311
+msgid "Not configured"
+msgstr "Nincs beállítva"
+
+#: src/pages/resourcespage.cpp:322 src/pages/resourcespage.cpp:341
+msgid "Unavailable"
+msgstr "Nem érhető el"
+
+#: src/pages/steamview.cpp:102
+msgid "Back"
+msgstr "Vissza"
+
+#: src/pages/steamview.cpp:105
+msgid "Steam games"
+msgstr "Steam-játékok"
+
+#: src/pages/steamview.cpp:125
+msgid "Drive"
+msgstr "Meghajtó"
+
+#: src/pages/steamview.cpp:125
+msgid "Last played"
+msgstr "Utoljára játszott"
+
+#: src/pages/steamview.cpp:315
+msgid "Left over from removed games"
+msgstr "Eltávolított játékokból maradt"
+
+#: src/pages/steamview.cpp:355
+msgid "Never"
+msgstr "Soha"
+
+#: src/pages/steamview.cpp:463
+msgid "%1 game, %2"
+msgid_plural "%1 games, %2"
+msgstr[0] "%1 játék, %2"
+msgstr[1] "%1 játék, %2"
+
+#: src/pages/folderview.cpp:132
+msgid "Share"
+msgstr "Megosztás"
+
+#: src/pages/folderview.cpp:132
+msgid "Modified"
+msgstr "Módosítva"
+
+#: src/pages/folderview.cpp:173
+msgid "Show in File Manager"
+msgstr "Megjelenítés a fájlkezelőben"
+
+#: src/pages/folderview.cpp:176 src/pages/folderview.cpp:491
+#: src/pages/folderview.cpp:492 src/pages/folderview.cpp:574
+msgid "Move to Trash"
+msgstr "Áthelyezés a Kukába"
+
+#: src/pages/folderview.cpp:262
+msgid "Home"
+msgstr "Saját mappa"
+
+#: src/pages/folderview.cpp:270
+msgid "File System"
+msgstr "Fájlrendszer"
+
+#: src/pages/folderview.cpp:367
+msgid "Can't be read"
+msgstr "Nem olvasható"
+
+#: src/pages/folderview.cpp:414
+msgid "There is nothing in this folder."
+msgstr "Ebben a mappában nincs semmi."
+
+#: src/pages/folderview.cpp:417
+msgid "Folders you can't read are left out of the sizes."
+msgstr "Az olvashatatlan mappák ki vannak hagyva a méretekből."
+
+#: src/pages/folderview.cpp:471
+msgid "%1 item, %2"
+msgid_plural "%1 items, %2"
+msgstr[0] "%1 elem, %2"
+msgstr[1] "%1 elem, %2"
+
+#: src/pages/folderview.cpp:486
+msgid "Move \"%1\" to the trash?"
+msgstr "Áthelyezi a(z) „%1” elemet a kukába?"
+
+#: src/pages/folderview.cpp:487
+msgid "Move %1 item to the trash?"
+msgid_plural "Move %1 items to the trash?"
+msgstr[0] "Áthelyez %1 elemet a kukába?"
+msgstr[1] "Áthelyez %1 elemet a kukába?"
+
+#: src/pages/folderview.cpp:489
+msgid "%1 will be freed when the trash is emptied."
+msgstr "%1 szabadul fel a kuka ürítésekor."
+
+#: src/pages/folderview.cpp:494 src/disk.cpp:415
+msgid "Could not move it to the trash"
+msgstr "Nem helyezhető át a kukába"
+
+#: src/pages/folderview.cpp:505
+msgid "Permanently delete \"%1\"?"
+msgstr "Véglegesen törli a(z) „%1” elemet?"
+
+#: src/pages/folderview.cpp:506
+msgid "Permanently delete %1 item?"
+msgid_plural "Permanently delete %1 items?"
+msgstr[0] "Véglegesen töröl %1 elemet?"
+msgstr[1] "Véglegesen töröl %1 elemet?"
+
+#: src/pages/folderview.cpp:509
+msgid "%1 will be freed. This can't be undone."
+msgstr "%1 szabadul fel. Ez nem vonható vissza."
+
+#: src/pages/folderview.cpp:510 src/pages/folderview.cpp:511
+#: src/pages/folderview.cpp:575
+msgid "Delete"
+msgstr "Törlés"
+
+#: src/pages/folderview.cpp:513 src/disk.cpp:404
+msgid "Could not delete it"
+msgstr "Nem törölhető"
+
+#: src/pages/appspage.cpp:62 src/pages/processespage.cpp:63
+msgid "Started"
+msgstr "Indítva"
+
+#: src/pages/appspage.cpp:64 src/pages/processespage.cpp:67
+msgid "CPU Time"
+msgstr "Processzoridő"
+
+#: src/pages/appspage.cpp:67 src/pages/processespage.cpp:73
+msgid "Disk Read"
+msgstr "Lemezolvasás"
+
+#: src/pages/appspage.cpp:68 src/pages/processespage.cpp:74
+msgid "Disk Write"
+msgstr "Lemezírás"
+
+#: src/pages/appspage.cpp:69 src/pages/processespage.cpp:75
+msgid "Disk Read Total"
+msgstr "Összes lemezolvasás"
+
+#: src/pages/appspage.cpp:70 src/pages/processespage.cpp:76
+msgid "Disk Write Total"
+msgstr "Összes lemezírás"
+
+#: src/pages/appspage.cpp:72 src/pages/processespage.cpp:78
+msgid "Video Memory"
+msgstr "Videomemória"
+
+#: src/pages/appspage.cpp:73 src/pages/processespage.cpp:79
+msgid "Video Encoder"
+msgstr "Videokódoló"
+
+#: src/pages/appspage.cpp:74 src/pages/processespage.cpp:80
+msgid "Video Decoder"
+msgstr "Videodekódoló"
+
+#: src/pages/appspage.cpp:145 src/pages/appspage.cpp:147
+#: src/pages/appspage.cpp:470
+msgid "End Application"
+msgstr "Alkalmazás befejezése"
+
+#: src/pages/appspage.cpp:145 src/pages/processespage.cpp:205
+msgid "End \"%1\"?"
+msgstr "Befejezi a(z) „%1” alkalmazást?"
+
+#: src/pages/appspage.cpp:146
+msgid "All its processes will be asked to quit. They may lose unsaved work."
+msgstr "Minden folyamata kilépésre lesz kérve. Elveszhetnek a nem mentett munkák."
+
+#: src/pages/appspage.cpp:147
+msgid "Could not end the application"
+msgstr "Az alkalmazás nem fejezhető be"
+
+#: src/pages/appspage.cpp:149 src/pages/appspage.cpp:151
+msgid "Kill Application"
+msgstr "Alkalmazás kilövése"
+
+#: src/pages/appspage.cpp:149 src/pages/processespage.cpp:209
+msgid "Kill \"%1\"?"
+msgstr "Kilövi a(z) „%1” alkalmazást?"
+
+#: src/pages/appspage.cpp:150
+msgid "All its processes will stop immediately. Unsaved work may be lost."
+msgstr "Minden folyamata azonnal leáll. A nem mentett munka elveszhet."
+
+#: src/pages/appspage.cpp:151
+msgid "Could not kill the application"
+msgstr "Az alkalmazás nem lőhető ki"
+
+#: src/pages/appspage.cpp:153
+msgid "Stop Application"
+msgstr "Alkalmazás leállítása"
+
+#: src/pages/appspage.cpp:154
+msgid "Could not stop the application"
+msgstr "Az alkalmazás nem állítható le"
+
+#: src/pages/appspage.cpp:156
+msgid "Continue Application"
+msgstr "Alkalmazás folytatása"
+
+#: src/pages/appspage.cpp:157
+msgid "Could not continue the application"
+msgstr "Az alkalmazás nem folytatható"
+
+#: src/pages/appspage.cpp:464 src/pages/processespage.cpp:337
+msgid "Search"
+msgstr "Keresés"
+
+#: src/pages/appspage.cpp:482
+msgid "Pauses the application"
+msgstr "Szünetelteti az alkalmazást"
+
+#: src/pages/appspage.cpp:608 src/pages/processespage.cpp:527
+msgid "Use Default"
+msgstr "Alapértelmezett használata"
+
+#: src/pages/processespage.cpp:59
+msgid "PID"
+msgstr "PID"
+
+#: src/pages/processespage.cpp:61
+msgid "State"
+msgstr "Állapot"
+
+#: src/pages/processespage.cpp:62
+msgid "Priority"
+msgstr "Prioritás"
+
+#: src/pages/processespage.cpp:64
+msgid "Systemd Unit"
+msgstr "Systemd egység"
+
+#: src/pages/processespage.cpp:65
+msgid "Command Line"
+msgstr "Parancssor"
+
+#: src/pages/processespage.cpp:69
+msgid "Virtual Memory"
+msgstr "Virtuális memória"
+
+#: src/pages/processespage.cpp:70
+msgid "Resident Memory"
+msgstr "Rezidens memória"
+
+#: src/pages/processespage.cpp:71
+msgid "Shared Memory"
+msgstr "Megosztott memória"
+
+#: src/pages/processespage.cpp:205 src/pages/processespage.cpp:207
+#: src/pages/processespage.cpp:357
+msgid "End Process"
+msgstr "Folyamat befejezése"
+
+#: src/pages/processespage.cpp:206
+msgid "The process will be asked to quit. It may lose unsaved work."
+msgstr "A folyamat kilépésre lesz kérve. Elveszhet a nem mentett munka."
+
+#: src/pages/processespage.cpp:207
+msgid "Could not end the process"
+msgstr "A folyamat nem fejezhető be"
+
+#: src/pages/processespage.cpp:209 src/pages/processespage.cpp:211
+msgid "Kill Process"
+msgstr "Folyamat kilövése"
+
+#: src/pages/processespage.cpp:210
+msgid "The process will stop immediately. Unsaved work may be lost."
+msgstr "A folyamat azonnal leáll. A nem mentett munka elveszhet."
+
+#: src/pages/processespage.cpp:211
+msgid "Could not kill the process"
+msgstr "A folyamat nem lőhető ki"
+
+#: src/pages/processespage.cpp:213
+msgid "Stop Process"
+msgstr "Folyamat leállítása"
+
+#: src/pages/processespage.cpp:214
+msgid "Could not stop the process"
+msgstr "A folyamat nem állítható le"
+
+#: src/pages/processespage.cpp:216
+msgid "Continue Process"
+msgstr "Folyamat folytatása"
+
+#: src/pages/processespage.cpp:217
+msgid "Could not continue the process"
+msgstr "A folyamat nem folytatható"
+
+#: src/pages/processespage.cpp:343
+msgid "All Processes"
+msgstr "Összes folyamat"
+
+#: src/pages/processespage.cpp:344
+msgid "My Processes"
+msgstr "Saját folyamatok"
+
+#: src/pages/processespage.cpp:345
+msgid "Active Processes"
+msgstr "Aktív folyamatok"
+
+#: src/pages/processespage.cpp:350
+msgid "Process tree"
+msgstr "Folyamatfa"
+
+#: src/pages/processespage.cpp:351
+msgid "Show each process under the one that started it"
+msgstr "Minden folyamat megjelenítése az őt elindító folyamat alatt"
+
+#: src/pages/processespage.cpp:370
+msgid "Pauses the process"
+msgstr "Szünetelteti a folyamatot"
+
+#: src/pages/processespage.cpp:833
+msgid "The selected process has already exited."
+msgstr "A kijelölt folyamat már kilépett."
+
+#: src/disk.cpp:117 src/disk.cpp:141
+msgid "System drive"
+msgstr "Rendszermeghajtó"
+
+#: src/pages/processespage.cpp:963
+msgid "You do not have permission to end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Nincs jogosultsága más felhasználók folyamatainak leállításához. Hitelesítse magát újra a polkit segítségével, majd próbálja újra."
+
+#: src/pages/processespage.cpp:961
+msgid "You do not have permission to forcibly end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Nincs jogosultsága más felhasználók folyamatainak kényszerített leállításához. Hitelesítse magát újra a polkit segítségével, majd próbálja újra."

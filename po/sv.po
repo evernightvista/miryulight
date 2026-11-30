@@ -1,0 +1,1007 @@
+# Swedish translation for linuxmint
+# Copyright (c) 2026 Rosetta Contributors and Canonical Ltd 2026
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: miryulight@example.com\n"
+"POT-Creation-Date: 2026-11-29 12:04+0800\n"
+"PO-Revision-Date: 2026-10-27 11:01+0000\n"
+"Last-Translator: Jan-Olof Svensson <jan-olof.svensson@abc.se>\n"
+"Language-Team: Swedish <sv@li.org>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
+"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+
+#: src/proc.cpp:390 src/proc.cpp:410 src/nvml.cpp:285
+msgid "Unknown GPU"
+msgstr "Okänd GPU"
+
+#: src/chunk.cpp:51
+msgid "Cache"
+msgstr "Buffert"
+
+#: src/chunk.cpp:69
+msgid "Clear Cache…"
+msgstr "Töm buffertminnet…"
+
+#: src/chunk.cpp:70
+msgid "Clear the cache?"
+msgstr "Vill du tömma buffertminnet?"
+
+#: src/chunk.cpp:72
+msgid "%1 of temporary files will be deleted. Programs can be slower the first time they start afterwards."
+msgstr "%1 av de tillfälliga filerna kommer att raderas. Programmen kan gå långsammare första gången de startas efteråt."
+
+#: src/chunk.cpp:75
+msgid "Clear Cache"
+msgstr "Töm buffertminnet"
+
+#: src/chunk.cpp:84
+msgid "Temp files"
+msgstr "Temporära filer"
+
+#: src/chunk.cpp:104
+msgid "System cache"
+msgstr "Systembuffert"
+
+#: src/chunk.cpp:119
+msgid "Log files"
+msgstr "Loggfiler"
+
+#: src/chunk.cpp:158
+msgid "Other"
+msgstr "Övrigt"
+
+#: src/chunk.cpp:177
+msgid "Hidden files"
+msgstr "Dolda filer"
+
+#: src/chunk.cpp:199
+msgid "Personal files"
+msgstr "Personliga filer"
+
+#: src/chunk.cpp:245
+msgid "System Snapshots"
+msgstr "Systemavbilder"
+
+#: src/chunk.cpp:266 src/graphs.cpp:103 src/pages/resourcespage.cpp:303
+#: src/pages/resourcespage.cpp:307 src/pages/resourcespage.cpp:311
+#: src/pages/appspage.cpp:66 src/pages/processespage.cpp:72
+msgid "Swap"
+msgstr "Växling"
+
+#: src/chunk.cpp:308
+msgid "Trash"
+msgstr "Papperskorg"
+
+#: src/chunk.cpp:350
+msgctxt "trash"
+msgid "Empty"
+msgstr "Töm"
+
+#: src/chunk.cpp:359
+msgid "Empty Trash…"
+msgstr "Töm papperskorgen…"
+
+#: src/chunk.cpp:360
+msgid "Empty the trash?"
+msgstr "Vill du tömma papperskorgen?"
+
+#: src/chunk.cpp:361
+msgid "%1 will be deleted for good."
+msgstr "%1 kommer att raderas permanent."
+
+#: src/chunk.cpp:362
+msgid "Empty Trash"
+msgstr "Töm papperskorgen"
+
+#: src/chunk.cpp:387 src/pages/flatpakview.cpp:79
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: src/chunk.cpp:403
+msgid "Steam"
+msgstr "Steam"
+
+#: src/mainwindow.cpp:25 src/platform.h:25 src/platform_qt.cpp:19
+#: src/platform_kf6.cpp:22
+msgid "System Monitor"
+msgstr "Systemövervakare"
+
+#: src/mainwindow.cpp:55
+msgid "Resources"
+msgstr "Resurser"
+
+#: src/mainwindow.cpp:66
+msgid "Apps"
+msgstr "Program"
+
+#: src/mainwindow.cpp:71 src/pages/appspage.cpp:61
+msgid "Processes"
+msgstr "Processer"
+
+#: src/mainwindow.cpp:76 src/mainwindow.cpp:187 src/pages/batterypage.cpp:79
+#: src/pages/batterypage.cpp:192
+msgid "Battery"
+msgstr "Batteri"
+
+#: src/mainwindow.cpp:81
+msgid "Storage"
+msgstr "Lagring"
+
+#: src/format.cpp:22
+msgid "%1 byte"
+msgid_plural "%1 bytes"
+msgstr[0] "%1 byte"
+msgstr[1] "%1 byte"
+
+#: src/format.cpp:65 src/graphs.cpp:125
+msgid "%1/s"
+msgstr "%1/s"
+
+#: src/format.cpp:77
+msgid "Very High"
+msgstr "Mycket hög"
+
+#: src/format.cpp:80
+msgid "High"
+msgstr "Hög"
+
+#: src/format.cpp:83
+msgid "Normal"
+msgstr "Normal"
+
+#: src/format.cpp:86
+msgid "Low"
+msgstr "Låg"
+
+#: src/format.cpp:88
+msgid "Very Low"
+msgstr "Mycket låg"
+
+#: src/format.cpp:109
+msgid "Today, %1"
+msgstr "Idag, %1"
+
+#: src/format.cpp:112
+msgid "Yesterday, %1"
+msgstr "Igår, %1"
+
+#: src/format.cpp:120
+msgid "Running"
+msgstr "Pågående"
+
+#: src/format.cpp:123
+msgid "Sleeping"
+msgstr "Pausad"
+
+#: src/format.cpp:126
+msgid "Disk Sleep"
+msgstr "Viloläge för enheten"
+
+#: src/format.cpp:129
+msgid "Stopped"
+msgstr "Stoppad"
+
+#: src/format.cpp:132
+msgid "Tracing Stop"
+msgstr "Spårningsstopp"
+
+#: src/format.cpp:135
+msgid "Zombie"
+msgstr "Zombie"
+
+#: src/format.cpp:138
+msgid "Dead"
+msgstr "Död"
+
+#: src/format.cpp:141
+msgctxt "process state"
+msgid "Idle"
+msgstr "Overksam"
+
+#: src/graphs.cpp:72 src/graphs.cpp:100 src/pages/resourcespage.cpp:275
+#: src/pages/resourcespage.cpp:276 src/pages/appspage.cpp:63
+#: src/pages/processespage.cpp:66
+msgid "CPU"
+msgstr "Processor"
+
+#: src/graphs.cpp:75 src/graphs.cpp:101 src/nvml.cpp:352 src/nvml.cpp:356
+#: src/pages/resourcespage.cpp:282 src/pages/resourcespage.cpp:283
+#: src/pages/resourcespage.cpp:286 src/pages/appspage.cpp:71
+#: src/pages/processespage.cpp:77
+msgid "GPU"
+msgstr "Grafikprocessor"
+
+#: src/graphs.cpp:77 src/pages/resourcespage.cpp:155
+msgid "Disk"
+msgstr "Enhet"
+
+#: src/graphs.cpp:102 src/pages/resourcespage.cpp:294
+#: src/pages/resourcespage.cpp:298 src/pages/appspage.cpp:65
+#: src/pages/processespage.cpp:68
+msgid "Memory"
+msgstr "Minne"
+
+#: src/graphs.cpp:108
+msgid "Received"
+msgstr "Totalt mottaget"
+
+#: src/graphs.cpp:109
+msgid "Sent"
+msgstr "Skickat"
+
+#: src/graphs.cpp:114
+msgid "Read"
+msgstr "Läser"
+
+#: src/graphs.cpp:115
+msgid "Written"
+msgstr "Skriver"
+
+#: src/graphs.cpp:121
+msgid "< 1 kB/s"
+msgstr "< 1 kB/s"
+
+#: src/graphs.cpp:259
+msgid "1 min"
+msgstr "1 min"
+
+#: src/graphs.cpp:261
+msgid "%1 secs"
+msgstr "%1 sekunder"
+
+#: src/graphs.cpp:713
+msgid "%1 °C"
+msgstr "%1 °C"
+
+#: src/graphs.cpp:735
+msgid "Fan %1"
+msgstr "Fläkt %1"
+
+#: src/graphs.cpp:805
+msgid "%1 RPM"
+msgstr "%1 varv/min"
+
+#: src/main.cpp:21 src/platform.h:26 src/platform_kf6.cpp:24
+msgid "Monitor system resources and processes"
+msgstr "Övervaka systemresurser och processer"
+
+#: src/main.cpp:25
+msgid "Open this page on startup."
+msgstr "Öppna den här sidan vid start."
+
+#: src/platform.h:27
+msgid "Version %1"
+msgstr "Version %1"
+
+#: src/platform.h:28
+msgid "Licensed under the GNU General Public License, version 3 or later."
+msgstr "Licensierad under GNU GPL version 3 eller senare."
+
+#: src/platform_qt.cpp:124 src/platform_kf6.cpp:120
+msgid "About System Monitor"
+msgstr "Systemövervakare"
+
+#: src/pages/storagepage.cpp:161 src/pages/flatpakview.cpp:92
+#: src/pages/steamview.cpp:118 src/pages/folderview.cpp:125
+msgid "Measure again"
+msgstr "Mät igen"
+
+#: src/pages/storagepage.cpp:509
+msgid "used of %1"
+msgstr "används av %1"
+
+#: src/pages/storagepage.cpp:510
+msgid "%1 free"
+msgstr "%1 ledigt"
+
+#: src/pages/storagepage.cpp:513
+msgid "%1 are kept by the file system for the system and can't be used."
+msgstr "%1 har reserverats för systemet och kan inte användas."
+
+#: src/pages/storagepage.cpp:634
+msgid "Measuring…"
+msgstr "Mäter…"
+
+#: src/pages/storagepage.cpp:636
+msgid "There is nothing on this drive."
+msgstr "Det finns ingenting på den här enheten."
+
+#: src/pages/storagepage.cpp:695 src/pages/folderview.cpp:492
+#: src/pages/folderview.cpp:511 src/pages/appspage.cpp:886
+#: src/pages/processespage.cpp:817
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: src/pages/storagepage.cpp:717
+msgid "Some files could not be deleted"
+msgstr "Vissa filer kunde inte tas bort"
+
+#: src/pages/storagepage.cpp:718
+msgid "Cleanup"
+msgstr "Städning"
+
+#: src/pages/storagepage.cpp:735
+msgid "Explore Home Folder…"
+msgstr "Utforska hemmappen…"
+
+#: src/pages/storagepage.cpp:738
+msgid "Explore File System…"
+msgstr "Utforska filsystemet…"
+
+#: src/pages/storagepage.cpp:739
+msgid "Explore Folders…"
+msgstr "Utforska mappar…"
+
+#: src/pages/batterypage.cpp:80
+msgid "Uninterruptible Power Supply"
+msgstr "Avbrottsfri kraft"
+
+#: src/pages/batterypage.cpp:81
+msgid "Mouse"
+msgstr "Mus"
+
+#: src/pages/batterypage.cpp:82
+msgid "Keyboard"
+msgstr "Tangentbord"
+
+#: src/pages/batterypage.cpp:83
+msgid "Game Controller"
+msgstr "Handkontroll"
+
+#: src/pages/batterypage.cpp:84
+msgid "Phone"
+msgstr "Telefon"
+
+#: src/pages/batterypage.cpp:85
+msgid "Tablet"
+msgstr "Ritbord"
+
+#: src/pages/batterypage.cpp:86
+msgid "Pen"
+msgstr "Penna"
+
+#: src/pages/batterypage.cpp:87
+msgid "Touchpad"
+msgstr "Pekplatta"
+
+#: src/pages/batterypage.cpp:88
+msgid "Headset"
+msgstr "Hörlurar med mikrofon"
+
+#: src/pages/batterypage.cpp:89
+msgid "Headphones"
+msgstr "Hörlurar"
+
+#: src/pages/batterypage.cpp:90
+msgid "Speakers"
+msgstr "Högtalare"
+
+#: src/pages/batterypage.cpp:91
+msgid "Media Player"
+msgstr "Mediaspelare"
+
+#: src/pages/batterypage.cpp:92
+msgid "Personal Digital Assistant"
+msgstr "Personlig digital assistent"
+
+#: src/pages/batterypage.cpp:93
+msgid "Computer"
+msgstr "Dator"
+
+#: src/pages/batterypage.cpp:94
+msgid "Remote Control"
+msgstr "Fjärrkontroll"
+
+#: src/pages/batterypage.cpp:102 src/pages/batterypage.cpp:208
+#: src/pages/batterypage.cpp:420
+msgid "Charging"
+msgstr "Laddar"
+
+#: src/pages/batterypage.cpp:104 src/pages/batterypage.cpp:207
+#: src/pages/batterypage.cpp:419
+msgid "Discharging"
+msgstr "Laddar ur"
+
+#: src/pages/batterypage.cpp:106
+msgctxt "battery state"
+msgid "Empty"
+msgstr "Tomt"
+
+#: src/pages/batterypage.cpp:108
+msgid "Fully charged"
+msgstr "Fulladdat"
+
+#: src/pages/batterypage.cpp:110
+msgid "Waiting to charge"
+msgstr "Väntar på att laddas upp"
+
+#: src/pages/batterypage.cpp:112
+msgid "Waiting to discharge"
+msgstr "Väntar på att laddas ur"
+
+#: src/pages/batterypage.cpp:122
+msgid "Lithium Ion"
+msgstr "Litium-jon"
+
+#: src/pages/batterypage.cpp:124
+msgid "Lithium Polymer"
+msgstr "Litium-polymer"
+
+#: src/pages/batterypage.cpp:126
+msgid "Lithium Iron Phosphate"
+msgstr "Litium-järnfosfat"
+
+#: src/pages/batterypage.cpp:128
+msgid "Lead acid"
+msgstr "Blybatteri"
+
+#: src/pages/batterypage.cpp:130
+msgid "Nickel Cadmium"
+msgstr "Nickel-kadmium"
+
+#: src/pages/batterypage.cpp:132
+msgid "Nickel metal hydride"
+msgstr "Nickel-metallhydrid"
+
+#: src/pages/batterypage.cpp:145
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 timme"
+msgstr[1] "%1 timmar"
+
+#: src/pages/batterypage.cpp:148
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 minut"
+msgstr[1] "%1 minuter"
+
+#: src/pages/batterypage.cpp:163
+msgid "30 minutes"
+msgstr "30 minuter"
+
+#: src/pages/batterypage.cpp:164
+msgid "3 hours"
+msgstr "3 timmar"
+
+#: src/pages/batterypage.cpp:165
+msgid "8 hours"
+msgstr "8 timmar"
+
+#: src/pages/batterypage.cpp:166
+msgid "1 day"
+msgstr "1 dygn"
+
+#: src/pages/batterypage.cpp:167
+msgid "1 week"
+msgstr "1 vecka"
+
+#: src/pages/batterypage.cpp:209 src/pages/batterypage.cpp:421
+msgctxt "battery history"
+msgid "Idle"
+msgstr "Inaktivt"
+
+#: src/pages/batterypage.cpp:239
+msgid "%1 d"
+msgstr "%1 d"
+
+#: src/pages/batterypage.cpp:244
+msgid "%1 h"
+msgstr "%1 h"
+
+#: src/pages/batterypage.cpp:246
+msgid "%1 min"
+msgstr "1 min"
+
+#: src/pages/batterypage.cpp:366
+msgid "Details"
+msgstr "Detaljer"
+
+#: src/pages/batterypage.cpp:375
+msgid "Vendor"
+msgstr "Leverantör"
+
+#: src/pages/batterypage.cpp:376
+msgid "Model"
+msgstr "Modell"
+
+#: src/pages/batterypage.cpp:377
+msgid "Technology"
+msgstr "Teknologi"
+
+#: src/pages/batterypage.cpp:378
+msgid "Energy"
+msgstr "Energi"
+
+#: src/pages/batterypage.cpp:379
+msgid "Energy when full"
+msgstr "Energi, fulladdat"
+
+#: src/pages/batterypage.cpp:380
+msgid "Health"
+msgstr "Hälsa"
+
+#: src/pages/batterypage.cpp:381 src/pages/batterypage.cpp:441
+msgid "Power"
+msgstr "Ström"
+
+#: src/pages/batterypage.cpp:382
+msgid "Voltage"
+msgstr "Spänning"
+
+#: src/pages/batterypage.cpp:383
+msgid "Charge cycles"
+msgstr "Laddningscykler"
+
+#: src/pages/batterypage.cpp:384 src/pages/resourcespage.cpp:164
+msgid "Temperature"
+msgstr "Temperatur"
+
+#: src/pages/batterypage.cpp:425
+msgid "No history is available for this device yet"
+msgstr "Det finns ännu ingen historik för den här enheten"
+
+#: src/pages/batterypage.cpp:440
+msgid "Charge"
+msgstr "Laddning"
+
+#: src/pages/batterypage.cpp:619
+msgid "%1, %2 remaining"
+msgstr "%1, %2 återstår"
+
+#: src/pages/batterypage.cpp:621
+msgid "%1, %2 until full"
+msgstr "%1, %2 tills fulladdat"
+
+#: src/pages/flatpakview.cpp:76 src/pages/folderview.cpp:99
+msgid "Back to the overview"
+msgstr "Tillbaka till översikten"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132 src/pages/appspage.cpp:60
+#: src/pages/processespage.cpp:58
+msgid "Name"
+msgstr "Namn"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Type"
+msgstr "Typ"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Installation"
+msgstr "Installation"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132
+msgid "Size"
+msgstr "Storlek"
+
+#: src/pages/flatpakview.cpp:267
+msgid "App"
+msgstr "Program"
+
+#: src/pages/flatpakview.cpp:267
+msgid "Runtime"
+msgstr "Körtid"
+
+#: src/pages/flatpakview.cpp:270 src/pages/processespage.cpp:60
+msgid "User"
+msgstr "Användare"
+
+#: src/pages/flatpakview.cpp:270
+msgid "System"
+msgstr "System"
+
+#: src/pages/flatpakview.cpp:341 src/pages/steamview.cpp:449
+#: src/pages/folderview.cpp:465
+msgid "%1 selected, %2"
+msgid_plural "%1 selected, %2"
+msgstr[0] "%1 vald, %2"
+msgstr[1] "%1 valda, %2"
+
+#: src/pages/flatpakview.cpp:355
+msgid "%1 app, %2"
+msgid_plural "%1 apps, %2"
+msgstr[0] "%1 app, %2"
+msgstr[1] "%1 appar, %2"
+
+#: src/pages/resourcespage.cpp:127 src/pages/resourcespage.cpp:161
+#: src/pages/resourcespage.cpp:171
+msgid "Collecting data…"
+msgstr "Samlar in data…"
+
+#: src/pages/resourcespage.cpp:130
+msgid "Overall usage"
+msgstr "Total användning"
+
+#: src/pages/resourcespage.cpp:139
+msgid "CPU cores"
+msgstr "CPU-kärnor"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Receiving"
+msgstr "Tar emot"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Total Received"
+msgstr "Totalt mottaget"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Sending"
+msgstr "Skickar"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Total Sent"
+msgstr "Totalt skickat"
+
+#: src/pages/resourcespage.cpp:147
+msgid "Network"
+msgstr "Nätverk"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Reading"
+msgstr "Läser"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Total Read"
+msgstr "Totalt läst"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Writing"
+msgstr "Skriver"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Total Written"
+msgstr "Totalt skrivet"
+
+#: src/pages/resourcespage.cpp:174
+msgid "Fan Speed"
+msgstr "Fläkthastighet"
+
+#: src/pages/resourcespage.cpp:269
+msgid "Offline"
+msgstr "Ej ansluten"
+
+#: src/pages/resourcespage.cpp:287
+msgid "Usage unavailable from driver"
+msgstr "Funktionen är inte tillgänglig via drivrutinen"
+
+#: src/pages/resourcespage.cpp:311
+msgid "Not configured"
+msgstr "Inte konfigurerad"
+
+#: src/pages/resourcespage.cpp:322 src/pages/resourcespage.cpp:341
+msgid "Unavailable"
+msgstr "Inte tillgänglig"
+
+#: src/pages/steamview.cpp:102
+msgid "Back"
+msgstr "Tillbaka"
+
+#: src/pages/steamview.cpp:105
+msgid "Steam games"
+msgstr "Steam-spel"
+
+#: src/pages/steamview.cpp:125
+msgid "Drive"
+msgstr "Enhet"
+
+#: src/pages/steamview.cpp:125
+msgid "Last played"
+msgstr "Senast spelade"
+
+#: src/pages/steamview.cpp:315
+msgid "Left over from removed games"
+msgstr "Rester från borttagna spel"
+
+#: src/pages/steamview.cpp:355
+msgid "Never"
+msgstr "Aldrig"
+
+#: src/pages/steamview.cpp:463
+msgid "%1 game, %2"
+msgid_plural "%1 games, %2"
+msgstr[0] "%1 spel, %2"
+msgstr[1] "%1 spel, %2"
+
+#: src/pages/folderview.cpp:132
+msgid "Share"
+msgstr "Dela ut"
+
+#: src/pages/folderview.cpp:132
+msgid "Modified"
+msgstr "Ändrad"
+
+#: src/pages/folderview.cpp:173
+msgid "Show in File Manager"
+msgstr "Visa i filhanteraren"
+
+#: src/pages/folderview.cpp:176 src/pages/folderview.cpp:491
+#: src/pages/folderview.cpp:492 src/pages/folderview.cpp:574
+msgid "Move to Trash"
+msgstr "Flytta till papperskorgen"
+
+#: src/pages/folderview.cpp:262
+msgid "Home"
+msgstr "Hem"
+
+#: src/pages/folderview.cpp:270
+msgid "File System"
+msgstr "Filsystem"
+
+#: src/pages/folderview.cpp:367
+msgid "Can't be read"
+msgstr "Kan inte läsas"
+
+#: src/pages/folderview.cpp:414
+msgid "There is nothing in this folder."
+msgstr "Det finns ingenting i den här mappen."
+
+#: src/pages/folderview.cpp:417
+msgid "Folders you can't read are left out of the sizes."
+msgstr "Mappar som du inte kan läsa räknas inte med i storleksuppgifterna."
+
+#: src/pages/folderview.cpp:471
+msgid "%1 item, %2"
+msgid_plural "%1 items, %2"
+msgstr[0] "%1 objekt, %2"
+msgstr[1] "%1 objekt, %2"
+
+#: src/pages/folderview.cpp:486
+msgid "Move \"%1\" to the trash?"
+msgstr "Flytta ”%1” till papperskorgen?"
+
+#: src/pages/folderview.cpp:487
+msgid "Move %1 item to the trash?"
+msgid_plural "Move %1 items to the trash?"
+msgstr[0] "Flytta %1 objekt till papperskorgen?"
+msgstr[1] "Flytta %1 objekt till papperskorgen?"
+
+#: src/pages/folderview.cpp:489
+msgid "%1 will be freed when the trash is emptied."
+msgstr "%1 kommer att frigöras när papperskorgen töms."
+
+#: src/pages/folderview.cpp:494 src/disk.cpp:415
+msgid "Could not move it to the trash"
+msgstr "Kunde inte flytta det till papperskorgen"
+
+#: src/pages/folderview.cpp:505
+msgid "Permanently delete \"%1\"?"
+msgstr "Ta bort ”%1” permanent?"
+
+#: src/pages/folderview.cpp:506
+msgid "Permanently delete %1 item?"
+msgid_plural "Permanently delete %1 items?"
+msgstr[0] "Vill du ta bort %1 objekt permanent?"
+msgstr[1] "Vill du ta bort %1 objekt permanent?"
+
+#: src/pages/folderview.cpp:509
+msgid "%1 will be freed. This can't be undone."
+msgstr "%1 kommer att frigöras. Detta går inte att ångra."
+
+#: src/pages/folderview.cpp:510 src/pages/folderview.cpp:511
+#: src/pages/folderview.cpp:575
+msgid "Delete"
+msgstr "Ta bort"
+
+#: src/pages/folderview.cpp:513 src/disk.cpp:404
+msgid "Could not delete it"
+msgstr "Borttagningen misslyckades"
+
+#: src/pages/appspage.cpp:62 src/pages/processespage.cpp:63
+msgid "Started"
+msgstr "Startad"
+
+#: src/pages/appspage.cpp:64 src/pages/processespage.cpp:67
+msgid "CPU Time"
+msgstr "Processortid"
+
+#: src/pages/appspage.cpp:67 src/pages/processespage.cpp:73
+msgid "Disk Read"
+msgstr "Läsning från lagringsenhet"
+
+#: src/pages/appspage.cpp:68 src/pages/processespage.cpp:74
+msgid "Disk Write"
+msgstr "Skrivning till lagringsenhet"
+
+#: src/pages/appspage.cpp:69 src/pages/processespage.cpp:75
+msgid "Disk Read Total"
+msgstr "Läst från lagringsenhet, totalt"
+
+#: src/pages/appspage.cpp:70 src/pages/processespage.cpp:76
+msgid "Disk Write Total"
+msgstr "Skrivet till lagringsenhet, totalt"
+
+#: src/pages/appspage.cpp:72 src/pages/processespage.cpp:78
+msgid "Video Memory"
+msgstr "Videominne"
+
+#: src/pages/appspage.cpp:73 src/pages/processespage.cpp:79
+msgid "Video Encoder"
+msgstr "Videokodare"
+
+#: src/pages/appspage.cpp:74 src/pages/processespage.cpp:80
+msgid "Video Decoder"
+msgstr "Videoavkodare"
+
+#: src/pages/appspage.cpp:145 src/pages/appspage.cpp:147
+#: src/pages/appspage.cpp:470
+msgid "End Application"
+msgstr "Avsluta programmet"
+
+#: src/pages/appspage.cpp:145 src/pages/processespage.cpp:205
+msgid "End \"%1\"?"
+msgstr "Avsluta ”%1”?"
+
+#: src/pages/appspage.cpp:146
+msgid "All its processes will be asked to quit. They may lose unsaved work."
+msgstr "Alla processer kommer att avslutas. Osparat arbete kan gå förlorat."
+
+#: src/pages/appspage.cpp:147
+msgid "Could not end the application"
+msgstr "Det gick inte att avsluta programmet"
+
+#: src/pages/appspage.cpp:149 src/pages/appspage.cpp:151
+msgid "Kill Application"
+msgstr "Tvinga fram programslut"
+
+#: src/pages/appspage.cpp:149 src/pages/processespage.cpp:209
+msgid "Kill \"%1\"?"
+msgstr "Ta bort ”%1”?"
+
+#: src/pages/appspage.cpp:150
+msgid "All its processes will stop immediately. Unsaved work may be lost."
+msgstr "Alla processer kommer att avbrytas omedelbart. Osparat arbete kan gå förlorat."
+
+#: src/pages/appspage.cpp:151
+msgid "Could not kill the application"
+msgstr "Det gick inte att avsluta programmet"
+
+#: src/pages/appspage.cpp:153
+msgid "Stop Application"
+msgstr "Stoppa programmet"
+
+#: src/pages/appspage.cpp:154
+msgid "Could not stop the application"
+msgstr "Kunde inte stoppa programmet"
+
+#: src/pages/appspage.cpp:156
+msgid "Continue Application"
+msgstr "Fortsätt köra programmet"
+
+#: src/pages/appspage.cpp:157
+msgid "Could not continue the application"
+msgstr "Programmet kunde inte fortsätta"
+
+#: src/pages/appspage.cpp:464 src/pages/processespage.cpp:337
+msgid "Search"
+msgstr "Sök"
+
+#: src/pages/appspage.cpp:482
+msgid "Pauses the application"
+msgstr "Pausa programmet"
+
+#: src/pages/appspage.cpp:608 src/pages/processespage.cpp:527
+msgid "Use Default"
+msgstr "Använd förval"
+
+#: src/pages/processespage.cpp:59
+msgid "PID"
+msgstr "PID"
+
+#: src/pages/processespage.cpp:61
+msgid "State"
+msgstr "Tillstånd"
+
+#: src/pages/processespage.cpp:62
+msgid "Priority"
+msgstr "Prioritet"
+
+#: src/pages/processespage.cpp:64
+msgid "Systemd Unit"
+msgstr "Systemd-enhet"
+
+#: src/pages/processespage.cpp:65
+msgid "Command Line"
+msgstr "Kommandorad"
+
+#: src/pages/processespage.cpp:69
+msgid "Virtual Memory"
+msgstr "Virtuellt minne"
+
+#: src/pages/processespage.cpp:70
+msgid "Resident Memory"
+msgstr "Beständigt minne"
+
+#: src/pages/processespage.cpp:71
+msgid "Shared Memory"
+msgstr "Delat minne"
+
+#: src/pages/processespage.cpp:205 src/pages/processespage.cpp:207
+#: src/pages/processespage.cpp:357
+msgid "End Process"
+msgstr "Avsluta process"
+
+#: src/pages/processespage.cpp:206
+msgid "The process will be asked to quit. It may lose unsaved work."
+msgstr "Processen kommer att avslutas. Arbete som inte sparats kan gå förlorat."
+
+#: src/pages/processespage.cpp:207
+msgid "Could not end the process"
+msgstr "Kunde inte avsluta processen"
+
+#: src/pages/processespage.cpp:209 src/pages/processespage.cpp:211
+msgid "Kill Process"
+msgstr "Tvinga fram avslut"
+
+#: src/pages/processespage.cpp:210
+msgid "The process will stop immediately. Unsaved work may be lost."
+msgstr "Processen avbryts omedelbart. Ej sparat arbete kan gå förlorat."
+
+#: src/pages/processespage.cpp:211
+msgid "Could not kill the process"
+msgstr "Kunde inte avbryta processen"
+
+#: src/pages/processespage.cpp:213
+msgid "Stop Process"
+msgstr "Stoppa processen"
+
+#: src/pages/processespage.cpp:214
+msgid "Could not stop the process"
+msgstr "Kunde inte stoppa processen"
+
+#: src/pages/processespage.cpp:216
+msgid "Continue Process"
+msgstr "Fortsätt processen"
+
+#: src/pages/processespage.cpp:217
+msgid "Could not continue the process"
+msgstr "Kunde inte fortsätta processen"
+
+#: src/pages/processespage.cpp:343
+msgid "All Processes"
+msgstr "Alla processer"
+
+#: src/pages/processespage.cpp:344
+msgid "My Processes"
+msgstr "Mina processer"
+
+#: src/pages/processespage.cpp:345
+msgid "Active Processes"
+msgstr "Aktiva processer"
+
+#: src/pages/processespage.cpp:350
+msgid "Process tree"
+msgstr "Processträd"
+
+#: src/pages/processespage.cpp:351
+msgid "Show each process under the one that started it"
+msgstr "Visa varje process under den som startade den"
+
+#: src/pages/processespage.cpp:370
+msgid "Pauses the process"
+msgstr "Pausar processen"
+
+#: src/pages/processespage.cpp:833
+msgid "The selected process has already exited."
+msgstr "Den valda processen har redan avslutats."
+
+#: src/disk.cpp:117 src/disk.cpp:141
+msgid "System drive"
+msgstr "Systemenhet"
+
+#: src/pages/processespage.cpp:963
+msgid "You do not have permission to end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Du har inte behörighet att avsluta andra användares processer. Autentisera igen med polkit och försök igen."
+
+#: src/pages/processespage.cpp:961
+msgid "You do not have permission to forcibly end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Du har inte behörighet att tvångsavsluta andra användares processer. Autentisera igen med polkit och försök igen."

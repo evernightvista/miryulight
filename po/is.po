@@ -1,0 +1,1008 @@
+# Icelandic translation for linuxmint
+# Copyright (c) 2026 Rosetta Contributors and Canonical Ltd 2026
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+# SPDX-FileCopyrightText: 2026 Sveinn í Felli <sv1@fellsnet.is>
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: miryulight@example.com\n"
+"POT-Creation-Date: 2026-11-29 12:04+0800\n"
+"PO-Revision-Date: 2026-11-21 13:09+0000\n"
+"Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
+"Language-Team: Icelandic\n"
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
+"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+
+#: src/proc.cpp:390 src/proc.cpp:410 src/nvml.cpp:285
+msgid "Unknown GPU"
+msgstr "Óþekktur GPU-skjákortsörgjörvi"
+
+#: src/chunk.cpp:51
+msgid "Cache"
+msgstr "Skyndiminni"
+
+#: src/chunk.cpp:69
+msgid "Clear Cache…"
+msgstr "Hreinsa skyndiminni…"
+
+#: src/chunk.cpp:70
+msgid "Clear the cache?"
+msgstr "Hreinsa skyndiminnið?"
+
+#: src/chunk.cpp:72
+msgid "%1 of temporary files will be deleted. Programs can be slower the first time they start afterwards."
+msgstr "%1 af bráðabirgðaskrám verður eytt. Forrit gætu verið hægvirkari fyrst eftir að þau eru ræst aftur."
+
+#: src/chunk.cpp:75
+msgid "Clear Cache"
+msgstr "Hreinsa skyndiminni"
+
+#: src/chunk.cpp:84
+msgid "Temp files"
+msgstr "Bráðabirgðaskrár"
+
+#: src/chunk.cpp:104
+msgid "System cache"
+msgstr "Skyndiminni kerfis"
+
+#: src/chunk.cpp:119
+msgid "Log files"
+msgstr "Atvikaskrár"
+
+#: src/chunk.cpp:158
+msgid "Other"
+msgstr "Annað"
+
+#: src/chunk.cpp:177
+msgid "Hidden files"
+msgstr "Faldar skrár"
+
+#: src/chunk.cpp:199
+msgid "Personal files"
+msgstr "Einkaskrár"
+
+#: src/chunk.cpp:245
+msgid "System Snapshots"
+msgstr "Skyndiafrit kerfis"
+
+#: src/chunk.cpp:266 src/graphs.cpp:103 src/pages/resourcespage.cpp:303
+#: src/pages/resourcespage.cpp:307 src/pages/resourcespage.cpp:311
+#: src/pages/appspage.cpp:66 src/pages/processespage.cpp:72
+msgid "Swap"
+msgstr "Diskminni"
+
+#: src/chunk.cpp:308
+msgid "Trash"
+msgstr "Rusl"
+
+#: src/chunk.cpp:350
+msgctxt "trash"
+msgid "Empty"
+msgstr "Tómt"
+
+#: src/chunk.cpp:359
+msgid "Empty Trash…"
+msgstr "Tæma rusl…"
+
+#: src/chunk.cpp:360
+msgid "Empty the trash?"
+msgstr "Tæma ruslið?"
+
+#: src/chunk.cpp:361
+msgid "%1 will be deleted for good."
+msgstr "%1 verður eytt endanlega."
+
+#: src/chunk.cpp:362
+msgid "Empty Trash"
+msgstr "Tæma ruslið"
+
+#: src/chunk.cpp:387 src/pages/flatpakview.cpp:79
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: src/chunk.cpp:403
+msgid "Steam"
+msgstr "Steam"
+
+#: src/mainwindow.cpp:25 src/platform.h:25 src/platform_qt.cpp:19
+#: src/platform_kf6.cpp:22
+msgid "System Monitor"
+msgstr "Kerfiseftirlit"
+
+#: src/mainwindow.cpp:55
+msgid "Resources"
+msgstr "Tilföng"
+
+#: src/mainwindow.cpp:66
+msgid "Apps"
+msgstr "Forrit"
+
+#: src/mainwindow.cpp:71 src/pages/appspage.cpp:61
+msgid "Processes"
+msgstr "Ferli"
+
+#: src/mainwindow.cpp:76 src/mainwindow.cpp:187 src/pages/batterypage.cpp:79
+#: src/pages/batterypage.cpp:192
+msgid "Battery"
+msgstr "Rafhlaða"
+
+#: src/mainwindow.cpp:81
+msgid "Storage"
+msgstr "Geymslurými"
+
+#: src/format.cpp:22
+msgid "%1 byte"
+msgid_plural "%1 bytes"
+msgstr[0] "%1 bæti"
+msgstr[1] "%1 bæti"
+
+#: src/format.cpp:65 src/graphs.cpp:125
+msgid "%1/s"
+msgstr "%1/s"
+
+#: src/format.cpp:77
+msgid "Very High"
+msgstr "Mjög mikill"
+
+#: src/format.cpp:80
+msgid "High"
+msgstr "Mikill"
+
+#: src/format.cpp:83
+msgid "Normal"
+msgstr "Venjulegur"
+
+#: src/format.cpp:86
+msgid "Low"
+msgstr "Lítill"
+
+#: src/format.cpp:88
+msgid "Very Low"
+msgstr "Mjög lítill"
+
+#: src/format.cpp:109
+msgid "Today, %1"
+msgstr "í dag, %1"
+
+#: src/format.cpp:112
+msgid "Yesterday, %1"
+msgstr "Í gær, %1"
+
+#: src/format.cpp:120
+msgid "Running"
+msgstr "Keyrandi"
+
+#: src/format.cpp:123
+msgid "Sleeping"
+msgstr "Sofandi"
+
+#: src/format.cpp:126
+msgid "Disk Sleep"
+msgstr "Svæfing disks"
+
+#: src/format.cpp:129
+msgid "Stopped"
+msgstr "Stöðvað"
+
+#: src/format.cpp:132
+msgid "Tracing Stop"
+msgstr "Stöðvun rakningar"
+
+#: src/format.cpp:135
+msgid "Zombie"
+msgstr "Uppvakningur"
+
+#: src/format.cpp:138
+msgid "Dead"
+msgstr "Dauður"
+
+#: src/format.cpp:141
+msgctxt "process state"
+msgid "Idle"
+msgstr "Aðgerðalaus"
+
+#: src/graphs.cpp:72 src/graphs.cpp:100 src/pages/resourcespage.cpp:275
+#: src/pages/resourcespage.cpp:276 src/pages/appspage.cpp:63
+#: src/pages/processespage.cpp:66
+msgid "CPU"
+msgstr "CPU"
+
+#: src/graphs.cpp:75 src/graphs.cpp:101 src/nvml.cpp:352 src/nvml.cpp:356
+#: src/pages/resourcespage.cpp:282 src/pages/resourcespage.cpp:283
+#: src/pages/resourcespage.cpp:286 src/pages/appspage.cpp:71
+#: src/pages/processespage.cpp:77
+msgid "GPU"
+msgstr "GPU"
+
+#: src/graphs.cpp:77 src/pages/resourcespage.cpp:155
+msgid "Disk"
+msgstr "Diskur"
+
+#: src/graphs.cpp:102 src/pages/resourcespage.cpp:294
+#: src/pages/resourcespage.cpp:298 src/pages/appspage.cpp:65
+#: src/pages/processespage.cpp:68
+msgid "Memory"
+msgstr "Minni"
+
+#: src/graphs.cpp:108
+msgid "Received"
+msgstr "Móttekið alls"
+
+#: src/graphs.cpp:109
+msgid "Sent"
+msgstr "Sent"
+
+#: src/graphs.cpp:114
+msgid "Read"
+msgstr "Lestur"
+
+#: src/graphs.cpp:115
+msgid "Written"
+msgstr "Skrifun"
+
+#: src/graphs.cpp:121
+msgid "< 1 kB/s"
+msgstr "< 1 kB/s"
+
+#: src/graphs.cpp:259
+msgid "1 min"
+msgstr "1 mín"
+
+#: src/graphs.cpp:261
+msgid "%1 secs"
+msgstr "%1 sek"
+
+#: src/graphs.cpp:713
+msgid "%1 °C"
+msgstr "%1 °C"
+
+#: src/graphs.cpp:735
+msgid "Fan %1"
+msgstr "Vifta %1"
+
+#: src/graphs.cpp:805
+msgid "%1 RPM"
+msgstr "%1 RPM"
+
+#: src/main.cpp:21 src/platform.h:26 src/platform_kf6.cpp:24
+msgid "Monitor system resources and processes"
+msgstr "Fylgstu með kerfistilföngum og ferlum"
+
+#: src/main.cpp:25
+msgid "Open this page on startup."
+msgstr "Opna þessa síðu við ræsingu."
+
+#: src/platform.h:27
+msgid "Version %1"
+msgstr "Útgáfa %1"
+
+#: src/platform.h:28
+msgid "Licensed under the GNU General Public License, version 3 or later."
+msgstr "Leyfisbundin undir GNU GPL útgáfu 3 eða síðari."
+
+#: src/platform_qt.cpp:124 src/platform_kf6.cpp:120
+msgid "About System Monitor"
+msgstr "Kerfiseftirlit"
+
+#: src/pages/storagepage.cpp:161 src/pages/flatpakview.cpp:92
+#: src/pages/steamview.cpp:118 src/pages/folderview.cpp:125
+msgid "Measure again"
+msgstr "Mæla aftur"
+
+#: src/pages/storagepage.cpp:509
+msgid "used of %1"
+msgstr "notað af %1"
+
+#: src/pages/storagepage.cpp:510
+msgid "%1 free"
+msgstr "%1 laust"
+
+#: src/pages/storagepage.cpp:513
+msgid "%1 are kept by the file system for the system and can't be used."
+msgstr "%1 er haldið eftir fyrir kerfið af skráakerfinu og er ekki hægt að nota."
+
+#: src/pages/storagepage.cpp:634
+msgid "Measuring…"
+msgstr "Mæli…"
+
+#: src/pages/storagepage.cpp:636
+msgid "There is nothing on this drive."
+msgstr "Það er ekkert á þessu drifi."
+
+#: src/pages/storagepage.cpp:695 src/pages/folderview.cpp:492
+#: src/pages/folderview.cpp:511 src/pages/appspage.cpp:886
+#: src/pages/processespage.cpp:817
+msgid "Cancel"
+msgstr "Hætta við"
+
+#: src/pages/storagepage.cpp:717
+msgid "Some files could not be deleted"
+msgstr "Ekki var hægt að eyða sumum skrám"
+
+#: src/pages/storagepage.cpp:718
+msgid "Cleanup"
+msgstr "Hreinsun"
+
+#: src/pages/storagepage.cpp:735
+msgid "Explore Home Folder…"
+msgstr "Skoða heimamöppu…"
+
+#: src/pages/storagepage.cpp:738
+msgid "Explore File System…"
+msgstr "Skoða skráakerfi…"
+
+#: src/pages/storagepage.cpp:739
+msgid "Explore Folders…"
+msgstr "Skoða möppur…"
+
+#: src/pages/batterypage.cpp:80
+msgid "Uninterruptible Power Supply"
+msgstr "UPS-varaaflgjafi"
+
+#: src/pages/batterypage.cpp:81
+msgid "Mouse"
+msgstr "Mús"
+
+#: src/pages/batterypage.cpp:82
+msgid "Keyboard"
+msgstr "Lyklaborð"
+
+#: src/pages/batterypage.cpp:83
+msgid "Game Controller"
+msgstr "Leikjastýring"
+
+#: src/pages/batterypage.cpp:84
+msgid "Phone"
+msgstr "Sími"
+
+#: src/pages/batterypage.cpp:85
+msgid "Tablet"
+msgstr "Teiknitafla"
+
+#: src/pages/batterypage.cpp:86
+msgid "Pen"
+msgstr "Penni"
+
+#: src/pages/batterypage.cpp:87
+msgid "Touchpad"
+msgstr "Snertiplatti"
+
+#: src/pages/batterypage.cpp:88
+msgid "Headset"
+msgstr "Höfuðtól"
+
+#: src/pages/batterypage.cpp:89
+msgid "Headphones"
+msgstr "Heyrnartól"
+
+#: src/pages/batterypage.cpp:90
+msgid "Speakers"
+msgstr "Hátalarar"
+
+#: src/pages/batterypage.cpp:91
+msgid "Media Player"
+msgstr "Margmiðlunarspilari"
+
+#: src/pages/batterypage.cpp:92
+msgid "Personal Digital Assistant"
+msgstr "PDA-lófatölva"
+
+#: src/pages/batterypage.cpp:93
+msgid "Computer"
+msgstr "Tölva"
+
+#: src/pages/batterypage.cpp:94
+msgid "Remote Control"
+msgstr "Fjarstýring"
+
+#: src/pages/batterypage.cpp:102 src/pages/batterypage.cpp:208
+#: src/pages/batterypage.cpp:420
+msgid "Charging"
+msgstr "Hleður"
+
+#: src/pages/batterypage.cpp:104 src/pages/batterypage.cpp:207
+#: src/pages/batterypage.cpp:419
+msgid "Discharging"
+msgstr "Afhleðst"
+
+#: src/pages/batterypage.cpp:106
+msgctxt "battery state"
+msgid "Empty"
+msgstr "Tóm"
+
+#: src/pages/batterypage.cpp:108
+msgid "Fully charged"
+msgstr "Fullhlaðin"
+
+#: src/pages/batterypage.cpp:110
+msgid "Waiting to charge"
+msgstr "Bíður eftir hleðslu"
+
+#: src/pages/batterypage.cpp:112
+msgid "Waiting to discharge"
+msgstr "Bíður eftir afhleðslu"
+
+#: src/pages/batterypage.cpp:122
+msgid "Lithium Ion"
+msgstr "Liþíun-jóna"
+
+#: src/pages/batterypage.cpp:124
+msgid "Lithium Polymer"
+msgstr "Liþíum-pólýmer"
+
+#: src/pages/batterypage.cpp:126
+msgid "Lithium Iron Phosphate"
+msgstr "Liþíum-járnfosfat"
+
+#: src/pages/batterypage.cpp:128
+msgid "Lead acid"
+msgstr "Blýsýru"
+
+#: src/pages/batterypage.cpp:130
+msgid "Nickel Cadmium"
+msgstr "Nikkel-kadmíum"
+
+#: src/pages/batterypage.cpp:132
+msgid "Nickel metal hydride"
+msgstr "Nikkel-málmhýdríð"
+
+#: src/pages/batterypage.cpp:145
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "%1 klst."
+msgstr[1] "%1 klst."
+
+#: src/pages/batterypage.cpp:148
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 mínúta"
+msgstr[1] "%1 mínútur"
+
+#: src/pages/batterypage.cpp:163
+msgid "30 minutes"
+msgstr "30 mínútur"
+
+#: src/pages/batterypage.cpp:164
+msgid "3 hours"
+msgstr "3 klukkustundir"
+
+#: src/pages/batterypage.cpp:165
+msgid "8 hours"
+msgstr "8 klukkustundir"
+
+#: src/pages/batterypage.cpp:166
+msgid "1 day"
+msgstr "1 dagur"
+
+#: src/pages/batterypage.cpp:167
+msgid "1 week"
+msgstr "1 vika"
+
+#: src/pages/batterypage.cpp:209 src/pages/batterypage.cpp:421
+msgctxt "battery history"
+msgid "Idle"
+msgstr "Aðgerðalaus"
+
+#: src/pages/batterypage.cpp:239
+msgid "%1 d"
+msgstr "%1 d"
+
+#: src/pages/batterypage.cpp:244
+msgid "%1 h"
+msgstr "%1 klst"
+
+#: src/pages/batterypage.cpp:246
+msgid "%1 min"
+msgstr "1 mín"
+
+#: src/pages/batterypage.cpp:366
+msgid "Details"
+msgstr "Nánar"
+
+#: src/pages/batterypage.cpp:375
+msgid "Vendor"
+msgstr "Framleiðandi"
+
+#: src/pages/batterypage.cpp:376
+msgid "Model"
+msgstr "Gerð"
+
+#: src/pages/batterypage.cpp:377
+msgid "Technology"
+msgstr "Tækni"
+
+#: src/pages/batterypage.cpp:378
+msgid "Energy"
+msgstr "Orka"
+
+#: src/pages/batterypage.cpp:379
+msgid "Energy when full"
+msgstr "Orka þegar fullt"
+
+#: src/pages/batterypage.cpp:380
+msgid "Health"
+msgstr "Heilsa"
+
+#: src/pages/batterypage.cpp:381 src/pages/batterypage.cpp:441
+msgid "Power"
+msgstr "Afl"
+
+#: src/pages/batterypage.cpp:382
+msgid "Voltage"
+msgstr "Spenna"
+
+#: src/pages/batterypage.cpp:383
+msgid "Charge cycles"
+msgstr "Líftími (hleðslur)"
+
+#: src/pages/batterypage.cpp:384 src/pages/resourcespage.cpp:164
+msgid "Temperature"
+msgstr "Hitastig"
+
+#: src/pages/batterypage.cpp:425
+msgid "No history is available for this device yet"
+msgstr "Enginn vinnsluferill er enn á þessu tæki"
+
+#: src/pages/batterypage.cpp:440
+msgid "Charge"
+msgstr "Hleðsla"
+
+#: src/pages/batterypage.cpp:619
+msgid "%1, %2 remaining"
+msgstr "%1, %2 eftir"
+
+#: src/pages/batterypage.cpp:621
+msgid "%1, %2 until full"
+msgstr "%1, %2 þar til full"
+
+#: src/pages/flatpakview.cpp:76 src/pages/folderview.cpp:99
+msgid "Back to the overview"
+msgstr "Til baka í yfirlitið"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132 src/pages/appspage.cpp:60
+#: src/pages/processespage.cpp:58
+msgid "Name"
+msgstr "Heiti"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Type"
+msgstr "Tegund"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Installation"
+msgstr "Uppsetning"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132
+msgid "Size"
+msgstr "Stærð"
+
+#: src/pages/flatpakview.cpp:267
+msgid "App"
+msgstr "Forrit"
+
+#: src/pages/flatpakview.cpp:267
+msgid "Runtime"
+msgstr "Keyrslutími"
+
+#: src/pages/flatpakview.cpp:270 src/pages/processespage.cpp:60
+msgid "User"
+msgstr "Notandi"
+
+#: src/pages/flatpakview.cpp:270
+msgid "System"
+msgstr "Kerfi"
+
+#: src/pages/flatpakview.cpp:341 src/pages/steamview.cpp:449
+#: src/pages/folderview.cpp:465
+msgid "%1 selected, %2"
+msgid_plural "%1 selected, %2"
+msgstr[0] "%1 valin, %2"
+msgstr[1] "%1 valdar, %2"
+
+#: src/pages/flatpakview.cpp:355
+msgid "%1 app, %2"
+msgid_plural "%1 apps, %2"
+msgstr[0] "%1 app, %2"
+msgstr[1] "%1 öpp, %2"
+
+#: src/pages/resourcespage.cpp:127 src/pages/resourcespage.cpp:161
+#: src/pages/resourcespage.cpp:171
+msgid "Collecting data…"
+msgstr "Safna gögnum…"
+
+#: src/pages/resourcespage.cpp:130
+msgid "Overall usage"
+msgstr "Heildarnotkun"
+
+#: src/pages/resourcespage.cpp:139
+msgid "CPU cores"
+msgstr "CPU-kjarnar"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Receiving"
+msgstr "Tek á móti"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Total Received"
+msgstr "Móttekið alls"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Sending"
+msgstr "Sendi"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Total Sent"
+msgstr "Sent alls"
+
+#: src/pages/resourcespage.cpp:147
+msgid "Network"
+msgstr "Netkerfi"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Reading"
+msgstr "Lestur"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Total Read"
+msgstr "Lesið alls"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Writing"
+msgstr "Skrifun"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Total Written"
+msgstr "Skrifað alls"
+
+#: src/pages/resourcespage.cpp:174
+msgid "Fan Speed"
+msgstr "Viftuhraði"
+
+#: src/pages/resourcespage.cpp:269
+msgid "Offline"
+msgstr "Ónettengt"
+
+#: src/pages/resourcespage.cpp:287
+msgid "Usage unavailable from driver"
+msgstr "Notkun ekki tiltæk frá rekli"
+
+#: src/pages/resourcespage.cpp:311
+msgid "Not configured"
+msgstr "Ekki grunnstillt"
+
+#: src/pages/resourcespage.cpp:322 src/pages/resourcespage.cpp:341
+msgid "Unavailable"
+msgstr "Ekki tiltækt"
+
+#: src/pages/steamview.cpp:102
+msgid "Back"
+msgstr "Til baka"
+
+#: src/pages/steamview.cpp:105
+msgid "Steam games"
+msgstr "Steam-leikir"
+
+#: src/pages/steamview.cpp:125
+msgid "Drive"
+msgstr "Drif"
+
+#: src/pages/steamview.cpp:125
+msgid "Last played"
+msgstr "Síðast spilað"
+
+#: src/pages/steamview.cpp:315
+msgid "Left over from removed games"
+msgstr "Leyfar frá fjarlægðum leikjum"
+
+#: src/pages/steamview.cpp:355
+msgid "Never"
+msgstr "Aldrei"
+
+#: src/pages/steamview.cpp:463
+msgid "%1 game, %2"
+msgid_plural "%1 games, %2"
+msgstr[0] "%1 leikur, %2"
+msgstr[1] "%1 leikir, %2"
+
+#: src/pages/folderview.cpp:132
+msgid "Share"
+msgstr "Sameign"
+
+#: src/pages/folderview.cpp:132
+msgid "Modified"
+msgstr "Breytt"
+
+#: src/pages/folderview.cpp:173
+msgid "Show in File Manager"
+msgstr "Sýna í skráastjóra"
+
+#: src/pages/folderview.cpp:176 src/pages/folderview.cpp:491
+#: src/pages/folderview.cpp:492 src/pages/folderview.cpp:574
+msgid "Move to Trash"
+msgstr "Setja í ruslið"
+
+#: src/pages/folderview.cpp:262
+msgid "Home"
+msgstr "Heima"
+
+#: src/pages/folderview.cpp:270
+msgid "File System"
+msgstr "Skráakerfi"
+
+#: src/pages/folderview.cpp:367
+msgid "Can't be read"
+msgstr "Er ekki hægt að lesa"
+
+#: src/pages/folderview.cpp:414
+msgid "There is nothing in this folder."
+msgstr "Það er ekkert í þessari möppu."
+
+#: src/pages/folderview.cpp:417
+msgid "Folders you can't read are left out of the sizes."
+msgstr "Möppur sem þú getur ekki lesið eru ekki inni í stærðartölum."
+
+#: src/pages/folderview.cpp:471
+msgid "%1 item, %2"
+msgid_plural "%1 items, %2"
+msgstr[0] "%1 atriði, %2"
+msgstr[1] "%1 atriði, %2"
+
+#: src/pages/folderview.cpp:486
+msgid "Move \"%1\" to the trash?"
+msgstr "Setja \"%1\" í ruslið?"
+
+#: src/pages/folderview.cpp:487
+msgid "Move %1 item to the trash?"
+msgid_plural "Move %1 items to the trash?"
+msgstr[0] "Færa %1 atriði í ruslið?"
+msgstr[1] "Færa %1 atriði í ruslið?"
+
+#: src/pages/folderview.cpp:489
+msgid "%1 will be freed when the trash is emptied."
+msgstr "%1 munu losna þegar ruslið hefur verið tæmt."
+
+#: src/pages/folderview.cpp:494 src/disk.cpp:415
+msgid "Could not move it to the trash"
+msgstr "Gat ekki fært þetta í ruslið"
+
+#: src/pages/folderview.cpp:505
+msgid "Permanently delete \"%1\"?"
+msgstr "Eyða \"%1\" endanlega?"
+
+#: src/pages/folderview.cpp:506
+msgid "Permanently delete %1 item?"
+msgid_plural "Permanently delete %1 items?"
+msgstr[0] "Eyða %1 atriði endanlega?"
+msgstr[1] "Eyða %1 atriðum endanlega?"
+
+#: src/pages/folderview.cpp:509
+msgid "%1 will be freed. This can't be undone."
+msgstr "%1 munu losna. Þetta er ekki hægt að afturkalla."
+
+#: src/pages/folderview.cpp:510 src/pages/folderview.cpp:511
+#: src/pages/folderview.cpp:575
+msgid "Delete"
+msgstr "Eyða"
+
+#: src/pages/folderview.cpp:513 src/disk.cpp:404
+msgid "Could not delete it"
+msgstr "Gat ekki eytt þessu"
+
+#: src/pages/appspage.cpp:62 src/pages/processespage.cpp:63
+msgid "Started"
+msgstr "Ræst"
+
+#: src/pages/appspage.cpp:64 src/pages/processespage.cpp:67
+msgid "CPU Time"
+msgstr "Tímanotkun örgjörva"
+
+#: src/pages/appspage.cpp:67 src/pages/processespage.cpp:73
+msgid "Disk Read"
+msgstr "Lestur disks"
+
+#: src/pages/appspage.cpp:68 src/pages/processespage.cpp:74
+msgid "Disk Write"
+msgstr "Skrif á disk"
+
+#: src/pages/appspage.cpp:69 src/pages/processespage.cpp:75
+msgid "Disk Read Total"
+msgstr "Alls lesið af diski"
+
+#: src/pages/appspage.cpp:70 src/pages/processespage.cpp:76
+msgid "Disk Write Total"
+msgstr "Alls skrifað á disk"
+
+#: src/pages/appspage.cpp:72 src/pages/processespage.cpp:78
+msgid "Video Memory"
+msgstr "Skjákortsminni"
+
+#: src/pages/appspage.cpp:73 src/pages/processespage.cpp:79
+msgid "Video Encoder"
+msgstr "Myndmerkiskóðari"
+
+#: src/pages/appspage.cpp:74 src/pages/processespage.cpp:80
+msgid "Video Decoder"
+msgstr "Myndmerkisafkóðari"
+
+#: src/pages/appspage.cpp:145 src/pages/appspage.cpp:147
+#: src/pages/appspage.cpp:470
+msgid "End Application"
+msgstr "Enda forrit"
+
+#: src/pages/appspage.cpp:145 src/pages/processespage.cpp:205
+msgid "End \"%1\"?"
+msgstr "Ljúka \"%1\"?"
+
+#: src/pages/appspage.cpp:146
+msgid "All its processes will be asked to quit. They may lose unsaved work."
+msgstr "Öll ferli þess verða beðin um að hætta. Óvistaðar breytingar gætu glatast."
+
+#: src/pages/appspage.cpp:147
+msgid "Could not end the application"
+msgstr "Gat ekki endað forritið"
+
+#: src/pages/appspage.cpp:149 src/pages/appspage.cpp:151
+msgid "Kill Application"
+msgstr "Slátra forriti"
+
+#: src/pages/appspage.cpp:149 src/pages/processespage.cpp:209
+msgid "Kill \"%1\"?"
+msgstr "Slátra \"%1\"?"
+
+#: src/pages/appspage.cpp:150
+msgid "All its processes will stop immediately. Unsaved work may be lost."
+msgstr "Öll ferli þess verða beðin um að stöðvast strax. Óvistaðar breytingar gætu glatast."
+
+#: src/pages/appspage.cpp:151
+msgid "Could not kill the application"
+msgstr "Gat ekki slátrað forritinu"
+
+#: src/pages/appspage.cpp:153
+msgid "Stop Application"
+msgstr "Stöðva forrit"
+
+#: src/pages/appspage.cpp:154
+msgid "Could not stop the application"
+msgstr "Gat ekki stöðvað forritið"
+
+#: src/pages/appspage.cpp:156
+msgid "Continue Application"
+msgstr "Halda áfram með forrit"
+
+#: src/pages/appspage.cpp:157
+msgid "Could not continue the application"
+msgstr "Gat ekki haldið áfram með forritið"
+
+#: src/pages/appspage.cpp:464 src/pages/processespage.cpp:337
+msgid "Search"
+msgstr "Leita"
+
+#: src/pages/appspage.cpp:482
+msgid "Pauses the application"
+msgstr "Setur forrit í bið"
+
+#: src/pages/appspage.cpp:608 src/pages/processespage.cpp:527
+msgid "Use Default"
+msgstr "Nota sjálfgefið"
+
+#: src/pages/processespage.cpp:59
+msgid "PID"
+msgstr "PID"
+
+#: src/pages/processespage.cpp:61
+msgid "State"
+msgstr "Staða"
+
+#: src/pages/processespage.cpp:62
+msgid "Priority"
+msgstr "Forgangur"
+
+#: src/pages/processespage.cpp:64
+msgid "Systemd Unit"
+msgstr "Systemd-eining"
+
+#: src/pages/processespage.cpp:65
+msgid "Command Line"
+msgstr "Skipanalína"
+
+#: src/pages/processespage.cpp:69
+msgid "Virtual Memory"
+msgstr "Sýndarminni"
+
+#: src/pages/processespage.cpp:70
+msgid "Resident Memory"
+msgstr "Fastaminni"
+
+#: src/pages/processespage.cpp:71
+msgid "Shared Memory"
+msgstr "Samnýtt minni"
+
+#: src/pages/processespage.cpp:205 src/pages/processespage.cpp:207
+#: src/pages/processespage.cpp:357
+msgid "End Process"
+msgstr "Enda ferli"
+
+#: src/pages/processespage.cpp:206
+msgid "The process will be asked to quit. It may lose unsaved work."
+msgstr "Ferlið verður beðið um að hætta. Óvistaðar breytingar gætu glatast."
+
+#: src/pages/processespage.cpp:207
+msgid "Could not end the process"
+msgstr "Ekki tókst að enda ferlið"
+
+#: src/pages/processespage.cpp:209 src/pages/processespage.cpp:211
+msgid "Kill Process"
+msgstr "Slátra ferli"
+
+#: src/pages/processespage.cpp:210
+msgid "The process will stop immediately. Unsaved work may be lost."
+msgstr "Ferlið mun stöðvast strax. Óvistaðar breytingar gætu glatast."
+
+#: src/pages/processespage.cpp:211
+msgid "Could not kill the process"
+msgstr "Ekki tókst að slátra ferlinu"
+
+#: src/pages/processespage.cpp:213
+msgid "Stop Process"
+msgstr "Stöðva ferli"
+
+#: src/pages/processespage.cpp:214
+msgid "Could not stop the process"
+msgstr "Ekki tókst að stöðva ferlið"
+
+#: src/pages/processespage.cpp:216
+msgid "Continue Process"
+msgstr "Halda ferli áfram"
+
+#: src/pages/processespage.cpp:217
+msgid "Could not continue the process"
+msgstr "Ekki tókst að halda áfram með ferlið"
+
+#: src/pages/processespage.cpp:343
+msgid "All Processes"
+msgstr "Öll ferli"
+
+#: src/pages/processespage.cpp:344
+msgid "My Processes"
+msgstr "Ferlin mín"
+
+#: src/pages/processespage.cpp:345
+msgid "Active Processes"
+msgstr "Virk ferli"
+
+#: src/pages/processespage.cpp:350
+msgid "Process tree"
+msgstr "Ferlagreinar"
+
+#: src/pages/processespage.cpp:351
+msgid "Show each process under the one that started it"
+msgstr "Sýna hvert ferli undir því sem setti það af stað"
+
+#: src/pages/processespage.cpp:370
+msgid "Pauses the process"
+msgstr "Setur ferlið í bið"
+
+#: src/pages/processespage.cpp:833
+msgid "The selected process has already exited."
+msgstr "Valið ferli hefur þegar hætt."
+
+#: src/disk.cpp:117 src/disk.cpp:141
+msgid "System drive"
+msgstr "Kerfisdrif"
+
+#: src/pages/processespage.cpp:963
+msgid "You do not have permission to end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Þú hefur ekki heimild til að stöðva ferli annarra notenda. Auðkenndu þig aftur með polkit og reyndu aftur."
+
+#: src/pages/processespage.cpp:961
+msgid "You do not have permission to forcibly end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Þú hefur ekki heimild til að neyða ferli annarra notenda til að stöðvast. Auðkenndu þig aftur með polkit og reyndu aftur."

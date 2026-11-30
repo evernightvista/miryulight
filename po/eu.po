@@ -1,0 +1,1007 @@
+# Basque translation for linuxmint
+# Copyright (c) 2026 Rosetta Contributors and Canonical Ltd 2026
+# This file is distributed under the same license as the linuxmint package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: linuxmint\n"
+"Report-Msgid-Bugs-To: miryulight@example.com\n"
+"POT-Creation-Date: 2026-11-29 12:04+0800\n"
+"PO-Revision-Date: 2026-10-28 06:32+0000\n"
+"Last-Translator: Eder Etxebarria <Unknown>\n"
+"Language-Team: Basque <eu@li.org>\n"
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
+"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+
+#: src/proc.cpp:390 src/proc.cpp:410 src/nvml.cpp:285
+msgid "Unknown GPU"
+msgstr "GPU ezezaguna"
+
+#: src/chunk.cpp:51
+msgid "Cache"
+msgstr "Cachea"
+
+#: src/chunk.cpp:69
+msgid "Clear Cache…"
+msgstr "Garbitu cachea…"
+
+#: src/chunk.cpp:70
+msgid "Clear the cache?"
+msgstr "Garbitu cachea?"
+
+#: src/chunk.cpp:72
+msgid "%1 of temporary files will be deleted. Programs can be slower the first time they start afterwards."
+msgstr "%1 aldi baterako fitxategi ezabatuko dira. Programak motelagoak izan daitezke ondoren lehen aldiz abiaraztean."
+
+#: src/chunk.cpp:75
+msgid "Clear Cache"
+msgstr "Garbitu cachea"
+
+#: src/chunk.cpp:84
+msgid "Temp files"
+msgstr "Aldi baterako fitxategiak"
+
+#: src/chunk.cpp:104
+msgid "System cache"
+msgstr "Sistemaren cachea"
+
+#: src/chunk.cpp:119
+msgid "Log files"
+msgstr "Egunkari-fitxategiak"
+
+#: src/chunk.cpp:158
+msgid "Other"
+msgstr "Bestelakoak"
+
+#: src/chunk.cpp:177
+msgid "Hidden files"
+msgstr "Ezkutuko fitxategiak"
+
+#: src/chunk.cpp:199
+msgid "Personal files"
+msgstr "Fitxategi pertsonalak"
+
+#: src/chunk.cpp:245
+msgid "System Snapshots"
+msgstr "Sistemaren argazkiak"
+
+#: src/chunk.cpp:266 src/graphs.cpp:103 src/pages/resourcespage.cpp:303
+#: src/pages/resourcespage.cpp:307 src/pages/resourcespage.cpp:311
+#: src/pages/appspage.cpp:66 src/pages/processespage.cpp:72
+msgid "Swap"
+msgstr "Swap"
+
+#: src/chunk.cpp:308
+msgid "Trash"
+msgstr "Zakarrontzia"
+
+#: src/chunk.cpp:350
+msgctxt "trash"
+msgid "Empty"
+msgstr "Hutsik"
+
+#: src/chunk.cpp:359
+msgid "Empty Trash…"
+msgstr "Hustu zakarrontzia…"
+
+#: src/chunk.cpp:360
+msgid "Empty the trash?"
+msgstr "Hustu zakarrontzia?"
+
+#: src/chunk.cpp:361
+msgid "%1 will be deleted for good."
+msgstr "%1 betiko ezabatuko dira."
+
+#: src/chunk.cpp:362
+msgid "Empty Trash"
+msgstr "Hustu zakarrontzia"
+
+#: src/chunk.cpp:387 src/pages/flatpakview.cpp:79
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: src/chunk.cpp:403
+msgid "Steam"
+msgstr "Steam"
+
+#: src/mainwindow.cpp:25 src/platform.h:25 src/platform_qt.cpp:19
+#: src/platform_kf6.cpp:22
+msgid "System Monitor"
+msgstr "Sistemaren monitorea"
+
+#: src/mainwindow.cpp:55
+msgid "Resources"
+msgstr "Baliabideak"
+
+#: src/mainwindow.cpp:66
+msgid "Apps"
+msgstr "Aplikazioak"
+
+#: src/mainwindow.cpp:71 src/pages/appspage.cpp:61
+msgid "Processes"
+msgstr "Prozesuak"
+
+#: src/mainwindow.cpp:76 src/mainwindow.cpp:187 src/pages/batterypage.cpp:79
+#: src/pages/batterypage.cpp:192
+msgid "Battery"
+msgstr "Bateria"
+
+#: src/mainwindow.cpp:81
+msgid "Storage"
+msgstr "Biltegiratzea"
+
+#: src/format.cpp:22
+msgid "%1 byte"
+msgid_plural "%1 bytes"
+msgstr[0] "%1 byte"
+msgstr[1] "%1 byte"
+
+#: src/format.cpp:65 src/graphs.cpp:125
+msgid "%1/s"
+msgstr "%1/s"
+
+#: src/format.cpp:77
+msgid "Very High"
+msgstr "Oso altua"
+
+#: src/format.cpp:80
+msgid "High"
+msgstr "Altua"
+
+#: src/format.cpp:83
+msgid "Normal"
+msgstr "Normala"
+
+#: src/format.cpp:86
+msgid "Low"
+msgstr "Baxua"
+
+#: src/format.cpp:88
+msgid "Very Low"
+msgstr "Oso baxua"
+
+#: src/format.cpp:109
+msgid "Today, %1"
+msgstr "Gaur, %1"
+
+#: src/format.cpp:112
+msgid "Yesterday, %1"
+msgstr "Atzo, %1"
+
+#: src/format.cpp:120
+msgid "Running"
+msgstr "Exekutatzen"
+
+#: src/format.cpp:123
+msgid "Sleeping"
+msgstr "Lotan"
+
+#: src/format.cpp:126
+msgid "Disk Sleep"
+msgstr "Diskoaren zain"
+
+#: src/format.cpp:129
+msgid "Stopped"
+msgstr "Geldituta"
+
+#: src/format.cpp:132
+msgid "Tracing Stop"
+msgstr "Arrastatze-geldialdia"
+
+#: src/format.cpp:135
+msgid "Zombie"
+msgstr "Zonbia"
+
+#: src/format.cpp:138
+msgid "Dead"
+msgstr "Hilda"
+
+#: src/format.cpp:141
+msgctxt "process state"
+msgid "Idle"
+msgstr "Inaktibo"
+
+#: src/graphs.cpp:72 src/graphs.cpp:100 src/pages/resourcespage.cpp:275
+#: src/pages/resourcespage.cpp:276 src/pages/appspage.cpp:63
+#: src/pages/processespage.cpp:66
+msgid "CPU"
+msgstr "PUZ"
+
+#: src/graphs.cpp:75 src/graphs.cpp:101 src/nvml.cpp:352 src/nvml.cpp:356
+#: src/pages/resourcespage.cpp:282 src/pages/resourcespage.cpp:283
+#: src/pages/resourcespage.cpp:286 src/pages/appspage.cpp:71
+#: src/pages/processespage.cpp:77
+msgid "GPU"
+msgstr "GPU"
+
+#: src/graphs.cpp:77 src/pages/resourcespage.cpp:155
+msgid "Disk"
+msgstr "Diskoa"
+
+#: src/graphs.cpp:102 src/pages/resourcespage.cpp:294
+#: src/pages/resourcespage.cpp:298 src/pages/appspage.cpp:65
+#: src/pages/processespage.cpp:68
+msgid "Memory"
+msgstr "Memoria"
+
+#: src/graphs.cpp:108
+msgid "Received"
+msgstr "Jasotakoa guztira"
+
+#: src/graphs.cpp:109
+msgid "Sent"
+msgstr "Bidalia"
+
+#: src/graphs.cpp:114
+msgid "Read"
+msgstr "Irakurtzen"
+
+#: src/graphs.cpp:115
+msgid "Written"
+msgstr "Idazten"
+
+#: src/graphs.cpp:121
+msgid "< 1 kB/s"
+msgstr "< 1 kB/s"
+
+#: src/graphs.cpp:259
+msgid "1 min"
+msgstr "1 min"
+
+#: src/graphs.cpp:261
+msgid "%1 secs"
+msgstr "%1 segundo"
+
+#: src/graphs.cpp:713
+msgid "%1 °C"
+msgstr "%1 °C"
+
+#: src/graphs.cpp:735
+msgid "Fan %1"
+msgstr "%1. haizagailua"
+
+#: src/graphs.cpp:805
+msgid "%1 RPM"
+msgstr "%1 RPM"
+
+#: src/main.cpp:21 src/platform.h:26 src/platform_kf6.cpp:24
+msgid "Monitor system resources and processes"
+msgstr "Gainbegiratu sistemaren baliabideak eta prozesuak"
+
+#: src/main.cpp:25
+msgid "Open this page on startup."
+msgstr "Ireki orri hau abiatzean."
+
+#: src/platform.h:27
+msgid "Version %1"
+msgstr "Bertsioa %1"
+
+#: src/platform.h:28
+msgid "Licensed under the GNU General Public License, version 3 or later."
+msgstr "GNU GPL 3. bertsioaren edo berriagoaren mendean dago."
+
+#: src/platform_qt.cpp:124 src/platform_kf6.cpp:120
+msgid "About System Monitor"
+msgstr "Sistemaren monitorea"
+
+#: src/pages/storagepage.cpp:161 src/pages/flatpakview.cpp:92
+#: src/pages/steamview.cpp:118 src/pages/folderview.cpp:125
+msgid "Measure again"
+msgstr "Neurtu berriro"
+
+#: src/pages/storagepage.cpp:509
+msgid "used of %1"
+msgstr "erabilita, %1(e)tik"
+
+#: src/pages/storagepage.cpp:510
+msgid "%1 free"
+msgstr "%1 libre"
+
+#: src/pages/storagepage.cpp:513
+msgid "%1 are kept by the file system for the system and can't be used."
+msgstr "Fitxategi-sistemak %1 gordetzen ditu sistemarako, eta ezin dira erabili."
+
+#: src/pages/storagepage.cpp:634
+msgid "Measuring…"
+msgstr "Neurtzen…"
+
+#: src/pages/storagepage.cpp:636
+msgid "There is nothing on this drive."
+msgstr "Ez dago ezer unitate honetan."
+
+#: src/pages/storagepage.cpp:695 src/pages/folderview.cpp:492
+#: src/pages/folderview.cpp:511 src/pages/appspage.cpp:886
+#: src/pages/processespage.cpp:817
+msgid "Cancel"
+msgstr "Utzi"
+
+#: src/pages/storagepage.cpp:717
+msgid "Some files could not be deleted"
+msgstr "Fitxategi batzuk ezin izan dira ezabatu"
+
+#: src/pages/storagepage.cpp:718
+msgid "Cleanup"
+msgstr "Garbiketa"
+
+#: src/pages/storagepage.cpp:735
+msgid "Explore Home Folder…"
+msgstr "Arakatu karpeta nagusia…"
+
+#: src/pages/storagepage.cpp:738
+msgid "Explore File System…"
+msgstr "Arakatu fitxategi-sistema…"
+
+#: src/pages/storagepage.cpp:739
+msgid "Explore Folders…"
+msgstr "Arakatu karpetak…"
+
+#: src/pages/batterypage.cpp:80
+msgid "Uninterruptible Power Supply"
+msgstr "Etenik gabeko elikatze-iturria"
+
+#: src/pages/batterypage.cpp:81
+msgid "Mouse"
+msgstr "Sagua"
+
+#: src/pages/batterypage.cpp:82
+msgid "Keyboard"
+msgstr "Teklatua"
+
+#: src/pages/batterypage.cpp:83
+msgid "Game Controller"
+msgstr "Joko-kontrolagailua"
+
+#: src/pages/batterypage.cpp:84
+msgid "Phone"
+msgstr "Telefonoa"
+
+#: src/pages/batterypage.cpp:85
+msgid "Tablet"
+msgstr "Tableta"
+
+#: src/pages/batterypage.cpp:86
+msgid "Pen"
+msgstr "Arkatza"
+
+#: src/pages/batterypage.cpp:87
+msgid "Touchpad"
+msgstr "Ukipen-panela"
+
+#: src/pages/batterypage.cpp:88
+msgid "Headset"
+msgstr "Entzungailu mikrofonodunak"
+
+#: src/pages/batterypage.cpp:89
+msgid "Headphones"
+msgstr "Entzungailuak"
+
+#: src/pages/batterypage.cpp:90
+msgid "Speakers"
+msgstr "Bozgorailuak"
+
+#: src/pages/batterypage.cpp:91
+msgid "Media Player"
+msgstr "Multimedia-erreproduzigailua"
+
+#: src/pages/batterypage.cpp:92
+msgid "Personal Digital Assistant"
+msgstr "Laguntzaile digital pertsonala"
+
+#: src/pages/batterypage.cpp:93
+msgid "Computer"
+msgstr "Ordenagailua"
+
+#: src/pages/batterypage.cpp:94
+msgid "Remote Control"
+msgstr "Urruneko kontrolagailua"
+
+#: src/pages/batterypage.cpp:102 src/pages/batterypage.cpp:208
+#: src/pages/batterypage.cpp:420
+msgid "Charging"
+msgstr "Kargatzen"
+
+#: src/pages/batterypage.cpp:104 src/pages/batterypage.cpp:207
+#: src/pages/batterypage.cpp:419
+msgid "Discharging"
+msgstr "Deskargatzen"
+
+#: src/pages/batterypage.cpp:106
+msgctxt "battery state"
+msgid "Empty"
+msgstr "Hutsik"
+
+#: src/pages/batterypage.cpp:108
+msgid "Fully charged"
+msgstr "Guztiz kargatuta"
+
+#: src/pages/batterypage.cpp:110
+msgid "Waiting to charge"
+msgstr "Kargatzeko zain"
+
+#: src/pages/batterypage.cpp:112
+msgid "Waiting to discharge"
+msgstr "Deskargatzeko zain"
+
+#: src/pages/batterypage.cpp:122
+msgid "Lithium Ion"
+msgstr "Litio-ioia"
+
+#: src/pages/batterypage.cpp:124
+msgid "Lithium Polymer"
+msgstr "Litio-polimeroa"
+
+#: src/pages/batterypage.cpp:126
+msgid "Lithium Iron Phosphate"
+msgstr "Litio-burdin fosfatoa"
+
+#: src/pages/batterypage.cpp:128
+msgid "Lead acid"
+msgstr "Berun-azidoa"
+
+#: src/pages/batterypage.cpp:130
+msgid "Nickel Cadmium"
+msgstr "Nikel-kadmioa"
+
+#: src/pages/batterypage.cpp:132
+msgid "Nickel metal hydride"
+msgstr "Nikel-metal hidruroa"
+
+#: src/pages/batterypage.cpp:145
+msgid "%1 hour"
+msgid_plural "%1 hours"
+msgstr[0] "Ordu %1"
+msgstr[1] "%1 ordu"
+
+#: src/pages/batterypage.cpp:148
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "Minutu %1"
+msgstr[1] "%1 minutu"
+
+#: src/pages/batterypage.cpp:163
+msgid "30 minutes"
+msgstr "30 minutu"
+
+#: src/pages/batterypage.cpp:164
+msgid "3 hours"
+msgstr "3 ordu"
+
+#: src/pages/batterypage.cpp:165
+msgid "8 hours"
+msgstr "8 ordu"
+
+#: src/pages/batterypage.cpp:166
+msgid "1 day"
+msgstr "Egun 1"
+
+#: src/pages/batterypage.cpp:167
+msgid "1 week"
+msgstr "Aste 1"
+
+#: src/pages/batterypage.cpp:209 src/pages/batterypage.cpp:421
+msgctxt "battery history"
+msgid "Idle"
+msgstr "Inaktibo"
+
+#: src/pages/batterypage.cpp:239
+msgid "%1 d"
+msgstr "%1 e"
+
+#: src/pages/batterypage.cpp:244
+msgid "%1 h"
+msgstr "%1 o"
+
+#: src/pages/batterypage.cpp:246
+msgid "%1 min"
+msgstr "1 min"
+
+#: src/pages/batterypage.cpp:366
+msgid "Details"
+msgstr "Xehetasunak"
+
+#: src/pages/batterypage.cpp:375
+msgid "Vendor"
+msgstr "Saltzailea"
+
+#: src/pages/batterypage.cpp:376
+msgid "Model"
+msgstr "Modeloa"
+
+#: src/pages/batterypage.cpp:377
+msgid "Technology"
+msgstr "Teknologia"
+
+#: src/pages/batterypage.cpp:378
+msgid "Energy"
+msgstr "Energia"
+
+#: src/pages/batterypage.cpp:379
+msgid "Energy when full"
+msgstr "Energia beteta dagoenean"
+
+#: src/pages/batterypage.cpp:380
+msgid "Health"
+msgstr "Osasuna"
+
+#: src/pages/batterypage.cpp:381 src/pages/batterypage.cpp:441
+msgid "Power"
+msgstr "Potentzia"
+
+#: src/pages/batterypage.cpp:382
+msgid "Voltage"
+msgstr "Tentsioa"
+
+#: src/pages/batterypage.cpp:383
+msgid "Charge cycles"
+msgstr "Karga-zikloak"
+
+#: src/pages/batterypage.cpp:384 src/pages/resourcespage.cpp:164
+msgid "Temperature"
+msgstr "Tenperatura"
+
+#: src/pages/batterypage.cpp:425
+msgid "No history is available for this device yet"
+msgstr "Oraindik ez dago historiarik gailu honetarako"
+
+#: src/pages/batterypage.cpp:440
+msgid "Charge"
+msgstr "Karga"
+
+#: src/pages/batterypage.cpp:619
+msgid "%1, %2 remaining"
+msgstr "%1, %2 falta dira"
+
+#: src/pages/batterypage.cpp:621
+msgid "%1, %2 until full"
+msgstr "%1, %2 bete arte"
+
+#: src/pages/flatpakview.cpp:76 src/pages/folderview.cpp:99
+msgid "Back to the overview"
+msgstr "Itzuli ikuspegi orokorrera"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132 src/pages/appspage.cpp:60
+#: src/pages/processespage.cpp:58
+msgid "Name"
+msgstr "Izena"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Type"
+msgstr "Mota"
+
+#: src/pages/flatpakview.cpp:99
+msgid "Installation"
+msgstr "Instalazioa"
+
+#: src/pages/flatpakview.cpp:99 src/pages/steamview.cpp:125
+#: src/pages/folderview.cpp:132
+msgid "Size"
+msgstr "Tamaina"
+
+#: src/pages/flatpakview.cpp:267
+msgid "App"
+msgstr "Aplikazioa"
+
+#: src/pages/flatpakview.cpp:267
+msgid "Runtime"
+msgstr "Exekuzio-ingurunea"
+
+#: src/pages/flatpakview.cpp:270 src/pages/processespage.cpp:60
+msgid "User"
+msgstr "Erabiltzailea"
+
+#: src/pages/flatpakview.cpp:270
+msgid "System"
+msgstr "Sistema"
+
+#: src/pages/flatpakview.cpp:341 src/pages/steamview.cpp:449
+#: src/pages/folderview.cpp:465
+msgid "%1 selected, %2"
+msgid_plural "%1 selected, %2"
+msgstr[0] "%1 hautatuta, %2"
+msgstr[1] "%1 hautatuta, %2"
+
+#: src/pages/flatpakview.cpp:355
+msgid "%1 app, %2"
+msgid_plural "%1 apps, %2"
+msgstr[0] "%1 aplikazioa, %2"
+msgstr[1] "%1 aplikazioak, %2"
+
+#: src/pages/resourcespage.cpp:127 src/pages/resourcespage.cpp:161
+#: src/pages/resourcespage.cpp:171
+msgid "Collecting data…"
+msgstr "Datuak biltzen…"
+
+#: src/pages/resourcespage.cpp:130
+msgid "Overall usage"
+msgstr "Erabilera orokorra"
+
+#: src/pages/resourcespage.cpp:139
+msgid "CPU cores"
+msgstr "PUZ nukleoak"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Receiving"
+msgstr "Jasotzen"
+
+#: src/pages/resourcespage.cpp:144
+msgid "Total Received"
+msgstr "Jasotakoa guztira"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Sending"
+msgstr "Bidaltzen"
+
+#: src/pages/resourcespage.cpp:145
+msgid "Total Sent"
+msgstr "Bidalitakoa guztira"
+
+#: src/pages/resourcespage.cpp:147
+msgid "Network"
+msgstr "Sarea"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Reading"
+msgstr "Irakurtzen"
+
+#: src/pages/resourcespage.cpp:152
+msgid "Total Read"
+msgstr "Irakurritakoa guztira"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Writing"
+msgstr "Idazten"
+
+#: src/pages/resourcespage.cpp:153
+msgid "Total Written"
+msgstr "Idatzitakoa guztira"
+
+#: src/pages/resourcespage.cpp:174
+msgid "Fan Speed"
+msgstr "Haizagailuaren abiadura"
+
+#: src/pages/resourcespage.cpp:269
+msgid "Offline"
+msgstr "Lineaz kanpo"
+
+#: src/pages/resourcespage.cpp:287
+msgid "Usage unavailable from driver"
+msgstr "Kontrolatzaileak ez du erabilera ematen"
+
+#: src/pages/resourcespage.cpp:311
+msgid "Not configured"
+msgstr "Konfiguratu gabe"
+
+#: src/pages/resourcespage.cpp:322 src/pages/resourcespage.cpp:341
+msgid "Unavailable"
+msgstr "Ez dago erabilgarri"
+
+#: src/pages/steamview.cpp:102
+msgid "Back"
+msgstr "Atzera"
+
+#: src/pages/steamview.cpp:105
+msgid "Steam games"
+msgstr "Steam jokoak"
+
+#: src/pages/steamview.cpp:125
+msgid "Drive"
+msgstr "Unitatea"
+
+#: src/pages/steamview.cpp:125
+msgid "Last played"
+msgstr "Azkenekoz jokatua"
+
+#: src/pages/steamview.cpp:315
+msgid "Left over from removed games"
+msgstr "Kendutako jokoen hondarrak"
+
+#: src/pages/steamview.cpp:355
+msgid "Never"
+msgstr "Inoiz ez"
+
+#: src/pages/steamview.cpp:463
+msgid "%1 game, %2"
+msgid_plural "%1 games, %2"
+msgstr[0] "%1 jokoa, %2"
+msgstr[1] "%1 jokoak, %2"
+
+#: src/pages/folderview.cpp:132
+msgid "Share"
+msgstr "Partekatu"
+
+#: src/pages/folderview.cpp:132
+msgid "Modified"
+msgstr "Aldatua"
+
+#: src/pages/folderview.cpp:173
+msgid "Show in File Manager"
+msgstr "Erakutsi fitxategi-kudeatzailean"
+
+#: src/pages/folderview.cpp:176 src/pages/folderview.cpp:491
+#: src/pages/folderview.cpp:492 src/pages/folderview.cpp:574
+msgid "Move to Trash"
+msgstr "Bota zakarrontzira"
+
+#: src/pages/folderview.cpp:262
+msgid "Home"
+msgstr "Karpeta nagusia"
+
+#: src/pages/folderview.cpp:270
+msgid "File System"
+msgstr "Fitxategi-sistema"
+
+#: src/pages/folderview.cpp:367
+msgid "Can't be read"
+msgstr "Ezin da irakurri"
+
+#: src/pages/folderview.cpp:414
+msgid "There is nothing in this folder."
+msgstr "Ez dago ezer karpeta honetan."
+
+#: src/pages/folderview.cpp:417
+msgid "Folders you can't read are left out of the sizes."
+msgstr "Irakurri ezin dituzun karpetak ez dira tamainetan kontuan hartzen."
+
+#: src/pages/folderview.cpp:471
+msgid "%1 item, %2"
+msgid_plural "%1 items, %2"
+msgstr[0] "%1 elementua, %2"
+msgstr[1] "%1 elementuak, %2"
+
+#: src/pages/folderview.cpp:486
+msgid "Move \"%1\" to the trash?"
+msgstr "Bota \"%1\" zakarrontzira?"
+
+#: src/pages/folderview.cpp:487
+msgid "Move %1 item to the trash?"
+msgid_plural "Move %1 items to the trash?"
+msgstr[0] "Bota elementu %1 zakarrontzira?"
+msgstr[1] "Bota %1 elementu zakarrontzira?"
+
+#: src/pages/folderview.cpp:489
+msgid "%1 will be freed when the trash is emptied."
+msgstr "%1 askatuko dira zakarrontzia hustean."
+
+#: src/pages/folderview.cpp:494 src/disk.cpp:415
+msgid "Could not move it to the trash"
+msgstr "Ezin izan da zakarrontzira bota"
+
+#: src/pages/folderview.cpp:505
+msgid "Permanently delete \"%1\"?"
+msgstr "Ezabatu betiko \"%1\"?"
+
+#: src/pages/folderview.cpp:506
+msgid "Permanently delete %1 item?"
+msgid_plural "Permanently delete %1 items?"
+msgstr[0] "Ezabatu betiko elementu %1?"
+msgstr[1] "Ezabatu betiko %1 elementu?"
+
+#: src/pages/folderview.cpp:509
+msgid "%1 will be freed. This can't be undone."
+msgstr "%1 askatuko dira. Ezin da desegin."
+
+#: src/pages/folderview.cpp:510 src/pages/folderview.cpp:511
+#: src/pages/folderview.cpp:575
+msgid "Delete"
+msgstr "Ezabatu"
+
+#: src/pages/folderview.cpp:513 src/disk.cpp:404
+msgid "Could not delete it"
+msgstr "Ezin izan da ezabatu"
+
+#: src/pages/appspage.cpp:62 src/pages/processespage.cpp:63
+msgid "Started"
+msgstr "Hasiera"
+
+#: src/pages/appspage.cpp:64 src/pages/processespage.cpp:67
+msgid "CPU Time"
+msgstr "PUZ denbora"
+
+#: src/pages/appspage.cpp:67 src/pages/processespage.cpp:73
+msgid "Disk Read"
+msgstr "Diskoko irakurketa"
+
+#: src/pages/appspage.cpp:68 src/pages/processespage.cpp:74
+msgid "Disk Write"
+msgstr "Diskoko idazketa"
+
+#: src/pages/appspage.cpp:69 src/pages/processespage.cpp:75
+msgid "Disk Read Total"
+msgstr "Diskoko irakurketa guztira"
+
+#: src/pages/appspage.cpp:70 src/pages/processespage.cpp:76
+msgid "Disk Write Total"
+msgstr "Diskoko idazketa guztira"
+
+#: src/pages/appspage.cpp:72 src/pages/processespage.cpp:78
+msgid "Video Memory"
+msgstr "Bideo-memoria"
+
+#: src/pages/appspage.cpp:73 src/pages/processespage.cpp:79
+msgid "Video Encoder"
+msgstr "Bideo-kodetzailea"
+
+#: src/pages/appspage.cpp:74 src/pages/processespage.cpp:80
+msgid "Video Decoder"
+msgstr "Bideo-deskodetzailea"
+
+#: src/pages/appspage.cpp:145 src/pages/appspage.cpp:147
+#: src/pages/appspage.cpp:470
+msgid "End Application"
+msgstr "Amaitu aplikazioa"
+
+#: src/pages/appspage.cpp:145 src/pages/processespage.cpp:205
+msgid "End \"%1\"?"
+msgstr "Amaitu \"%1\"?"
+
+#: src/pages/appspage.cpp:146
+msgid "All its processes will be asked to quit. They may lose unsaved work."
+msgstr "Bere prozesu guztiei irteteko eskatuko zaie. Gorde gabeko lana gal dezakete."
+
+#: src/pages/appspage.cpp:147
+msgid "Could not end the application"
+msgstr "Ezin izan da aplikazioa amaitu"
+
+#: src/pages/appspage.cpp:149 src/pages/appspage.cpp:151
+msgid "Kill Application"
+msgstr "Hil aplikazioa"
+
+#: src/pages/appspage.cpp:149 src/pages/processespage.cpp:209
+msgid "Kill \"%1\"?"
+msgstr "Hil \"%1\"?"
+
+#: src/pages/appspage.cpp:150
+msgid "All its processes will stop immediately. Unsaved work may be lost."
+msgstr "Bere prozesu guztiak berehala geldituko dira. Gorde gabeko lana gal daiteke."
+
+#: src/pages/appspage.cpp:151
+msgid "Could not kill the application"
+msgstr "Ezin izan da aplikazioa hil"
+
+#: src/pages/appspage.cpp:153
+msgid "Stop Application"
+msgstr "Gelditu aplikazioa"
+
+#: src/pages/appspage.cpp:154
+msgid "Could not stop the application"
+msgstr "Ezin izan da aplikazioa gelditu"
+
+#: src/pages/appspage.cpp:156
+msgid "Continue Application"
+msgstr "Jarraitu aplikazioa"
+
+#: src/pages/appspage.cpp:157
+msgid "Could not continue the application"
+msgstr "Ezin izan da aplikazioarekin jarraitu"
+
+#: src/pages/appspage.cpp:464 src/pages/processespage.cpp:337
+msgid "Search"
+msgstr "Bilatu"
+
+#: src/pages/appspage.cpp:482
+msgid "Pauses the application"
+msgstr "Aplikazioa pausatzen du"
+
+#: src/pages/appspage.cpp:608 src/pages/processespage.cpp:527
+msgid "Use Default"
+msgstr "Erabili lehenetsia"
+
+#: src/pages/processespage.cpp:59
+msgid "PID"
+msgstr "PID"
+
+#: src/pages/processespage.cpp:61
+msgid "State"
+msgstr "Egoera"
+
+#: src/pages/processespage.cpp:62
+msgid "Priority"
+msgstr "Lehentasuna"
+
+#: src/pages/processespage.cpp:64
+msgid "Systemd Unit"
+msgstr "Systemd unitatea"
+
+#: src/pages/processespage.cpp:65
+msgid "Command Line"
+msgstr "Komando-lerroa"
+
+#: src/pages/processespage.cpp:69
+msgid "Virtual Memory"
+msgstr "Memoria birtuala"
+
+#: src/pages/processespage.cpp:70
+msgid "Resident Memory"
+msgstr "Memoria egoiliarra"
+
+#: src/pages/processespage.cpp:71
+msgid "Shared Memory"
+msgstr "Memoria partekatua"
+
+#: src/pages/processespage.cpp:205 src/pages/processespage.cpp:207
+#: src/pages/processespage.cpp:357
+msgid "End Process"
+msgstr "Amaitu prozesua"
+
+#: src/pages/processespage.cpp:206
+msgid "The process will be asked to quit. It may lose unsaved work."
+msgstr "Prozesuari irteteko eskatuko zaio. Gorde gabeko lana gal dezake."
+
+#: src/pages/processespage.cpp:207
+msgid "Could not end the process"
+msgstr "Ezin izan da prozesua amaitu"
+
+#: src/pages/processespage.cpp:209 src/pages/processespage.cpp:211
+msgid "Kill Process"
+msgstr "Hil prozesua"
+
+#: src/pages/processespage.cpp:210
+msgid "The process will stop immediately. Unsaved work may be lost."
+msgstr "Prozesua berehala geldituko da. Gorde gabeko lana gal daiteke."
+
+#: src/pages/processespage.cpp:211
+msgid "Could not kill the process"
+msgstr "Ezin izan da prozesua hil"
+
+#: src/pages/processespage.cpp:213
+msgid "Stop Process"
+msgstr "Gelditu prozesua"
+
+#: src/pages/processespage.cpp:214
+msgid "Could not stop the process"
+msgstr "Ezin izan da prozesua gelditu"
+
+#: src/pages/processespage.cpp:216
+msgid "Continue Process"
+msgstr "Jarraitu prozesua"
+
+#: src/pages/processespage.cpp:217
+msgid "Could not continue the process"
+msgstr "Ezin izan da prozesuarekin jarraitu"
+
+#: src/pages/processespage.cpp:343
+msgid "All Processes"
+msgstr "Prozesu guztiak"
+
+#: src/pages/processespage.cpp:344
+msgid "My Processes"
+msgstr "Nire prozesuak"
+
+#: src/pages/processespage.cpp:345
+msgid "Active Processes"
+msgstr "Prozesu aktiboak"
+
+#: src/pages/processespage.cpp:350
+msgid "Process tree"
+msgstr "Prozesu-zuhaitza"
+
+#: src/pages/processespage.cpp:351
+msgid "Show each process under the one that started it"
+msgstr "Erakutsi prozesu bakoitza hura abiarazi zuenaren azpian"
+
+#: src/pages/processespage.cpp:370
+msgid "Pauses the process"
+msgstr "Prozesua pausatzen du"
+
+#: src/pages/processespage.cpp:833
+msgid "The selected process has already exited."
+msgstr "Hautatutako prozesua amaitu da jada."
+
+#: src/disk.cpp:117 src/disk.cpp:141
+msgid "System drive"
+msgstr "Sistemaren unitatea"
+
+#: src/pages/processespage.cpp:963
+msgid "You do not have permission to end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Ez duzu beste erabiltzaileen prozesuak amaitzeko baimenik. Autentifikatu berriro polkit bidez eta saiatu berriro."
+
+#: src/pages/processespage.cpp:961
+msgid "You do not have permission to forcibly end other users' processes. Please authenticate with polkit again and try again."
+msgstr "Ez duzu beste erabiltzaileen prozesuak behartuta amaitzeko baimenik. Autentifikatu berriro polkit bidez eta saiatu berriro."
